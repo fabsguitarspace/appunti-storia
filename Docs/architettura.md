@@ -12,7 +12,7 @@ build.sh                  sphinx-build -b html -W --keep-going src/docs out
 tests/
   test_note_di_rilascio.py  copia identica degli altri volumi
 src/docs/
-  conf.py                 lingua it, Shibuya, nav_links verso i quattro volumi, LuaLaTeX
+  conf.py                 lingua it, Shibuya, nav_links verso i quattro volumi (anche gli altri tre rimandano a Storia), LuaLaTeX
   versione_git.py         versione e data dalla storia git, copia identica degli altri volumi
   index.rst
   1-introduzione.rst
@@ -25,5 +25,4 @@ src/docs/
 
 - Logo della homepage (`logo-storia.png`), come `logo-teoria.png`, `logo-pratica.png` e `logo-repertorio.png`: per ora la homepage non ha immagine.
 - Colore del volume: `accent_color = "brown"` è provvisorio, da allineare al logo. Gli altri volumi usano indigo (Teoria), red (Pratica), amber (Repertorio).
-- Progetto Read the Docs e suo indirizzo, da riportare in README, nella prefazione e nei `nav_links` degli altri volumi.
-- Gli altri volumi non rimandano ancora a Storia (`nav_links`, prefazioni) e i commenti «identico nei tre volumi» in `versione_git.py`, `link-youtube.js`, `test_note_di_rilascio.py` e nei `conf.py` vanno portati a quattro.
+- Le prefazioni degli altri volumi non citano ancora Storia fra i gemelli (dal 6 dicembre 2026 lo collegano solo i `nav_links`).

@@ -7,6 +7,9 @@
     </a>
 </div>
 
+
+https://appunti-di-storia-della-chitarra-jazz.readthedocs.io
+
 **[youtube.com/@fabsguitarspace](https://youtube.com/@fabsguitarspace)**
 
 ## Sviluppo locale

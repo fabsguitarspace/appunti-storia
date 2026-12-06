@@ -66,7 +66,7 @@ html_permalinks_icon = "<span>¶</span>"
 
 html_css_files = ["custom.css"]
 # Menu laterale richiudibile: senza defer, per applicare la scelta prima che la pagina compaia.
-# Link a YouTube in una nuova scheda (link-youtube.js, identico negli altri volumi).
+# Link a YouTube in una nuova scheda (link-youtube.js, identico nei quattro volumi).
 html_js_files = [
     "menu-laterale.js",
     ("link-youtube.js", {"defer": "defer"}),

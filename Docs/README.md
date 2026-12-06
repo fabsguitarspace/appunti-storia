@@ -12,7 +12,7 @@ Prima di proporre interventi, leggere questa pagina e [architettura](architettur
 
 - Titolo: **Appunti di Storia della Chitarra Jazz**. Cartella e repository: `appunti-storia`.
 - Repository: https://github.com/fabsguitarspace/appunti-storia (creato il 6 dicembre 2026).
-- Read the Docs: progetto non ancora creato.
+- Read the Docs: https://appunti-di-storia-della-chitarra-jazz.readthedocs.io/it/latest/ (progetto creato il 6 dicembre 2026).
 - Argomento: la storia della chitarra jazz. Perimetro e taglio da definire.
 
 Progetti fratelli:
