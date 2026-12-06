@@ -1,4 +1,4 @@
-# KB ARCHITECT — Appunti Storia
+# KB ARCHITECT — Appunti di Storia
 
 Aggiornamento: 6 dicembre 2026. Esiste lo **scheletro** del volume: configurazione Sphinx e Read the Docs, homepage, introduzione (prefazione e «Come nascono questi appunti», riprese da Repertorio), note di rilascio e il test delle note di rilascio. Argomento, indice dei capitoli e impostazione didattica sono ancora da decidere.
 
@@ -10,7 +10,7 @@ Prima di proporre interventi, leggere questa pagina e [architettura](architettur
 
 ## Identità e perimetro
 
-- Titolo: **Appunti Storia di Chitarra Jazz**. Cartella e repository: `appunti-storia`.
+- Titolo: **Appunti di Storia della Chitarra Jazz**. Cartella e repository: `appunti-storia`.
 - Repository: https://github.com/fabsguitarspace/appunti-storia (creato il 6 dicembre 2026).
 - Read the Docs: progetto non ancora creato.
 - Argomento: la storia della chitarra jazz. Perimetro e taglio da definire.

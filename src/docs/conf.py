@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from versione_git import data_aggiornamento, versione  # noqa: E402
 
-project = "Appunti Storia di Chitarra Jazz"
+project = "Appunti di Storia della Chitarra Jazz"
 author = "Fabrizio's Guitar Space"
 copyright = "youtube.com/@fabsguitarspace"
 # Versione MAJOR.MINOR, scritta a mano: cambiarla fa ripartire la patch da 0.
@@ -28,7 +28,7 @@ language = "it"
 
 html_theme = "shibuya"
 html_static_path = ["_static"]
-html_title = "Appunti Storia di Chitarra Jazz"
+html_title = "Appunti di Storia della Chitarra Jazz"
 html_show_copyright = False
 html_show_sphinx = False
 html_logo = "_static/logo_256.png"

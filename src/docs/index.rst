@@ -1,5 +1,5 @@
-Appunti Storia di Chitarra Jazz
-===============================
+Appunti di Storia della Chitarra Jazz
+=====================================
 
 Realizzati con l'assistenza dell'intelligenza artificiale.
 :ref:`Scopri come nascono questi appunti <come-nascono-appunti>`.

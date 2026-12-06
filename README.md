@@ -1,4 +1,4 @@
-# Appunti Storia di Chitarra Jazz
+# Appunti di Storia della Chitarra Jazz
 
 <div style="text-align: center">
     <a href="https://youtube.com/@fabsguitarspace" title="Fabrizio's Guitar Space" target="_blank">
