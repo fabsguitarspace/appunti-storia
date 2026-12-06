@@ -1,0 +1,45 @@
+# KB ARCHITECT — Appunti Storia
+
+Aggiornamento: 6 dicembre 2026. Esiste lo **scheletro** del volume: configurazione Sphinx e Read the Docs, homepage, introduzione (prefazione e «Come nascono questi appunti», riprese da Repertorio), note di rilascio e il test delle note di rilascio. Argomento, indice dei capitoli e impostazione didattica sono ancora da decidere.
+
+Versione: **0.1** (`VERSIONE` in `src/docs/conf.py`), MAJOR.MINOR.PATCH come negli altri volumi: la patch conta i commit successivi all'ultimo cambio di quella riga e la data è quella dell'ultimo commit (`src/docs/versione_git.py`, copia identica degli altri volumi).
+
+## Modalità di lavoro
+
+Prima di proporre interventi, leggere questa pagina e [architettura](architettura.md). In modalità ARCHITECT si producono analisi, alternative e ADR dentro `Docs`, senza modificare i sorgenti. Una proposta non equivale a una decisione approvata. Usare il [modello di analisi](analisi/TEMPLATE.md) e il [modello ADR](adr/TEMPLATE.md).
+
+## Identità e perimetro
+
+- Titolo: **Appunti Storia di Chitarra Jazz**. Cartella e repository: `appunti-storia`.
+- Repository: https://github.com/fabsguitarspace/appunti-storia (creato il 6 dicembre 2026).
+- Read the Docs: progetto non ancora creato.
+- Argomento: la storia della chitarra jazz. Perimetro e taglio da definire.
+
+Progetti fratelli:
+
+- `../appunti-teoria` spiega strutture e relazioni.
+- `../appunti-pratica` le applica alla tastiera.
+- `../appunti-repertorio` le porta dentro gli standard.
+
+Layout e stile riprendono quelli di Repertorio.
+
+## Mappa dei capitoli
+
+- `src/docs/1-introduzione.rst`: prefazione, come nascono questi appunti.
+- `src/docs/note-di-rilascio.rst`: novità di ogni versione, dalla più recente.
+
+## Decisioni registrate
+
+Nessuna.
+
+## Analisi disponibili
+
+Nessuna.
+
+## Gestione delle decisioni
+
+Le nuove decisioni vanno in `adr/NNNN-titolo.md`, con numero progressivo e stato iniziale Proposto.
+
+- Stati possibili: Proposto, Accettato, Respinto, Superato.
+- Registrare decisore e data solo quando sono noti.
+- Un ADR superato resta consultabile e rimanda al successore.
