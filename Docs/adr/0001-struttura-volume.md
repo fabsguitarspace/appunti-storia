@@ -55,7 +55,12 @@ Adottare l'opzione 4.
 - Niente trascrizioni di assoli o temi, niente audio tratto da registrazioni, niente melodie in alcuna forma, come negli altri volumi.
 - Ogni ascolto riporta i dati discografici (interpreti, titolo, album o versione, anno) e, quando c'è, un collegamento YouTube, con le regole dell'ADR 0002 di Repertorio.
 - Le citazioni da libri, interviste e articoli sono brevi e con la fonte.
-- Le immagini sono proprie, di pubblico dominio o con licenza libera, con l'attribuzione; altrimenti si rimanda alla fonte con un collegamento.
+- Immagini (scelta dell'utente del 7 dicembre 2026, più ampia della prima proposta): ammesse copertine dei dischi, foto stampa ufficiali, foto storiche e ogni altra immagine utile al testo. Condizioni:
+  - autore (o fotografo), fonte e, se c'è, licenza in didascalia;
+  - bassa risoluzione per le immagini protette, senza scopo di lucro e solo dove servono alla spiegazione o all'ascolto, nello spirito dell'art. 70 della legge sul diritto d'autore (citazione per critica e insegnamento; comma 1-bis per le immagini a bassa risoluzione a uso didattico);
+  - rimozione su richiesta di chi ne ha i diritti, con una nota nelle note di rilascio.
+
+  Si preferiscono, quando esistono, immagini proprie, di pubblico dominio o con licenza libera. È una valutazione generale, non un parere legale.
 
 La scaletta dettagliata è nell'analisi collegata. I nomi citati sono esempi da verificare, non un canone già scelto.
 
@@ -76,7 +81,7 @@ Dopo l'accettazione, controllare che:
 2. sovrapposizioni e geografie siano dichiarate;
 3. ogni capitolo abbia contesto, cambiamenti del ruolo o del suono, ascolti con dati discografici e fonti. Per il capitolo 1, dove le registrazioni con la chitarra sono rare, bastano le fonti disponibili, con una nota che lo dica;
 4. i musicisti con un percorso d'autore rimandino a Pratica e Teoria senza ripeterne il contenuto;
-5. nessuna pagina contenga trascrizioni, melodie o immagini senza licenza;
+5. nessuna pagina contenga trascrizioni o melodie, e ogni immagine abbia autore e fonte in didascalia (bassa risoluzione se protetta);
 6. il capitolo 9 riporti la data di aggiornamento;
 7. le omissioni siano motivate in una nota editoriale.
 

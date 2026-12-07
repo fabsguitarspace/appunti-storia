@@ -30,7 +30,7 @@ Layout e stile riprendono quelli di Repertorio.
 
 ## Decisioni registrate
 
-- [ADR 0001 — Struttura cronologica con elementi ricorrenti](adr/0001-struttura-volume.md): Proposto, 2026-12-07; rivisto lo stesso giorno. Nove capitoli per periodi e correnti, rimandi ai percorsi d'autore di Pratica e Teoria, regole su ascolti, citazioni e immagini.
+- [ADR 0001 — Struttura cronologica con elementi ricorrenti](adr/0001-struttura-volume.md): Proposto, 2026-12-07; rivisto lo stesso giorno. Nove capitoli per periodi e correnti, rimandi ai percorsi d'autore di Pratica e Teoria, regole su ascolti, citazioni e immagini. Il 7 dicembre 2026 l'utente ha ampliato le immagini ammesse: anche protette, a bassa risoluzione, con autore e fonte e rimozione su richiesta.
 
 ## Analisi disponibili
 
