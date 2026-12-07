@@ -1,7 +1,7 @@
 # Analisi — Struttura del volume sulla chitarra jazz
 
 - Data: 2026-12-07
-- Stato: in analisi
+- Stato: decisione accettata ([ADR 0001](../adr/0001-struttura-volume.md)) il 2026-12-07. Capitoli non ancora creati.
 - Ambito e richiesta: proporre una panoramica di capitoli e sezioni che racconti l'evoluzione storica della chitarra jazz dalle origini del Novecento alla scena attuale. Questa proposta definisce l'architettura editoriale; non approva ancora la scaletta né modifica le pagine pubblicate.
 
 ## Problema e risultato atteso
@@ -14,7 +14,7 @@ Risultato atteso: una scaletta leggibile, con periodi orientativi, sezioni per c
 
 ### Stato del progetto
 
-- Prima di questa proposta, `Docs/README.md` indicava come da decidere perimetro, indice e impostazione didattica; ora registra la scaletta come proposta in attesa di decisione.
+- Prima di questa proposta, `Docs/README.md` indicava come da decidere perimetro, indice e impostazione didattica; ora registra la scaletta accettata con l'ADR 0001.
 - `src/docs/index.rst` include al momento solo introduzione e note di rilascio; i capitoli storici non esistono.
 - `Docs/architettura.md` descrive un volume Sphinx/Read the Docs senza pipeline musicale. La scaletta non richiede nuove dipendenze tecniche.
 - Il flusso locale ARCHITECT richiede di documentare analisi e ADR in `Docs` e chiarisce che una proposta non equivale a una decisione accettata. Perciò questo lavoro non inserisce ancora pagine di capitolo nell'indice pubblicato.
@@ -44,8 +44,8 @@ Fonti web consultate il 7 dicembre 2026. La scaletta è un'ipotesi editoriale ba
 
 - Sorgenti coinvolte: per ora solo questa analisi, il successivo ADR e l'indice documentale in `Docs/README.md`. Nessun file in `src/docs/` viene cambiato prima dell'accettazione.
 - Struttura tecnica: non servono nuove dipendenze, LilyPond, audio incorporato o risorse musicali generate. Il normale toctree Sphinx basterà una volta approvati i capitoli.
-- Rapporto con i volumi fratelli: Storia fornisce contesto e cronologia. Rimanda a Teoria per i concetti armonici e a Pratica per le applicazioni strumentali, senza duplicarne gli esercizi. Per i dieci chitarristi con un percorso d'autore, Storia racconta contesto e ruolo e rimanda al percorso; quando i capitoli esistono, i percorsi di Pratica e Teoria rimandano a loro volta al capitolo di Storia. I collegamenti a Repertorio possono guidare l'ascolto degli standard.
-- Ascolti e materiali: niente trascrizioni, melodie o audio tratto da registrazioni; ascolti con dati discografici e, se c'è, un collegamento YouTube come in Repertorio; citazioni brevi con fonte; immagini anche protette (copertine, foto stampa, foto storiche), a bassa risoluzione, con autore e fonte e rimozione su richiesta, per scelta dell'utente del 7 dicembre 2026 (dettagli nell'ADR 0001).
+- Rapporto con i volumi fratelli: Storia fornisce contesto e cronologia. Rimanda a Teoria per i concetti armonici e a Pratica per le applicazioni strumentali, senza duplicarne gli esercizi. Per i dieci chitarristi con un percorso d'autore, Storia racconta contesto e ruolo senza ripetere il percorso. I rimandi fra Storia e gli altri volumi, nei due sensi, sono consigliati ma non obbligatori (scelta dell'utente del 7 dicembre 2026). I collegamenti a Repertorio possono guidare l'ascolto degli standard.
+- Ascolti e materiali: niente trascrizioni, melodie o audio tratto da registrazioni; ascolti tramite YouTube come in Repertorio, ciascuno con i dati del disco e un'immagine, di norma la copertina (scelta dell'utente del 7 dicembre 2026); citazioni brevi con fonte; immagini anche protette (copertine, foto stampa, foto storiche), a bassa risoluzione, con autore e fonte e rimozione su richiesta, per scelta dell'utente del 7 dicembre 2026 (dettagli nell'ADR 0001).
 - Costo principale: ricerca documentaria e cura della selezione di ascolti; il capitolo contemporaneo richiederà aggiornamenti periodici.
 
 ## Alternative e criteri di confronto
@@ -59,7 +59,7 @@ Criteri: copertura dal primo Novecento a oggi; chiarezza della cronologia; atten
 
 ## Raccomandazione
 
-Adottare come proposta la quarta alternativa: nove capitoli cronologici con date orientative e correnti sovrapposte, più quattro elementi ricorrenti: ascolto guidato, strumenti e suono, geografie e circuiti, passaggio al capitolo successivo. Il nono capitolo va dagli anni 1990 a oggi: la parte sulla scena attuale è un quadro datato e aggiornabile, non un verdetto definitivo sul presente. Rispetto alla prima stesura del 7 dicembre 2026, la revisione dello stesso giorno ha separato free e improvvisazione libera (capitolo 7, ora dagli anni 1960) da post-bop e tradizioni acustiche (capitolo 8) e ha riunito nuove generazioni e scena attuale nel capitolo 9: i temi di scuole, rete e circuiti non bastavano a fare un capitolo a sé.
+Adottare come proposta la quarta alternativa: dieci capitoli cronologici con date orientative e correnti sovrapposte, più quattro elementi ricorrenti: ascolto guidato, strumenti e suono, geografie e circuiti, passaggio al capitolo successivo. Il decimo capitolo è dedicato alla scena attuale, come quadro datato e aggiornabile, non come verdetto definitivo sul presente. Rispetto alla prima stesura del 7 dicembre 2026, la revisione dello stesso giorno ha separato free e improvvisazione libera (capitolo 7, ora dagli anni 1960) da post-bop e tradizioni acustiche (capitolo 8) e ha riunito nuove generazioni e scena attuale nel capitolo 9. Lo stesso giorno l'utente ha chiesto un capitolo a sé per la scena attuale: il capitolo 9 copre gli anni 1990–2010, il 10 il presente.
 
 ### Panoramica proposta
 
@@ -118,7 +118,7 @@ Adottare come proposta la quarta alternativa: nove capitoli cronologici con date
 - La chitarra nel free jazz statunitense: Sonny Sharrock e altri casi da verificare.
 - L'improvvisazione libera europea: Derek Bailey e i suoi circuiti.
 - Timbro, rumore, tecniche estese e rapporto con le avanguardie.
-- Che cosa passa di qui alle generazioni successive, fino al capitolo 9.
+- Che cosa passa di qui alle generazioni successive, fino ai capitoli 9 e 10.
 
 #### 8. Post-bop, acustica e tradizioni rinnovate (fine anni 1960–2000)
 
@@ -128,12 +128,17 @@ Adottare come proposta la quarta alternativa: nove capitoli cronologici con date
 - Riscoperta e trasformazione delle tradizioni manouche: Biréli Lagrène.
 - Percorsi eclettici fra jazz e musiche americane: Bill Frisell.
 
-#### 9. Dagli anni 1990 a oggi: nuove generazioni e scena attuale (quadro aggiornato al 2026)
+#### 9. Nuove generazioni e nuove reti (anni 1990–2010)
 
-- Scuole, conservatori, festival, etichette e circuiti internazionali; registrazione domestica, internet e distribuzione digitale.
+- Scuole, conservatori, festival, etichette e circuiti internazionali; registrazione domestica, internet e nuovi modi di studiare e pubblicare.
 - Nuove generazioni: Kurt Rosenwinkel, Nels Cline, Lage Lund e altri percorsi; influenze incrociate e pluralità stilistica.
 - Scene statunitensi, europee, latinoamericane, africane e asiatiche: includere casi solo quando siano sostenuti da fonti specifiche, senza usarli come una generica categoria “world”.
-- La scena attuale come convivenza di correnti, non una nuova scuola unica: ritratti brevi e comparabili scelti per differenze di approccio e documentabilità; Mary Halvorson è una pista possibile, non una scelta vincolante.
+
+#### 10. La scena attuale (dal 2010 a oggi; quadro aggiornato al 2026)
+
+- Convivenza di correnti, non una nuova scuola unica: post-bop, improvvisazione sperimentale, tradizione acustica, musica composta e contaminazioni.
+- Strumenti, effetti, registrazione e distribuzione digitale; ensemble e collaborazioni transnazionali.
+- Ritratti brevi e comparabili di musicisti attivi, scelti per differenze di approccio e documentabilità; Mary Halvorson è una pista possibile, non una scelta vincolante.
 - Data di verifica visibile e regola di revisione periodica di discografie, progetti e attività.
 
 #### Chiusura e apparati
@@ -143,7 +148,7 @@ Adottare come proposta la quarta alternativa: nove capitoli cronologici con date
 
 ### Elementi ricorrenti, senza schema rigido
 
-- **Ascolto guidato:** pochi brani per sezione, con anno e contesto della registrazione, formazione, ciò che si ascolta e fonte discografica verificabile.
+- **Ascolto guidato:** pochi brani per sezione, ciascuno con collegamento YouTube, dati del disco (interpreti, titolo, album, etichetta, anno), immagine (di norma la copertina), formazione, contesto della registrazione e che cosa ascoltare.
 - **Strumenti e suono:** costruzione, amplificazione e tecnologie solo quando spiegano un cambiamento musicale documentato.
 - **Geografie e circuiti:** luogo, istituzioni, comunità, migrazioni e condizioni di lavoro pertinenti al caso.
 - **Passaggio di consegne:** una domanda o un confronto che collega la sezione successiva senza suggerire che una corrente cancelli la precedente.
@@ -154,19 +159,19 @@ Non ogni capitolo deve contenere tutti gli elementi: servono a mantenere coerenz
 
 ### Rubrica editoriale iniziale
 
-Per ogni capitolo, il revisore verifica presenza di: (1) periodo e contesto geografico; (2) cambiamenti nel ruolo o nel suono della chitarra; (3) almeno due registrazioni o fonti musicali ascoltabili, con dati discografici controllati quando disponibili; per il capitolo 1, dove le registrazioni con la chitarra sono rare, bastano le fonti disponibili con una nota che lo dica; (4) musicisti, ensemble e/o costruttori rappresentativi con ragione della selezione; (5) relazioni con tecnologia, circuiti e società quando pertinenti; (6) fonti verificabili per affermazioni storiche; (7) collegamento al capitolo successivo o a un filone contemporaneo; (8) rimando ai percorsi d'autore di Pratica e Teoria per i musicisti che ne hanno uno; (9) nessuna trascrizione o melodia; ogni immagine con autore e fonte in didascalia.
+Per ogni capitolo, il revisore verifica presenza di: (1) periodo e contesto geografico; (2) cambiamenti nel ruolo o nel suono della chitarra; (3) almeno due registrazioni o fonti musicali ascoltabili, con dati discografici controllati quando disponibili; per il capitolo 1, dove le registrazioni con la chitarra sono rare, bastano le fonti disponibili con una nota che lo dica; (4) musicisti, ensemble e/o costruttori rappresentativi con ragione della selezione; (5) relazioni con tecnologia, circuiti e società quando pertinenti; (6) fonti verificabili per affermazioni storiche; (7) collegamento al capitolo successivo o a un filone contemporaneo; (8) per i musicisti con un percorso d'autore, nessuna ripetizione di Pratica e Teoria (il rimando è consigliato, non obbligatorio); (9) nessuna trascrizione o melodia; ogni immagine con autore e fonte in didascalia.
 
 Un elemento non pertinente può essere omesso solo con una nota editoriale breve che spieghi il motivo. La rubrica valuta completezza e tracciabilità, non assegna punteggi soggettivi al valore artistico. La scelta del corpus rimane una decisione editoriale da motivare, non una conseguenza automatica del numero di nomi.
 
 ## Piano di verifica ed eventuale attuazione
 
-1. Confermare o rivedere perimetro e proposta dell'ADR 0001.
+1. ~~Confermare o rivedere perimetro e proposta dell'ADR 0001.~~ Fatto: accettato il 7 dicembre 2026.
 2. Per ogni capitolo, redigere una bibliografia di base con fonti storiche, discografiche e d'archivio; verificare date e contesti prima della stesura.
 3. Preparare una tabella di copertura periodo × geografia × ruolo × suono/tecnologia × fonti, segnalando vuoti come questioni aperte invece di riempirli con supposizioni.
 4. Solo dopo l'accettazione, creare i file dei capitoli, aggiungerli al toctree e applicare la rubrica come lista di completezza.
 5. Definire per il capitolo contemporaneo una data di aggiornamento e una frequenza di revisione compatibile con il tempo editoriale.
 
-Criteri di accettazione: tutte le date richieste sono coperte; le sovrapposizioni sono dichiarate; i filoni extra-statunitensi non sono relegati a note marginali; la distinzione dai volumi Teoria, Pratica e Repertorio è chiara; gli esempi d'ascolto e i fatti hanno fonti; ogni omissione strutturale è motivata.
+Criteri di accettazione: tutte le date richieste sono coperte; le sovrapposizioni sono dichiarate; i filoni extra-statunitensi non sono relegati a note marginali; la distinzione dai volumi Teoria, Pratica e Repertorio è chiara, anche senza rimandi obbligatori; gli esempi d'ascolto e i fatti hanno fonti; ogni omissione strutturale è motivata.
 
 ## Collegamenti
 

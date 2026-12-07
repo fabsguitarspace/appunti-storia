@@ -1,6 +1,6 @@
 # ADR 0001 — Struttura cronologica con elementi ricorrenti
 
-- Stato: Proposto
+- Stato: Accettato il 2026-12-07
 - Data: 2026-12-07
 - Decisore: utente responsabile dei progetti
 - Ambito: questo progetto; rapporto con Teoria, Pratica e Repertorio
@@ -26,13 +26,13 @@ I volumi fratelli trattano già molti dei musicisti della scaletta:
 3. **Cronologia di biografie.** È intuitiva, ma riduce la storia a un canone di grandi nomi e isola tecnologia, geografie e condizioni sociali.
 4. **Cronologia per periodi e correnti, con elementi ricorrenti.** Tiene insieme l'arco storico e i confronti, dichiara le sovrapposizioni e permette di aggiornare la scena attuale. Richiede fonti solide e attenzione alle ripetizioni.
 
-## Decisione proposta
+## Decisione
 
-Adottare l'opzione 4.
+Si adotta l'opzione 4, accettata dall'utente il 7 dicembre 2026 con le modifiche dello stesso giorno (immagini, capitolo 10, ascolti, rimandi facoltativi).
 
 **Lettore e uso.** Il volume si rivolge, come gli altri, a chi studia la chitarra jazz. Si legge, con compiti d'ascolto guidato; non contiene esercizi sulla tastiera, che restano in Pratica. La lunghezza dei capitoli si fissa con il primo capitolo scritto.
 
-**Struttura.** Un'apertura, nove capitoli e una chiusura con apparati. Ogni capitolo segue un periodo e le sue correnti; le date sono orientative e i periodi possono sovrapporsi.
+**Struttura.** Un'apertura, dieci capitoli e una chiusura con apparati. Ogni capitolo segue un periodo e le sue correnti; le date sono orientative e i periodi possono sovrapporsi.
 
 - Apertura — Come leggere questa storia.
 1. Tra banjo e chitarra: le premesse (circa 1900–1920).
@@ -43,17 +43,20 @@ Adottare l'opzione 4.
 6. Elettricità espansa: jazz-rock, fusion e funk (metà anni 1960–anni 1980).
 7. Fuori dalle forme: free jazz e improvvisazione libera (anni 1960–1990).
 8. Post-bop, acustica e tradizioni rinnovate (fine anni 1960–2000).
-9. Dagli anni 1990 a oggi: nuove generazioni e scena attuale (quadro aggiornato al 2026).
+9. Nuove generazioni e nuove reti (anni 1990–2010).
+10. La scena attuale (dal 2010 a oggi; quadro aggiornato al 2026). Capitolo a sé per scelta dell'utente del 7 dicembre 2026.
 - Chiusura — sintesi per temi, linea del tempo, guida d'ascolto, glossario, bibliografia, indice di musicisti ed ensemble.
 
 **Elementi ricorrenti**, usati quando sono pertinenti: ascolto guidato; strumenti e suono; geografie e circuiti; passaggio al capitolo successivo. Due criteri valgono in ogni capitolo: le scene fuori dagli Stati Uniti e le musiciste si trattano nel capitolo del loro periodo, non in sezioni separate.
 
-**Musicisti con un percorso d'autore.** Storia ne racconta contesto, ruolo e cambiamenti del suono, e rimanda al percorso di Pratica (e di Teoria) per lo studio del linguaggio, senza ripeterne analisi ed esercizi. Collocazione: Reinhardt e Christian nel cap. 3; Hall, Montgomery e Benson nel cap. 5 (Benson anche nel 6); Metheny, Scofield e McLaughlin nel cap. 6; Martino e Pass nel cap. 8.
+**Rimandi fra i volumi.** I rimandi da Storia agli altri volumi, e dagli altri volumi a Storia, sono consigliati ma non obbligatori (scelta dell'utente del 7 dicembre 2026).
+
+**Musicisti con un percorso d'autore.** Storia ne racconta contesto, ruolo e cambiamenti del suono, senza ripetere analisi ed esercizi dei percorsi; dove è utile rimanda al percorso di Pratica (e di Teoria) per lo studio del linguaggio. Collocazione: Reinhardt e Christian nel cap. 3; Hall, Montgomery e Benson nel cap. 5 (Benson anche nel 6); Metheny, Scofield e McLaughlin nel cap. 6; Martino e Pass nel cap. 8.
 
 **Ascolti e materiali.**
 
 - Niente trascrizioni di assoli o temi, niente audio tratto da registrazioni, niente melodie in alcuna forma, come negli altri volumi.
-- Ogni ascolto riporta i dati discografici (interpreti, titolo, album o versione, anno) e, quando c'è, un collegamento YouTube, con le regole dell'ADR 0002 di Repertorio.
+- Gli ascolti si danno tramite YouTube (scelta dell'utente del 7 dicembre 2026). Ogni ascolto ha il collegamento YouTube, con le regole dell'ADR 0002 di Repertorio; i dati del disco (interpreti, titolo, album o versione, etichetta, anno); un'immagine, di norma la copertina del disco, alle condizioni del punto sulle immagini. Se un ascolto non è su YouTube restano dati e immagine, con una nota.
 - Le citazioni da libri, interviste e articoli sono brevi e con la fonte.
 - Immagini (scelta dell'utente del 7 dicembre 2026, più ampia della prima proposta): ammesse copertine dei dischi, foto stampa ufficiali, foto storiche e ogni altra immagine utile al testo. Condizioni:
   - autore (o fotografo), fonte e, se c'è, licenza in didascalia;
@@ -68,24 +71,24 @@ La scaletta dettagliata è nell'analisi collegata. I nomi citati sono esempi da 
 
 - L'indice pubblicato e i capitoli restano invariati finché la proposta non viene accettata.
 - Se accettata, si realizza con pagine reStructuredText e toctree Sphinx; nessuna nuova dipendenza e nessuna pipeline musicale.
-- Le pagine dei percorsi d'autore di Pratica e Teoria ricevono, quando i capitoli esistono, un rimando al capitolo di Storia corrispondente. Va registrato nelle note di rilascio di quei volumi.
-- Il capitolo 9 richiede manutenzione periodica: mostra la data dell'ultima verifica.
+- Quando i capitoli esistono, le pagine dei percorsi d'autore di Pratica e Teoria possono ricevere un rimando al capitolo di Storia corrispondente; non è obbligatorio. Ogni rimando aggiunto va nelle note di rilascio di quel volume.
+- Il capitolo 10 richiede manutenzione periodica: mostra la data dell'ultima verifica.
 - Ogni capitolo richiede una ricerca mirata, anche su scene, archivi e musiciste poco presenti nelle fonti generali. Non si presume una copertura geografica completa.
 - La scelta dei musicisti e degli ascolti è motivata dalla loro funzione storica e dalle fonti, non da classifiche.
 
 ## Verifica
 
-Dopo l'accettazione, controllare che:
+Prima di pubblicare ogni capitolo, controllare che:
 
 1. l'arco dai primi del Novecento al presente sia coperto;
 2. sovrapposizioni e geografie siano dichiarate;
 3. ogni capitolo abbia contesto, cambiamenti del ruolo o del suono, ascolti con dati discografici e fonti. Per il capitolo 1, dove le registrazioni con la chitarra sono rare, bastano le fonti disponibili, con una nota che lo dica;
-4. i musicisti con un percorso d'autore rimandino a Pratica e Teoria senza ripeterne il contenuto;
+4. le pagine sui musicisti con un percorso d'autore non ripetano il contenuto di Pratica e Teoria (il rimando è facoltativo);
 5. nessuna pagina contenga trascrizioni o melodie, e ogni immagine abbia autore e fonte in didascalia (bassa risoluzione se protetta);
-6. il capitolo 9 riporti la data di aggiornamento;
+6. il capitolo 10 riporti la data di aggiornamento;
 7. le omissioni siano motivate in una nota editoriale.
 
-Questioni aperte: lunghezza dei capitoli; frequenza di revisione del capitolo 9; bibliografia di base per ogni capitolo.
+Questioni aperte: lunghezza dei capitoli; frequenza di revisione del capitolo 10; bibliografia di base per ogni capitolo.
 
 ## Collegamenti
 

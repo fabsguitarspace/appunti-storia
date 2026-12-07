@@ -1,6 +1,6 @@
 # KB ARCHITECT — Appunti di Storia
 
-Aggiornamento: 7 dicembre 2026. Esiste lo **scheletro** del volume: configurazione Sphinx e Read the Docs, homepage, introduzione (prefazione e «Come nascono questi appunti», riprese da Repertorio), note di rilascio e il test delle note di rilascio. Argomento e titolo sono definiti; perimetro, indice e impostazione didattica sono in valutazione nella proposta collegata qui sotto.
+Aggiornamento: 7 dicembre 2026. Esiste lo **scheletro** del volume: configurazione Sphinx e Read the Docs, homepage, introduzione (prefazione e «Come nascono questi appunti», riprese da Repertorio), note di rilascio e il test delle note di rilascio. Argomento e titolo sono definiti; struttura in dieci capitoli, lettore, ascolti e immagini sono decisi con l'ADR 0001, accettato il 7 dicembre 2026. I capitoli non sono ancora stati scritti.
 
 Versione: **0.1** (`VERSIONE` in `src/docs/conf.py`), MAJOR.MINOR.PATCH come negli altri volumi: la patch conta i commit successivi all'ultimo cambio di quella riga e la data è quella dell'ultimo commit (`src/docs/versione_git.py`, copia identica degli altri volumi).
 
@@ -30,11 +30,11 @@ Layout e stile riprendono quelli di Repertorio.
 
 ## Decisioni registrate
 
-- [ADR 0001 — Struttura cronologica con elementi ricorrenti](adr/0001-struttura-volume.md): Proposto, 2026-12-07; rivisto lo stesso giorno. Nove capitoli per periodi e correnti, rimandi ai percorsi d'autore di Pratica e Teoria, regole su ascolti, citazioni e immagini. Il 7 dicembre 2026 l'utente ha ampliato le immagini ammesse: anche protette, a bassa risoluzione, con autore e fonte e rimozione su richiesta.
+- [ADR 0001 — Struttura cronologica con elementi ricorrenti](adr/0001-struttura-volume.md): Accettato, 2026-12-07, dopo le revisioni dello stesso giorno. Dieci capitoli per periodi e correnti, il decimo sulla scena attuale; ascolti tramite YouTube con dati del disco e immagine; rimandi fra i volumi consigliati ma non obbligatori; regole su citazioni e immagini. Il 7 dicembre 2026 l'utente ha ampliato le immagini ammesse: anche protette, a bassa risoluzione, con autore e fonte e rimozione su richiesta.
 
 ## Analisi disponibili
 
-- [Struttura del volume sulla chitarra jazz](analisi/001-struttura-volume-chitarra-jazz.md) — proposta di nove capitoli, in attesa di decisione, rivista il 7 dicembre 2026; collegata all’[ADR 0001](adr/0001-struttura-volume.md).
+- [Struttura del volume sulla chitarra jazz](analisi/001-struttura-volume-chitarra-jazz.md) — proposta di dieci capitoli, accettata il 7 dicembre 2026; collegata all’[ADR 0001](adr/0001-struttura-volume.md).
 
 ## Gestione delle decisioni
 
