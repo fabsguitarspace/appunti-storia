@@ -8,6 +8,8 @@ Realizzati con l'assistenza dell'intelligenza artificiale.
   :maxdepth: 2
 
   1-introduzione
+  come-leggere
+  03-swing-amplificazione
   note-di-rilascio
 
 .. rst-class:: ultimo-aggiornamento

@@ -5,3 +5,4 @@
 # uno script .sh con CRLF non parte su macOS e Linux.
 *.sh text eol=lf
 *.py text eol=lf
+*.jpg binary

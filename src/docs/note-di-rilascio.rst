@@ -10,6 +10,12 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+7 dicembre 2026
+~~~~~~~~~~~~~~~
+
+- Nuova pagina: *Come leggere questa storia*, su periodi che si sovrappongono, cautele sulle parole, ascolti e rapporto con gli altri volumi.
+- Primo capitolo: *Swing, amplificazione e scene parallele* (anni 1930–1940). La chitarra nella sezione ritmica con Freddie Green, il problema del volume, Eddie Durham e Charlie Christian, il Quintette du Hot Club de France con Django Reinhardt e Stéphane Grappelli, con sette ascolti guidati su YouTube e foto, etichette e copertine dell'epoca. Gli altri capitoli arriveranno uno alla volta.
+
 6 dicembre 2026
 ~~~~~~~~~~~~~~~
 

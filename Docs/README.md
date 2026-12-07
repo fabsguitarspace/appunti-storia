@@ -26,6 +26,8 @@ Layout e stile riprendono quelli di Repertorio.
 ## Mappa dei capitoli
 
 - `src/docs/1-introduzione.rst`: prefazione, come nascono questi appunti.
+- `src/docs/come-leggere.rst`: Apertura dell'ADR 0001, «Come leggere questa storia».
+- `src/docs/03-swing-amplificazione.rst`: capitolo 3 dell'ADR 0001, pilota scritto il 7 dicembre 2026. Testo in bozza da rivedere. Collegamenti YouTube dei sette ascolti scelti dall'assistente su richiesta dell'utente il 7 dicembre 2026, verificando nella descrizione di ogni video data ed etichetta della registrazione (per *Solo Flight* la prima take, quella pubblicata nel 1943); dodici immagini scaricate il 7 dicembre 2026 con l'approvazione dell'utente, in `src/docs/immagini/capitolo-03/`: sei da Wikimedia Commons (pubblico dominio o CC BY), sei anteprime dei video YouTube degli ascolti (etichette dei 78 giri e copertine di raccolte), ridotte a 800 px o meno, con autore e fonte in didascalia. L'utente indica anche Discogs come fonte per le copertine. Le immagini di ogni capitolo stanno in `src/docs/immagini/capitolo-NN/`. I file dei capitoli si chiamano `NN-titolo.rst`, con il numero del capitolo nell'ADR.
 - `src/docs/note-di-rilascio.rst`: novità di ogni versione, dalla più recente.
 
 ## Decisioni registrate
