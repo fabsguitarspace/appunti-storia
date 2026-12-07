@@ -3,33 +3,39 @@
 Swing, amplificazione e scene parallele
 =======================================
 
-*Anni 1930–1940*
+*Dai primi anni Trenta ai primi anni Quaranta*
 
-Negli anni dello swing la chitarra vive due storie insieme. Nelle grandi
-orchestre diventa il cuore della sezione ritmica, al posto del banjo, ma
-resta quasi inudibile quando suonano i fiati. Il problema del volume spinge
-musicisti e costruttori a cercare un modo per farla sentire, e alla fine del
-decennio la chitarra elettrica entra nel jazz come voce solista. Intanto, a
-Parigi, un quintetto di soli archi costruisce un altro jazz per chitarra,
-acustico e con radici proprie.
+Negli anni dello swing il ruolo della chitarra dipende da chi le suona
+accanto. Nell'orchestra di Count Basie, Freddie Green tiene insieme la
+pulsazione con contrabbasso, batteria e pianoforte. Nel sestetto di Benny
+Goodman, Charlie Christian usa la chitarra elettrica per dialogare con
+clarinetto e vibrafono. A Parigi, Django Reinhardt e le altre chitarre
+del Quintette du Hot Club de France si dividono accompagnamento e assoli
+con strumenti acustici. Le tre esperienze si sovrappongono e mostrano
+quanto contino organico e arrangiamento, oltre al volume dello strumento.
 
 La chitarra nella sezione ritmica
 ---------------------------------
 
-All'inizio degli anni Trenta molte orchestre sostituiscono il banjo con la
-chitarra. Il banjo ha un attacco secco e penetrante, adatto ai dischi e alle
-sale degli anni Venti; la chitarra ha un suono più morbido, che si fonde con
-il contrabbasso e con la batteria. Insieme cambia anche il modo di sentire il
-tempo: non più due accenti forti per battuta, ma quattro pulsazioni uguali e
-continue.
+Tra la fine degli anni Venti e i primi anni Trenta molte orchestre
+passano dal banjo alla chitarra. L'attacco del banjo emerge facilmente
+nel gruppo e si adatta alla registrazione acustica. Con la diffusione
+dei microfoni, in studio si può riprendere meglio anche il suono più
+morbido della chitarra. Nello stesso periodo molte sezioni ritmiche
+danno continuità a tutti e quattro i movimenti della battuta. Il
+contrabbasso cammina sui quarti, la chitarra ne scandisce il passo e la
+batteria può dare rilievo al secondo e al quarto movimento.
 
-L'esempio più ascoltato di questo modo di suonare è **Freddie Green**, nella
-sezione ritmica di Count Basie dal 1937, con Walter Page al contrabbasso e Jo
-Jones alla batteria. Green suona quattro accordi per battuta su una chitarra
-acustica archtop, con poche note per accordo e un attacco corto. Quasi non lo
-senti come chitarra: lo senti come una spinta del tempo. Il suo ruolo dice
-molto della chitarra dell'epoca: è indispensabile, ma raramente in primo
-piano.
+**Freddie Green** entra nell'orchestra di Count Basie nel 1937. Suona
+quattro colpi brevi per battuta su una chitarra acustica *archtop*, cioè
+con la tavola armonica bombata. Lascia risuonare poche note e accorcia
+gli accordi, così il loro attacco si amalgama con il contrabbasso di
+Walter Page e la batteria di Jo Jones. È più facile cogliere l'effetto
+seguendo come procede l'intera sezione ritmica. Il pianoforte di Basie
+può intervenire con poche frasi perché il tempo è già ben sostenuto.
+In :ref:`Jumpin' at the Woodside <ascolto-woodside>` puoi seguire
+quella pulsazione dall'introduzione del pianoforte fino all'ingresso
+dei fiati.
 
 .. figure:: immagini/capitolo-03/freddie-green-1968.jpg
    :width: 50%
@@ -40,45 +46,55 @@ piano.
 Il problema del volume
 ----------------------
 
-In un'orchestra di quindici elementi una chitarra acustica può accompagnare,
-ma non può fare un assolo che arrivi in fondo alla sala. Le soluzioni
-arrivano per gradi, da più direzioni:
+Quando tutte le sezioni di fiati suonano insieme, una chitarra acustica
+fatica a farsi sentire in sala. Si può farle spazio nell'arrangiamento
+oppure cercare più volume. Negli anni Venti e Trenta costruttori e
+musicisti sperimentano entrambe le cose, sul palco e in studio.
 
-- **corpi più grandi:** le chitarre archtop si allargano e diventano più
-  potenti;
-- **chitarre resofoniche:** un risuonatore metallico dentro la cassa
-  aumenta il volume, senza elettricità;
-- **pickup elettromagnetici:** nei primi anni Trenta compaiono le prime
-  chitarre elettriche in commercio, all'inizio soprattutto chitarre
-  hawaiane da suonare in orizzontale; nel 1936 Gibson mette in vendita la
-  ES-150, una chitarra archtop con pickup che diventerà lo strumento di
-  Charlie Christian.
-
-La chitarra elettrica non ha un solo inventore. È il risultato del lavoro di
-più costruttori e della richiesta di musicisti che volevano farsi sentire
-nelle orchestre e nelle registrazioni.
+- Alcune *archtop* adottano casse più grandi. Nelle chitarre
+  **resofoniche** le corde fanno vibrare un cono metallico che proietta
+  il suono.
+- Un **microfono** raccoglie il suono acustico della chitarra e permette
+  di riprenderlo da vicino anche quando lo strumento è poco potente.
+- Il **pickup elettromagnetico** rileva la vibrazione delle corde
+  metalliche e invia il segnale all'amplificatore. Tra le prime
+  chitarre elettriche in commercio ci sono modelli hawaiani suonati in
+  orizzontale. Nel 1936 Gibson mette in vendita la ES-150, una
+  *archtop* elettrica che diventerà lo strumento di Charlie Christian.
 
 .. figure:: immagini/capitolo-03/gibson-es150-pubblicita.jpg
    :width: 45%
    :alt: Pubblicità Gibson delle chitarre ES-150 ed ES-250 con amplificatore
 
-   Una pubblicità Gibson del 1939–1940 per le chitarre elettriche ES-150 ed ES-250 con l'amplificatore EH-185. Pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gibson_ES-250,_ES-150_with_EH-185_amp_-_magazine_advertisement_in_1939-1940.jpg>`__.
+   Gibson, pubblicità del 1939–1940 per le chitarre elettriche ES-150 ed ES-250 e l'amplificatore EH-185. Pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gibson_ES-250,_ES-150_with_EH-185_amp_-_magazine_advertisement_in_1939-1940.jpg>`__.
 
 I primi chitarristi amplificati
 -------------------------------
 
 **Eddie Durham**, trombonista, chitarrista e arrangiatore, suona con
 l'orchestra di Jimmie Lunceford e poi con Count Basie. In *Hittin' the
-Bottle*, registrato con Lunceford nel 1935, il suo assolo di chitarra è fra
-i primi esempi conservati di una chitarra amplificata in un disco di jazz.
-Nel 1938 Durham suona la chitarra elettrica nelle sedute dei Kansas City
-Five e Six, piccoli gruppi nati dall'orchestra di Basie.
+Bottle*, inciso con Lunceford nel 1935, la sua chitarra affiora
+dall'orchestra per un breve assolo. Le fonti divergono su come fu
+ripresa. Durham raccontava che, quando suonava con Lunceford, il
+direttore avvicinava il microfono alla chitarra con risuonatore.
+Il ricordo descrive come lavoravano insieme. È Dann Baker ad
+attribuire un pickup e un amplificatore a quella specifica
+incisione. [#durham]_ In :ref:`Hittin' the Bottle <ascolto-hittin>`
+puoi sentire il breve spazio che l'arrangiamento riserva alla
+chitarra.
 
-Negli stessi anni **Floyd Smith**, con l'orchestra di Andy Kirk, registra
-*Floyd's Guitar Blues* (1939) su una chitarra hawaiana elettrica. È un'altra
-strada: lo strumento suonato in orizzontale con la barra di metallo, che nel
-jazz resterà minoritaria ma mostra quanto fosse aperta la ricerca di un
-nuovo suono.
+Nelle incisioni del 1938 dei Kansas City Six, piccolo gruppo nato
+dall'orchestra di Basie, i ruoli delle due chitarre sono distinti:
+Green tiene il tempo e Durham interviene con l'elettrica. Il nuovo
+strumento trova spazio accanto alla chitarra ritmica.
+
+Con l'orchestra di Andy Kirk, **Floyd Smith** registra *Floyd's Guitar
+Blues* nel 1939, su una chitarra hawaiana elettrica (*lap steel*).
+Tiene lo strumento in orizzontale e fa scorrere una barra metallica
+sulle corde. Il suono può così scivolare da una nota all'altra, come
+una voce blues. Il pianoforte e l'arrangiamento sono di **Mary Lou
+Williams**. In :ref:`Floyd's Guitar Blues <ascolto-floyd>` senti
+come Smith può cambiare l'intonazione mentre la nota sta già suonando.
 
 .. figure:: immagini/capitolo-03/floyd-smith-dick-wilson.jpg
    :width: 50%
@@ -89,16 +105,32 @@ nuovo suono.
 Charlie Christian
 -----------------
 
-**Charlie Christian** cresce a Oklahoma City e suona nelle band del
-Sud-Ovest. Conosce Eddie Durham e dal 1937 suona la chitarra amplificata.
-Nel 1939 il produttore John Hammond lo presenta a Benny Goodman, che lo
-prende nel suo sestetto e lo fa suonare anche con l'orchestra.
+**Charlie Christian** cresce a Oklahoma City, nei locali del quartiere
+afroamericano di Deep Deuce. Suona nelle orchestre regionali e comincia
+a usare la chitarra amplificata prima che il produttore John Hammond
+lo presenti a Benny Goodman nel 1939. Goodman lo prende nel sestetto
+e gli dà spazio anche con l'orchestra. Il sestetto è un gruppo misto:
+Christian e il vibrafonista Lionel Hampton suonano accanto a Goodman in
+anni in cui le orchestre sono per lo più separate per colore. Goodman
+aveva già portato in pubblico gruppi misti, con il pianista Teddy Wilson
+e con lo stesso Hampton. [#goodman]_
 
-Con Christian la chitarra smette di essere solo accompagnamento. I suoi
-assoli sono linee di note singole, costruite come quelle di un sassofonista:
-frasi lunghe, riff ripetuti presi dal blues, accenti che spingono lo swing.
-L'amplificazione non serve solo a suonare più forte; gli permette di tenere
-le note e di stare alla pari con i fiati.
+Christian lega le note in frasi lunghe e spezza il flusso con brevi
+motivi blues, ripetuti e variati. Con l'amplificatore può lasciare
+durare una nota o cambiare l'intensità del tocco restando udibile.
+In :ref:`Seven Come Eleven <ascolto-seven>` la chitarra ha spazio
+per fraseggiare tra il clarinetto e il vibrafono. In
+:ref:`Solo Flight <ascolto-solo-flight>` Jimmy Mundy le scrive
+intorno un arrangiamento per l'intera orchestra. Nei due brani
+puoi seguire lo stesso tocco mentre cambia il modo in cui il
+gruppo gli risponde.
+
+La chitarrista **Mary Osborne**, che già suona nei locali di Bismarck,
+nel North Dakota, racconta di aver scambiato il suono amplificato di
+Christian per quello di un sax tenore. Nella stessa esibizione
+riconosce una versione di *Honeysuckle Rose* che le ricorda Django
+Reinhardt. L'incontro la spinge a passare alla chitarra elettrica.
+[#osborne]_
 
 .. figure:: immagini/capitolo-03/charlie-christian-1939.jpg
    :width: 45%
@@ -106,51 +138,50 @@ le note e di stare alla pari con i fiati.
 
    Charlie Christian con la Gibson ES-150 al Waldorf-Astoria di New York, ottobre 1939. Foto di Charles B. Nadell, pubblicata da DownBeat; pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Charlie_Christian_(1939-10_Waldorf-Astoria_portrait).jpg>`__.
 
-Fra il 1940 e il 1941 Christian suona di notte nelle jam session di
-Harlem, al Minton's Playhouse, con musicisti come Thelonious Monk e Kenny
-Clarke. Alcune di quelle serate sono state registrate da un appassionato e
-pubblicate anni dopo: lì si sente il linguaggio che porterà al bebop.
-Christian muore di tubercolosi nel 1942, a venticinque anni, dopo poco più
-di due anni di registrazioni.
+Nel 1941 Christian partecipa alle jam session del Minton's Playhouse,
+a Harlem, dove suonano fra gli altri Thelonious Monk e Kenny Clarke.
+Le registrazioni amatoriali di Jerry Newman documentano come
+fraseggia in quel contesto, con più spazio per sviluppare un assolo
+che sui 78 giri di Goodman. Christian muore di tubercolosi nel 1942,
+a venticinque anni.
 
 .. tip::
 
    Il linguaggio di Christian è al centro del percorso
    `Charlie Christian <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/christian.html>`__
-   negli Appunti di Pratica, con esercizi e uno studio conclusivo, e dei
-   `Percorsi d'autore <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/13-percorsi-autore.html>`__
-   negli Appunti di Teoria.
+   negli Appunti di Pratica, con esercizi e uno studio conclusivo. Negli
+   Appunti di Teoria trovi un'`analisi del suo fraseggio <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/13-percorsi-autore.html#autore-christian>`__.
 
-Altre voci della chitarra swing
--------------------------------
+La chitarra nei piccoli gruppi
+------------------------------
 
-La storia della chitarra swing non si esaurisce nei grandi nomi. **Teddy
-Bunn**, con gli Spirits of Rhythm, suona assoli acustici pieni di blues già
-nei primi anni Trenta. **Oscar Moore**, nel trio di Nat King Cole, mostra
-come la chitarra possa dialogare alla pari con il pianoforte in un piccolo
-gruppo senza batteria.
-
-Fra le musiciste, **Mary Osborne** racconta di aver ascoltato Christian alla
-fine degli anni Trenta e di essere passata alla chitarra elettrica; la sua
-carriera di solista si svolge soprattutto nel decennio successivo.
+Dal 1932 **Teddy Bunn** è il chitarrista degli Spirits of Rhythm, un
+gruppo vocale e strumentale che incide per Decca dal 1934. Suona frasi
+blues alla chitarra acustica, negli spazi fra le parti cantate. Dalla
+fine degli anni Trenta **Oscar Moore** suona nel trio di Nat King Cole, dove chitarra,
+pianoforte e contrabbasso condividono la pulsazione senza batteria.
+Moore può accompagnare la voce di Cole e prendere il primo piano quando
+il pianoforte gli lascia spazio. [#piccoli]_
 
 Parigi: il Quintette du Hot Club de France
 ------------------------------------------
 
-Nel 1934 nasce a Parigi il **Quintette du Hot Club de France**, con il
-chitarrista Django Reinhardt e il violinista Stéphane Grappelli. È un
-gruppo di soli archi: violino, chitarra solista, due chitarre ritmiche e
-contrabbasso. Non ci sono fiati né batteria: il tempo lo tengono le
-chitarre, con un accompagnamento secco e percussivo che i francesi
-chiamano *la pompe*.
+Nel 1934 a Parigi l'associazione Hot Club de France, che promuove il
+jazz, sostiene la nascita del **Quintette du Hot Club
+de France**, con il chitarrista Django Reinhardt e il violinista
+Stéphane Grappelli. L'organico è di soli archi. Il contrabbasso e due
+chitarre ritmiche sostengono Django e Grappelli. Le chitarre scandiscono
+i quarti con accordi brevi e percussivi, un accompagnamento noto come
+*la pompe*. In :ref:`Dinah <ascolto-dinah>` segui quegli accordi
+quando il primo piano passa dal violino alla chitarra.
 
 **Django Reinhardt** viene da una famiglia manouche, una comunità romaní,
 ed è cresciuto suonando banjo e chitarra nei locali da ballo di Parigi. Nel
-1928 un incendio nella sua roulotte gli danneggia la mano sinistra: due dita
-restano quasi inutilizzabili. Django costruisce una tecnica intorno a questo
-limite, con arpeggi veloci, ottave e accordi su poche corde. Suona chitarre
-acustiche Selmer, progettate da Mario Maccaferri, con un suono brillante
-che taglia il gruppo senza amplificazione.
+1928 un incendio nella sua roulotte gli lesiona la mano sinistra. Nelle
+linee soliste usa soprattutto indice e medio. Le chitarre acustiche
+Selmer, nate dalla collaborazione con il liutaio Mario Maccaferri,
+hanno un attacco brillante che aiuta le sue frasi a emergere sopra
+l'accompagnamento del quintetto.
 
 .. figure:: immagini/capitolo-03/selmer-maccaferri-laboratorio.jpg
    :width: 45%
@@ -158,19 +189,30 @@ che taglia il gruppo senza amplificazione.
 
    La ricostruzione del laboratorio Selmer-Maccaferri al Musée de la musique di Parigi. Foto di Jean-Pierre Dalbéra, `CC BY 2.0 <https://creativecommons.org/licenses/by/2.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Latelier_Selmer-Maccaferri_(Django_Reinhardt_mus%C3%A9e_de_la_musique)_(8318738087).jpg>`__.
 
-Il Quintette è uno dei primi gruppi europei a imporsi nel jazz con una voce
-propria, non come copia dei modelli americani. Django registra anche con
-musicisti americani in visita, come Coleman Hawkins e Benny Carter nel
-1937. Quando nel 1939 scoppia la guerra, Grappelli resta a Londra e Django
-continua a Parigi con un nuovo quintetto, con il clarinetto al posto del
-violino e, per la prima volta, la batteria: nel 1940, durante
-l'occupazione, registra *Nuages*, che diventa uno dei suoi brani più
-conosciuti.
+Il Quintette porta questa formazione in tournée. A Parigi Django
+registra anche con jazzisti americani di passaggio, tra cui Coleman
+Hawkins e Benny Carter. Quando scoppia la guerra nel 1939, il gruppo è
+a Londra. Grappelli resta in Inghilterra e Django torna in Francia,
+dove forma un nuovo quintetto. Il clarinetto prende il posto del
+violino e la batteria entra nella sezione ritmica, con una sola
+chitarra d'accompagnamento. Durante l'occupazione di Parigi Django
+incide due versioni di *Nuages* nel 1940. Quella di dicembre, con un
+secondo clarinetto, è la versione uscita su 78 giri per l'etichetta
+Swing. In
+:ref:`Nuages <ascolto-nuages>` puoi sentire come cambia la
+sezione ritmica rispetto a *Dinah*.
 
-Sempre a Parigi suona negli anni Trenta il chitarrista argentino **Oscar
-Alemán**, che dirige l'orchestra di Josephine Baker e registra come
-solista prima di tornare in Argentina all'inizio della guerra. La scena
-parigina è un crocevia, non soltanto la scena di Django.
+A Parigi lavora anche il chitarrista argentino **Oscar Alemán**.
+Suona nell'orchestra che accompagna Josephine Baker e incide come
+chitarrista di studio. Il 5 marzo 1935 registra *La cucaracha* con
+la cantante Lina d'Acosta e il pianista Carlos Ríos. Il 31 gennaio
+1936 è di nuovo in studio, questa volta con l'orchestra del
+trombettista americano Bill Coleman, con cui prende un assolo in
+*Joe Louis Stomp*. [#aleman]_
+
+Le due incisioni mostrano come, nella Parigi di quegli anni, un
+chitarrista potesse passare dall'accompagnamento di una cantante
+all'assolo in un'orchestra jazz, da un ingaggio all'altro.
 
 .. tip::
 
@@ -178,28 +220,20 @@ parigina è un crocevia, non soltanto la scena di Django.
    `Django Reinhardt <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/django.html>`__
    negli Appunti di Pratica.
 
-Tre strumenti, tre suoni
-------------------------
-
-Alla fine del decennio convivono tre modi di essere chitarrista jazz, con
-tre strumenti diversi:
-
-- la **chitarra archtop acustica** della sezione ritmica, che lavora sul
-  tempo e quasi non si sente;
-- la **chitarra archtop elettrica**, che porta in primo piano linee di note
-  singole come un fiato;
-- la **chitarra acustica di tipo Selmer**, che nel quintetto di Django è
-  insieme sezione ritmica e voce solista.
-
-Nessuno dei tre sostituisce gli altri. Negli anni successivi Freddie Green
-continuerà a suonare la sua chitarra acustica con Basie, e Django passerà
-alla chitarra elettrica soltanto dopo la guerra.
-
 Ascolti guidati
 ---------------
 
+Per sentire come l'organico cambia il ruolo della chitarra, comincia
+da *Jumpin' at the Woodside* e *Dinah*. In entrambi segui i quarti.
+Con Basie, cerca dove il colpo della chitarra si fonde con il
+contrabbasso e la batteria. In *Dinah* ascolta la stessa pulsazione
+affidata a due chitarre e contrabbasso, mentre violino e chitarra
+solista si alternano in primo piano.
+
 - **Count Basie and His Orchestra** — *Jumpin' at the Woodside* (Decca 2212),
   registrazione del 22 agosto 1938, con Freddie Green alla chitarra.
+
+  .. _ascolto-woodside:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=eLFj-J54l3g>`__
 
@@ -207,14 +241,17 @@ Ascolti guidati
      :width: 200px
      :alt: Etichetta del disco Decca 2212
 
-     Etichetta del 78 giri Decca 2212; fotogramma del video su YouTube di The78Prof.
+     Etichetta del 78 giri Decca 2212, mostrata nel video di The78Prof. L'audio del video proviene da una ristampa su CD.
 
-  Ascolta la sezione ritmica sotto i fiati: la chitarra non fa assoli, ma
-  prova a togliere mentalmente i quattro colpi per battuta e senti che cosa
-  manca.
+  Parti dall'introduzione al pianoforte e tieni il piede sui quarti.
+  Quando entrano i fiati, continua a seguire la pulsazione in basso:
+  l'attacco breve della chitarra si fonde con il passo del contrabbasso.
 
-- **Jimmie Lunceford and His Orchestra** — *Hittin' the Bottle* (Decca),
-  registrazione del 1935, con Eddie Durham alla chitarra e Sy Oliver alla voce.
+- **Jimmie Lunceford and His Orchestra** — *Hittin' the Bottle* (Decca
+  765), registrazione del 30 settembre 1935, con Eddie Durham alla
+  chitarra e Sy Oliver alla voce.
+
+  .. _ascolto-hittin:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=cn30Z-hKEsg>`__
 
@@ -222,14 +259,18 @@ Ascolti guidati
      :width: 200px
      :alt: Copertina della raccolta The Decca Singles 1935-1937 di Jimmie Lunceford
 
-     Copertina della raccolta *The Decca Singles 1935–1937* (Universal Music); fotogramma del video su YouTube di Universal Music.
+     Copertina della ristampa *The Decca Singles Vol. 2: 1935–1937* (Universal Music), mostrata nel video ufficiale.
 
-  Ascolta l'assolo di chitarra: il suono è ancora sottile, ma la
-  chitarra prova già a stare davanti all'orchestra.
+  Cerca l'intervento della chitarra e ascolta quanto spazio le lascia
+  l'orchestra. Confronta la brevità di quell'intervento con lo spazio
+  che la chitarra ha per tutto *Floyd's Guitar Blues*.
 
 - **Andy Kirk and His Twelve Clouds of Joy** — *Floyd's Guitar Blues*
-  (Decca), registrazione del 16 marzo 1939, con Floyd Smith alla chitarra
-  hawaiana elettrica e Mary Lou Williams al pianoforte.
+  (Decca 2483), registrazione del 16 marzo 1939, con Floyd Smith alla
+  chitarra hawaiana elettrica e Mary Lou Williams al pianoforte e
+  all'arrangiamento.
+
+  .. _ascolto-floyd:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=rhwwXF3aWHs>`__
 
@@ -237,29 +278,35 @@ Ascolti guidati
      :width: 200px
      :alt: Etichetta del disco Brunswick 02789
 
-     Etichetta dell'edizione inglese Brunswick 02789; fotogramma del video su YouTube di Jazz Crazy.
+     Etichetta dell'edizione britannica Brunswick 02789, il disco da cui Jazz Crazy ha ricavato l'audio del video.
 
-  Ascolta le note tenute e i glissati della barra: un suono elettrico
-  diverso da quello che si imporrà nel jazz.
+  Segui la prima frase della chitarra. Quando Smith fa scivolare una
+  nota verso la successiva, prova a distinguere il movimento della
+  barra dal nuovo attacco di plettro.
 
-- **Benny Goodman Sextet** — *Seven Come Eleven* (Columbia), registrazione
-  del 1939, con Charlie Christian alla chitarra e Lionel Hampton al
-  vibrafono.
+- **Benny Goodman Sextet** — *Seven Come Eleven* (Columbia 35349,
+  matrice WCO 26286-A), registrazione del 22 novembre 1939, con Charlie Christian alla
+  chitarra e Lionel Hampton al vibrafono.
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=LpcEvSTkSeM>`__
+  .. _ascolto-seven:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=Vl-kTT5ylDM>`__
 
   .. figure:: immagini/capitolo-03/goodman-seven-come-eleven.jpg
      :width: 200px
      :alt: Copertina della raccolta The Genius of the Electric Guitar di Charlie Christian
 
-     Copertina della raccolta *The Genius of the Electric Guitar* (Columbia); fotogramma del video su YouTube di Columbia.
+     Copertina della raccolta *The Genius of the Electric Guitar* (Columbia, 1987), che ristampa le incisioni di Christian con Goodman. Il video collegato è invece il trasferimento del 78 giri originale, pubblicato dal canale Hot Jazz 78rpms.
 
-  Ascolta come Christian costruisce le frasi con riff brevi ripetuti e
-  variati, alla pari con il clarinetto e il vibrafono.
+  Segui il riff del tema, poi ascolta come Christian alterna motivi
+  brevi e frasi più lunghe quando arriva il suo assolo. Tieni il tempo
+  con il piede e senti dove cadono gli accenti rispetto ai quarti.
 
-- **Benny Goodman and His Orchestra** — *Solo Flight* (Columbia),
-  registrazione del 4 marzo 1941, pubblicata alla fine del 1943, con
-  Charlie Christian alla chitarra e l'arrangiamento di Jimmy Mundy.
+- **Benny Goodman and His Orchestra** — *Solo Flight* (Columbia 36684),
+  prima take del 4 marzo 1941, pubblicata nel 1943, con Charlie
+  Christian alla chitarra e l'arrangiamento di Jimmy Mundy.
+
+  .. _ascolto-solo-flight:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=AeDRtF0tUSg>`__
 
@@ -267,14 +314,19 @@ Ascolti guidati
      :width: 200px
      :alt: Etichetta del disco Columbia 36684
 
-     Etichetta del 78 giri Columbia 36684; fotogramma del video su YouTube di The78Prof.
+     Etichetta del 78 giri Columbia 36684, mostrata nel video di The78Prof.
 
-  Qui la chitarra elettrica è la solista di tutta l'orchestra: è il
-  risultato del percorso iniziato con il problema del volume.
+  Parti dall'attacco della chitarra, all'inizio. Al primo intervento
+  dei fiati, continua a seguire Christian. Ascolta dove l'orchestra
+  gli risponde e dove suona sotto la sua frase. Confronta la risposta
+  dei fiati con lo spazio che aveva nel sestetto.
 
 - **Quintette du Hot Club de France** — *Dinah* (Ultraphone AP 1422),
-  registrazione del dicembre 1934, con Django Reinhardt e Stéphane
-  Grappelli.
+  registrazione di fine dicembre 1934, con Django Reinhardt e Stéphane
+  Grappelli, Joseph Reinhardt e Roger Chaput alle chitarre ritmiche
+  e Louis Vola al contrabbasso.
+
+  .. _ascolto-dinah:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=yWHCdrCSzys>`__
 
@@ -282,14 +334,18 @@ Ascolti guidati
      :width: 360px
      :alt: Etichetta Telefunken del disco e foto del Quintette du Hot Club de France
 
-     Etichetta dell'edizione tedesca Telefunken e foto del Quintette; fotogramma del video su YouTube di Plattenkiste.
+     Il video di Plattenkiste mostra il Quintette e il 78 giri dell'edizione tedesca Telefunken A 1959. La stessa incisione uscì su Ultraphone AP 1422.
 
-  Ascolta le due chitarre ritmiche: fanno il lavoro di pianoforte e
-  batteria. Poi ascolta come Django passa dagli accordi alle linee veloci.
+  Segui l'attacco breve delle chitarre ritmiche mentre cambia il solista.
+  Cerca di distinguere gli accordi secchi dietro le note tenute di
+  Grappelli. Ritrova lo stesso accompagnamento quando passa in primo
+  piano la chitarra di Django.
 
 - **Django Reinhardt et le Quintette du Hot Club de France** — *Nuages*
   (Swing), registrazione del 13 dicembre 1940, con i clarinetti di Hubert
   Rostaing e Alix Combelle e Pierre Fouad alla batteria.
+
+  .. _ascolto-nuages:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=Fq-t9TVbthc>`__
 
@@ -297,22 +353,40 @@ Ascolti guidati
      :width: 200px
      :alt: Django Reinhardt con la chitarra
 
-     Django Reinhardt all'Aquarium di New York nel 1946, durante la tournée americana con Duke Ellington. Foto di William P. Gottlieb, pubblico dominio, Library of Congress, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Django_Reinhardt_(Gottlieb_07301).jpg>`__.
+     Ritratto di Django Reinhardt all'Aquarium di New York nel 1946, sei anni dopo l'incisione di *Nuages*, durante la tournée americana con Duke Ellington. Foto di William P. Gottlieb, pubblico dominio, Library of Congress, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Django_Reinhardt_(Gottlieb_07301).jpg>`__.
 
-  Ascolta il tema suonato lento, con il vibrato e le note tenute: Django
-  non è soltanto velocità.
+  Riconosci i clarinetti all'inizio, poi ascolta gli armonici con cui
+  Django apre il suo assolo. Quando torna il tema, confronta il peso
+  della batteria e della chitarra ritmica con la pulsazione di *Dinah*.
 
 Verso il capitolo successivo
 ----------------------------
 
-Le serate al Minton's in cui suonava Charlie Christian sono uno dei luoghi
-in cui nasce il bebop. Che cosa succede alla chitarra quando il jazz
-diventa più veloce, più complesso e si sposta dalle sale da ballo ai club?
-È la domanda del capitolo sul bebop e sui piccoli gruppi del dopoguerra.
+Nelle jam del Minton's i solisti possono sviluppare frasi più a lungo
+e farle correre sopra gli accordi di brani che tutti conoscono. Da
+esperienze come questa nasce il bebop. Il prossimo capitolo segue la
+chitarra nei piccoli gruppi del dopoguerra, dove passa
+dall'accompagnamento all'assolo anche nel giro di poche battute.
 
 Fonti
 -----
 
-- Smithsonian Lemelson Center, `The Invention of the Electric Guitar <https://invention.si.edu/invention-stories/invention-electric-guitar>`__.
-- Library of Congress, `Le Jazz Hot! <https://blogs.loc.gov/nls-music-notes/2017/01/le-jazz-hot/>`__.
-- Blue Note, `Charlie Christian <https://www.bluenote.com/artist/charlie-christian/>`__.
+- Per la sezione ritmica di Basie, l'`intervista di Stanley Dance a Freddie Green <https://w.freddiegreen.org/interviews/dance.html>`__ e Whitney Balliett, `Goodbyes and Other Messages <https://w.freddiegreen.org/book/balliett.html>`__.
+- Per gli strumenti, lo Smithsonian Lemelson Center, `The Invention of the Electric Guitar <https://invention.si.edu/invention-stories/invention-electric-guitar>`__, e la `scheda della Gibson ES-150 <https://americanhistory.si.edu/collections/object/nmah_608100>`__ del National Museum of American History.
+- Per le incisioni statunitensi, Brian Rust, `Jazz and Ragtime Records (1897–1942) <https://archive.org/details/rust_jazz-records_free-edition-6>`__, 6ª edizione. Il National Museum of American History conserva un esemplare di `Floyd's Guitar Blues <https://americanhistory.si.edu/collections/object/nmah_1058934>`__.
+- Per Christian, l'`Oklahoma Music Trail <https://www.travelok.com/music-trail/artists/charlie-christian>`__, la biografia di `Blue Note <https://www.bluenote.com/artist/charlie-christian/>`__ e le `registrazioni del Minton's <https://sirismm.si.edu/EADpdfs/CFCH.ASCH.pdf#page=3678>`__ nel catalogo dello Smithsonian.
+- Per Reinhardt, il dossier della Cité de la musique `Django Reinhardt, Paris swing <https://drop.philharmoniedeparis.fr/CMDE/CMDE000002800/pdf/Itinerance-Exposition-django-Reinhardt-anglais.pdf>`__, Paul Vernon, `Jean ‘Django’ Reinhardt: A Contextual Bio-Discography <https://api.pageplace.de/preview/DT0400.9781351561730_A30395391/preview-9781351561730_A30395391.pdf#page=11>`__ per *Dinah* e, per le due sedute di *Nuages* del 1940, la scheda `Nuages <https://en.wikipedia.org/wiki/Nuages>`__ di Wikipedia e il volume 10 dell'`Intégrale Django Reinhardt <https://musicbrainz.org/release/8e138888-fcd9-4738-bbef-c0947dc5cbea>`__ su MusicBrainz.
+- Per Alemán, Sergio Pujol, `Las grabaciones europeas de Oscar Aleman <https://sedici.unlp.edu.ar/handle/10915/161381>`__.
+
+.. [#durham] Susan Schmidt Horning riporta il ricordo sul microfono in `Recording: The Search for the Sound <https://www.academia.edu/4703222/Recording_The_Search_for_the_Sound>`__. Dann Baker, in `Eddie Durham: Forgotten Guitar Pioneer <https://brooklynrail.org/2003/12/music/eddie-durham-forgotten-guitar-pioneer/>`__, descrive l'uso del pickup. La `scheda di Durham della Texas State Historical Association <https://www.tshaonline.org/handbook/entries/durham-eddie>`__ documenta gli esperimenti e le incisioni del 1938.
+.. [#goodman] NPR, `Benny Goodman: Forever The King Of Swing <https://www.npr.org/2009/05/30/104713445/benny-goodman-forever-the-king-of-swing>`__ e `How Benny Goodman Orchestrated The Most Important Concert In Jazz History <https://www.npr.org/2018/01/16/578312844/how-benny-goodman-orchestrated-the-most-important-concert-in-jazz-history>`__.
+.. [#osborne] Jim Carlton, `Mary Osborne <https://www.vintageguitar.com/8559/mary-osborne/>`__, riprende la testimonianza della chitarrista nell'intervista a Leonard Ferris per *Guitar Player* del 1974.
+.. [#piccoli] Per Bunn, le schede `Teddy Bunn <https://adp.library.ucsb.edu/names/103512>`__ e `Spirits of Rhythm <https://adp.library.ucsb.edu/names/344901>`__ della Discography of American Historical Recordings e la voce `Bunn, Teddy <https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/bunn-teddy-actually-theodore-leroy>`__ di Encyclopedia.com. Per Moore, la scheda `Oscar Moore <https://adp.library.ucsb.edu/names/106527>`__ della stessa discografia e la biografia di `All About Jazz <https://www.allaboutjazz.com/musicians/oscar-moore>`__.
+.. [#aleman] Le date delle incisioni sono nel catalogo della Bibliothèque nationale de France, `Buenos-Aires–Paris (1928–1943) <https://catalogue.bnf.fr/ark:/12148/cb38353607t>`__. Tomás Mooney segnala gli assoli della seduta di Bill Coleman in `Oscar Alemán, swing guitarist <https://jazzjournal.co.uk/2022/04/28/jj-04-82-oscar-aleman-swing-guitarist-1/>`__.
+
+.. note::
+
+   Il capitolo segue soprattutto le orchestre swing statunitensi e la
+   scena parigina. Le incisioni acustiche che precedono lo swing
+   appartengono al capitolo precedente. Gli ascolti qui scelti documentano
+   soprattutto il ruolo della chitarra nei diversi organici.
