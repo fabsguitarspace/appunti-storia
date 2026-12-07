@@ -1,6 +1,9 @@
 Appunti di Storia della Chitarra Jazz
 =====================================
 
+.. image:: _static/logo.png
+   :alt: Logo degli Appunti di Storia
+
 Realizzati con l'assistenza dell'intelligenza artificiale.
 :ref:`Scopri come nascono questi appunti <come-nascono-appunti>`.
 

@@ -26,6 +26,6 @@ src/docs/
 
 ## Punti aperti
 
-- Logo della homepage (`logo-storia.png`), come `logo-teoria.png`, `logo-pratica.png` e `logo-repertorio.png`: per ora la homepage non ha immagine.
+- La homepage mostra il logo comune (`_static/logo.png`). Resta da definire il logo dedicato a Storia, come quelli di Teoria, Pratica e Repertorio.
 - Colore del volume: `accent_color = "brown"` è provvisorio, da allineare al logo. Gli altri volumi usano indigo (Teoria), red (Pratica), amber (Repertorio).
 - Le prefazioni degli altri volumi non citano ancora Storia fra i gemelli (dal 6 dicembre 2026 lo collegano solo i `nav_links`).
