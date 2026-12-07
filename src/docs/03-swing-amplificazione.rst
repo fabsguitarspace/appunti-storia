@@ -294,9 +294,9 @@ solista si alternano in primo piano.
 
   .. figure:: immagini/capitolo-03/goodman-seven-come-eleven.jpg
      :width: 200px
-     :alt: Copertina della raccolta The Genius of the Electric Guitar di Charlie Christian
+     :alt: Etichetta del disco Columbia 35349
 
-     Copertina della raccolta *The Genius of the Electric Guitar* (Columbia, 1987), che ristampa le incisioni di Christian con Goodman. Il video collegato è invece il trasferimento del 78 giri originale, pubblicato dal canale Hot Jazz 78rpms.
+     Etichetta del 78 giri Columbia 35349 (matrice WCO 26286), mostrata nel video di Historic Records Music Preservation, un altro trasferimento dello stesso disco.
 
   Segui il riff del tema, poi ascolta come Christian alterna motivi
   brevi e frasi più lunghe quando arriva il suo assolo. Tieni il tempo
