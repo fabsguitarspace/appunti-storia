@@ -30,7 +30,7 @@ I volumi fratelli trattano già molti dei musicisti della scaletta:
 
 Si adotta l'opzione 4, accettata dall'utente il 7 dicembre 2026 con le modifiche dello stesso giorno (immagini, capitolo 10, ascolti, rimandi facoltativi).
 
-**Lettore e uso.** Il volume si rivolge, come gli altri, a chi studia la chitarra jazz. Si legge, con compiti d'ascolto guidato; non contiene esercizi sulla tastiera, che restano in Pratica. La lunghezza dei capitoli si fissa con il primo capitolo scritto.
+**Lettore e uso.** Il volume si rivolge, come gli altri, a chi studia la chitarra jazz. Si legge, con compiti d'ascolto guidato; non contiene esercizi sulla tastiera, che restano in Pratica. Ogni capitolo occupa almeno 12 pagine piene nel PDF (scelta dell'utente del 7 dicembre 2026, dopo il capitolo pilota). Come riferimento, il capitolo 3 arriva a circa 4 000 parole di testo, oltre a figure, ascolti e fonti.
 
 **Struttura.** Un'apertura, dieci capitoli e una chiusura con apparati. Ogni capitolo segue un periodo e le sue correnti; le date sono orientative e i periodi possono sovrapporsi.
 
@@ -88,7 +88,9 @@ Prima di pubblicare ogni capitolo, controllare che:
 6. il capitolo 10 riporti la data di aggiornamento;
 7. le omissioni siano motivate in una nota editoriale.
 
-Questioni aperte: lunghezza dei capitoli; frequenza di revisione del capitolo 10; bibliografia di base per ogni capitolo.
+8. il capitolo occupi almeno 12 pagine piene nel PDF.
+
+Questioni aperte: frequenza di revisione del capitolo 10; bibliografia di base per ogni capitolo.
 
 ## Collegamenti
 
