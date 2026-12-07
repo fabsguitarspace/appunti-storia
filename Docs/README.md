@@ -1,6 +1,6 @@
 # KB ARCHITECT — Appunti di Storia
 
-Aggiornamento: 6 dicembre 2026. Esiste lo **scheletro** del volume: configurazione Sphinx e Read the Docs, homepage, introduzione (prefazione e «Come nascono questi appunti», riprese da Repertorio), note di rilascio e il test delle note di rilascio. Argomento, indice dei capitoli e impostazione didattica sono ancora da decidere.
+Aggiornamento: 7 dicembre 2026. Esiste lo **scheletro** del volume: configurazione Sphinx e Read the Docs, homepage, introduzione (prefazione e «Come nascono questi appunti», riprese da Repertorio), note di rilascio e il test delle note di rilascio. Argomento e titolo sono definiti; perimetro, indice e impostazione didattica sono in valutazione nella proposta collegata qui sotto.
 
 Versione: **0.1** (`VERSIONE` in `src/docs/conf.py`), MAJOR.MINOR.PATCH come negli altri volumi: la patch conta i commit successivi all'ultimo cambio di quella riga e la data è quella dell'ultimo commit (`src/docs/versione_git.py`, copia identica degli altri volumi).
 
@@ -34,7 +34,7 @@ Nessuna.
 
 ## Analisi disponibili
 
-Nessuna.
+- [Struttura del volume sulla chitarra jazz](analisi/001-struttura-volume-chitarra-jazz.md) — proposta di nove capitoli, in attesa di decisione; collegata all’[ADR 0001](adr/0001-struttura-volume.md).
 
 ## Gestione delle decisioni
 
