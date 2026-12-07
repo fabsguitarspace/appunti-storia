@@ -29,13 +29,23 @@ Risultato atteso: una scaletta leggibile, con periodi orientativi, sezioni per c
 - Le pagine di Blue Note su Jim Hall e Grant Green mostrano quanto fossero diverse le pratiche del dopoguerra, dalla formazione cameristica e l'interazione nei piccoli gruppi al blues, all'hard bop e alle formazioni con organo: [Jim Hall](https://www.bluenote.com/artist/jim-hall/), [Grant Green](https://www.bluenote.com/artist/grant-green/).
 - La biografia e la discografia ufficiali di Mary Halvorson documentano una scena attuale in cui convivono attività da compositrice, bandleader, collaboratrice e progetti per ensemble diversi, con uscite recenti: [Mary Halvorson, biografia](https://www.maryhalvorson.com/about), [discografia](https://www.maryhalvorson.com/media). È un esempio per il metodo di aggiornamento, non una selezione definitiva dei protagonisti contemporanei.
 
+### Volumi fratelli
+
+- Pratica, «Percorsi d'autore» (`src/docs/10-percorsi-autore.rst` e `src/docs/autori/*.rst`), e Teoria, `src/docs/13-percorsi-autore.rst`, hanno un percorso per dieci chitarristi: Django Reinhardt, Charlie Christian, Wes Montgomery, Jim Hall, Pat Metheny, Joe Pass, George Benson, Pat Martino, John Scofield, John McLaughlin. Gli esempi dei percorsi sono composizioni originali, non trascrizioni.
+- Repertorio, ADR 0002: nessuna melodia in alcuna forma; ascolti con collegamenti YouTube, anche caricamenti di terzi. Storia ha già `link-youtube.js`, identico negli altri volumi.
+
+### Limiti delle fonti
+
+Le fonti hanno peso diverso: Smithsonian e Library of Congress sono istituzionali; le pagine Blue Note sono biografie promozionali dell'etichetta; di *The Guitar in Jazz* è stata letta solo la presentazione dell'editore. Bastano per una scaletta, non per la stesura.
+
 Fonti web consultate il 7 dicembre 2026. La scaletta è un'ipotesi editoriale basata su queste evidenze e su periodizzazioni orientative; la ricerca per ogni capitolo dovrà verificare date, attribuzioni, registrazioni e contesti con più fonti indipendenti.
 
 ## Dipendenze e impatto
 
 - Sorgenti coinvolte: per ora solo questa analisi, il successivo ADR e l'indice documentale in `Docs/README.md`. Nessun file in `src/docs/` viene cambiato prima dell'accettazione.
 - Struttura tecnica: non servono nuove dipendenze, LilyPond, audio incorporato o risorse musicali generate. Il normale toctree Sphinx basterà una volta approvati i capitoli.
-- Rapporto con i volumi fratelli: Storia fornisce contesto e cronologia. Può rimandare a Teoria per i concetti armonici e a Pratica per le applicazioni strumentali, senza duplicarne gli esercizi. I collegamenti a Repertorio possono guidare l'ascolto di standard e registrazioni.
+- Rapporto con i volumi fratelli: Storia fornisce contesto e cronologia. Rimanda a Teoria per i concetti armonici e a Pratica per le applicazioni strumentali, senza duplicarne gli esercizi. Per i dieci chitarristi con un percorso d'autore, Storia racconta contesto e ruolo e rimanda al percorso; quando i capitoli esistono, i percorsi di Pratica e Teoria rimandano a loro volta al capitolo di Storia. I collegamenti a Repertorio possono guidare l'ascolto degli standard.
+- Ascolti e materiali: niente trascrizioni, melodie o audio tratto da registrazioni; ascolti con dati discografici e, se c'è, un collegamento YouTube come in Repertorio; citazioni brevi con fonte; immagini solo proprie, di pubblico dominio o con licenza libera.
 - Costo principale: ricerca documentaria e cura della selezione di ascolti; il capitolo contemporaneo richiederà aggiornamenti periodici.
 
 ## Alternative e criteri di confronto
@@ -43,13 +53,13 @@ Fonti web consultate il 7 dicembre 2026. La scaletta è un'ipotesi editoriale ba
 1. **Mantenere lo stato attuale.** Nessun indice, nessun rischio di anticipare decisioni, ma il volume non ha ancora un percorso per scrivere o valutare i capitoli.
 2. **Indice solo per temi.** Favorisce confronti su tecnica, strumenti e stili; rende però meno immediata la lettura delle trasformazioni nel tempo e dei passaggi fra contesti.
 3. **Indice cronologico per figure e periodi senza temi ricorrenti.** È facile da seguire, ma rischia di presentare i musicisti come tappe isolate e di appiattire gli sviluppi paralleli.
-4. **Cronologia con filoni ricorrenti e sezioni trasversali.** Offre un asse leggibile, ammette sovrapposizioni e geografie diverse e aiuta a collegare scelte sonore, tecnologia e contesto. Richiede più disciplina nel limitare ripetizioni.
+4. **Cronologia per periodi e correnti, con elementi ricorrenti.** Offre un asse leggibile, ammette sovrapposizioni e geografie diverse e aiuta a collegare scelte sonore, tecnologia e contesto. Richiede più disciplina nel limitare ripetizioni.
 
 Criteri: copertura dal primo Novecento a oggi; chiarezza della cronologia; attenzione a geografie e comunità diverse; distinzione fra storia, teoria e tecnica; verificabilità delle affermazioni; sostenibilità degli aggiornamenti.
 
 ## Raccomandazione
 
-Adottare come proposta la quarta alternativa: nove capitoli cronologici con date orientative e correnti sovrapposte, più brevi riquadri ricorrenti di ascolto, strumenti/registrazione e contesto sociale. Riservare il nono capitolo alla scena dal 2010 a oggi e trattarlo come quadro datato e aggiornabile, non come verdetto definitivo sul presente.
+Adottare come proposta la quarta alternativa: nove capitoli cronologici con date orientative e correnti sovrapposte, più quattro elementi ricorrenti: ascolto guidato, strumenti e suono, geografie e circuiti, passaggio al capitolo successivo. Il nono capitolo va dagli anni 1990 a oggi: la parte sulla scena attuale è un quadro datato e aggiornabile, non un verdetto definitivo sul presente. Rispetto alla prima stesura del 7 dicembre 2026, la revisione dello stesso giorno ha separato free e improvvisazione libera (capitolo 7, ora dagli anni 1960) da post-bop e tradizioni acustiche (capitolo 8) e ha riunito nuove generazioni e scena attuale nel capitolo 9: i temi di scuole, rete e circuiti non bastavano a fare un capitolo a sé.
 
 ### Panoramica proposta
 
@@ -86,42 +96,44 @@ Adottare come proposta la quarta alternativa: nove capitoli cronologici con date
 - Fraseggio, articolazione, armonia e improvvisazione nel bebop, descritti storicamente e rinviati a Teoria per gli approfondimenti tecnici.
 - Barney Kessel, Tal Farlow, Jimmy Raney, Herb Ellis e altri casi scelti sulla base di fonti e registrazioni.
 - Club, radio, dischi e cambiamenti nel lavoro dei musicisti.
+- Musiciste attive nel periodo, per esempio Mary Osborne, da verificare sulle fonti.
 
 #### 5. Modernità plurali: cool, hard bop, soul jazz e incontri brasiliani (anni 1950–metà anni 1960)
 
 - Piccoli gruppi, interazione e sonorità cameristiche: Jim Hall e le collaborazioni.
-- Blues, hard bop e organ trio: Kenny Burrell, Grant Green e linee affini.
+- Blues, hard bop e organ trio: Kenny Burrell, Grant Green, George Benson e linee affini.
 - Il tocco, le ottave e la costruzione melodica di Wes Montgomery.
 - Incontri fra jazz, samba e bossa nova, incluso il percorso di Laurindo Almeida; distinguere musicisti, repertori e contesti invece di trattarli come un unico stile.
-- Presenza di musiciste e percorsi meno rappresentati nelle fonti canoniche, da integrare nelle sezioni pertinenti.
 
 #### 6. Elettricità espansa: jazz-rock, fusion e funk (metà anni 1960–anni 1980)
 
 - Nuovi organici, volumi, amplificazione ed effetti.
 - Jazz-rock e fusion come correnti diverse, con contesti discografici e dal vivo.
 - Larry Coryell, John McLaughlin, Allan Holdsworth, Pat Metheny, John Scofield e altri esempi da selezionare criticamente.
+- Il successo crossover di George Benson negli anni 1970, ripreso dal capitolo 5.
 - Improvvisazione, composizione e rapporto con rock, funk e altre musiche.
 
-#### 7. Più strade contemporanee: post-bop, acustica, free ed eredità manouche (anni 1970–2000)
+#### 7. Fuori dalle forme: free jazz e improvvisazione libera (anni 1960–1990)
 
-- Continuità del bop e nuove forme del post-bop.
-- Chitarra acustica, fingerstyle, composizione e formati in solo o in duo: Ralph Towner e altri percorsi.
-- ECM, paesaggi sonori e piccoli gruppi: John Abercrombie e collaborazioni.
-- Improvvisazione libera, timbri e rielaborazione delle convenzioni: Bill Frisell e altri casi.
-- Riscoperta e trasformazione delle tradizioni manouche; continuità del repertorio standard, inclusi Joe Pass e Bireli Lagrène.
+- La chitarra nel free jazz statunitense: Sonny Sharrock e altri casi da verificare.
+- L'improvvisazione libera europea: Derek Bailey e i suoi circuiti.
+- Timbro, rumore, tecniche estese e rapporto con le avanguardie.
+- Che cosa passa di qui alle generazioni successive, fino al capitolo 9.
 
-#### 8. Nuove reti, nuove generazioni (anni 1990–2010)
+#### 8. Post-bop, acustica e tradizioni rinnovate (fine anni 1960–2000)
 
-- Scuole, conservatori, festival, club, etichette e circuiti internazionali.
-- Registrazione domestica, internet e nuovi modi di studiare, pubblicare e trovare ascoltatori.
+- Continuità del bop e nuove forme del post-bop: Pat Martino, John Abercrombie.
+- ECM, paesaggi sonori e piccoli gruppi.
+- Chitarra acustica, fingerstyle, composizione e formati in solo o in duo: Ralph Towner, Joe Pass in solo.
+- Riscoperta e trasformazione delle tradizioni manouche: Biréli Lagrène.
+- Percorsi eclettici fra jazz e musiche americane: Bill Frisell.
+
+#### 9. Dagli anni 1990 a oggi: nuove generazioni e scena attuale (quadro aggiornato al 2026)
+
+- Scuole, conservatori, festival, etichette e circuiti internazionali; registrazione domestica, internet e distribuzione digitale.
+- Nuove generazioni: Kurt Rosenwinkel, Nels Cline, Lage Lund e altri percorsi; influenze incrociate e pluralità stilistica.
 - Scene statunitensi, europee, latinoamericane, africane e asiatiche: includere casi solo quando siano sostenuti da fonti specifiche, senza usarli come una generica categoria “world”.
-- Kurt Rosenwinkel, Nels Cline, Lage Lund e altri percorsi generazionali; discutere influenze incrociate e pluralità stilistica.
-
-#### 9. La scena attuale: convivenza di linguaggi (2010–oggi; quadro aggiornato al 2026)
-
-- Post-bop, improvvisazione sperimentale, tradizione acustica, musica composta e contaminazioni: correnti coesistenti, non una nuova scuola unica.
-- Strumenti, effetti, registrazione e distribuzione digitale, ensemble e collaborazioni transnazionali.
-- Ritratti brevi e comparabili di musicisti attivi scelti per differenze di approccio e documentabilità, non per una graduatoria; Mary Halvorson è una pista possibile, non una scelta vincolante.
+- La scena attuale come convivenza di correnti, non una nuova scuola unica: ritratti brevi e comparabili scelti per differenze di approccio e documentabilità; Mary Halvorson è una pista possibile, non una scelta vincolante.
 - Data di verifica visibile e regola di revisione periodica di discografie, progetti e attività.
 
 #### Chiusura e apparati
@@ -136,11 +148,13 @@ Adottare come proposta la quarta alternativa: nove capitoli cronologici con date
 - **Geografie e circuiti:** luogo, istituzioni, comunità, migrazioni e condizioni di lavoro pertinenti al caso.
 - **Passaggio di consegne:** una domanda o un confronto che collega la sezione successiva senza suggerire che una corrente cancelli la precedente.
 
-Non ogni capitolo deve contenere tutti gli elementi: i moduli servono a mantenere coerenza e completezza, non a forzare contenuti ripetitivi.
+Valgono in ogni capitolo due criteri: le scene fuori dagli Stati Uniti e le musiciste si trattano nel capitolo del loro periodo, non in sezioni separate.
+
+Non ogni capitolo deve contenere tutti gli elementi: servono a mantenere coerenza e completezza, non a forzare contenuti ripetitivi.
 
 ### Rubrica editoriale iniziale
 
-Per ogni capitolo, il revisore verifica presenza di: (1) periodo e contesto geografico; (2) cambiamenti nel ruolo o nel suono della chitarra; (3) almeno due registrazioni o fonti musicali ascoltabili, con dati controllati quando disponibili; (4) musicisti, ensemble e/o costruttori rappresentativi con ragione della selezione; (5) relazioni con tecnologia, circuiti e società quando pertinenti; (6) fonti verificabili per affermazioni storiche; (7) collegamento al capitolo successivo o a un filone contemporaneo.
+Per ogni capitolo, il revisore verifica presenza di: (1) periodo e contesto geografico; (2) cambiamenti nel ruolo o nel suono della chitarra; (3) almeno due registrazioni o fonti musicali ascoltabili, con dati discografici controllati quando disponibili; per il capitolo 1, dove le registrazioni con la chitarra sono rare, bastano le fonti disponibili con una nota che lo dica; (4) musicisti, ensemble e/o costruttori rappresentativi con ragione della selezione; (5) relazioni con tecnologia, circuiti e società quando pertinenti; (6) fonti verificabili per affermazioni storiche; (7) collegamento al capitolo successivo o a un filone contemporaneo; (8) rimando ai percorsi d'autore di Pratica e Teoria per i musicisti che ne hanno uno; (9) nessuna trascrizione, melodia o immagine senza licenza.
 
 Un elemento non pertinente può essere omesso solo con una nota editoriale breve che spieghi il motivo. La rubrica valuta completezza e tracciabilità, non assegna punteggi soggettivi al valore artistico. La scelta del corpus rimane una decisione editoriale da motivare, non una conseguenza automatica del numero di nomi.
 
@@ -156,5 +170,5 @@ Criteri di accettazione: tutte le date richieste sono coperte; le sovrapposizion
 
 ## Collegamenti
 
-- ADR collegato: [ADR 0001 — Struttura cronologica e filoni trasversali](../adr/0001-struttura-volume.md).
+- ADR collegato: [ADR 0001 — Struttura cronologica con elementi ricorrenti](../adr/0001-struttura-volume.md).
 - Stato corrente: [README di Docs](../README.md).

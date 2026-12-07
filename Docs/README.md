@@ -30,11 +30,11 @@ Layout e stile riprendono quelli di Repertorio.
 
 ## Decisioni registrate
 
-Nessuna.
+- [ADR 0001 — Struttura cronologica con elementi ricorrenti](adr/0001-struttura-volume.md): Proposto, 2026-12-07; rivisto lo stesso giorno. Nove capitoli per periodi e correnti, rimandi ai percorsi d'autore di Pratica e Teoria, regole su ascolti, citazioni e immagini.
 
 ## Analisi disponibili
 
-- [Struttura del volume sulla chitarra jazz](analisi/001-struttura-volume-chitarra-jazz.md) — proposta di nove capitoli, in attesa di decisione; collegata all’[ADR 0001](adr/0001-struttura-volume.md).
+- [Struttura del volume sulla chitarra jazz](analisi/001-struttura-volume-chitarra-jazz.md) — proposta di nove capitoli, in attesa di decisione, rivista il 7 dicembre 2026; collegata all’[ADR 0001](adr/0001-struttura-volume.md).
 
 ## Gestione delle decisioni
 
