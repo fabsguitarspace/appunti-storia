@@ -9,9 +9,9 @@ Negli anni dello swing il ruolo della chitarra dipende da chi le suona
 accanto. Nell'orchestra di Count Basie, Freddie Green tiene insieme la
 pulsazione con contrabbasso, batteria e pianoforte. Nel sestetto di Benny
 Goodman, Charlie Christian usa la chitarra elettrica per dialogare con
-clarinetto e vibrafono. A Parigi, Django Reinhardt e le altre chitarre
-del Quintette du Hot Club de France si dividono accompagnamento e assoli
-con strumenti acustici. Le tre esperienze si sovrappongono e mostrano
+clarinetto e vibrafono. A Parigi, nel Quintette du Hot Club de
+France, due chitarre acustiche e il contrabbasso sostengono gli assoli
+di Django Reinhardt e del violinista Stéphane Grappelli. Le tre esperienze si sovrappongono e mostrano
 quanto contino organico e arrangiamento, oltre al volume dello strumento.
 
 Il capitolo parte dalla sezione ritmica delle orchestre, dove la
@@ -39,9 +39,9 @@ Il cambio non è uniforme. Alcune orchestre tengono ancora un
 accompagnamento «a due», con il basso sul primo e sul terzo movimento,
 e lo alternano ai quattro quarti secondo il brano. Altre affidano alla
 chitarra proprio il compito di riempire i movimenti che il basso lascia
-liberi. In una sala da ballo il pubblico sente la pulsazione prima
-ancora della melodia. Per questo il chitarrista ritmico conta più di
-quanto dica il suo spazio sui dischi, dove quasi mai prende un assolo.
+liberi. Per chi balla, la continuità del passo conta quanto la melodia.
+Il contributo della chitarra si sente nell'andamento della sezione
+ritmica, anche quando il chitarrista non prende un assolo.
 
 **Freddie Green** entra nell'orchestra di Count Basie nel 1937. Suona
 quattro colpi brevi per battuta su una chitarra acustica *archtop*, cioè
@@ -54,10 +54,11 @@ In :ref:`Jumpin' at the Woodside <ascolto-woodside>` puoi seguire
 quella pulsazione dall'introduzione del pianoforte fino all'ingresso
 dei fiati.
 
-Green resta con Basie per quasi cinquant'anni e non passa mai
-all'amplificazione. La sua scelta mostra che la chitarra elettrica non
-sostituisce subito quella acustica: le due convivono, con compiti
-diversi, anche nella stessa orchestra.
+Green suona con Basie per quasi cinquant'anni. Sperimenta brevemente
+con pickup e amplificatore alla fine degli anni Quaranta e conserva
+l'archtop acustica come strumento d'accompagnamento. Nelle incisioni
+dei Kansas City Six si sente come le due chitarre possano convivere
+nello stesso gruppo, ciascuna con il proprio compito.
 
 .. figure:: immagini/capitolo-03/freddie-green-1968.jpg
    :width: 50%
@@ -84,26 +85,25 @@ musicisti sperimentano entrambe le cose, sul palco e in studio.
   orizzontale. Nel 1936 Gibson mette in vendita la ES-150, una
   *archtop* elettrica che diventerà lo strumento di Charlie Christian.
 
-Le chitarre hawaiane arrivano per prime all'elettricità perché hanno un
-problema semplice: si suonano in orizzontale, con note lunghe, e il loro
-suono acustico è debole. All'inizio degli anni Trenta George Beauchamp
-progetta con Adolph Rickenbacker una *lap steel* elettrica dal corpo in
-metallo, soprannominata *Frying Pan* («padella») per la forma. Il
-modello è in commercio già prima che il brevetto venga concesso, nel
-1937. [#strumenti]_
+La chitarra hawaiana offre un esempio precoce. La barra permette di
+far scivolare l'intonazione anche quando la nota si sta spegnendo.
+L'amplificazione rende udibile quella parte del suono. All'inizio
+degli anni Trenta George Beauchamp progetta una *lap steel* elettrica
+dal corpo in metallo, soprannominata *Frying Pan* («padella») per la
+forma. La società che avvia con Adolph Rickenbacker la mette in
+produzione nel 1932. Il brevetto viene concesso nel 1937. [#strumenti]_
 
 Gibson segue una strada simile. Il suo *pickup* a barra, con una
 copertura esagonale, compare su una *lap steel* e poi sulla ES-150, la
-cui sigla indica il prezzo della chitarra venduta insieme
-all'amplificatore. Oggi molti lo chiamano *pickup* «Charlie Christian»,
+cui sigla rimanda al prezzo di circa 150 dollari per il corredo
+con amplificatore. Oggi molti lo chiamano *pickup* «Charlie Christian»,
 dal nome del chitarrista che lo ha reso celebre.
 
-L'amplificazione non aggiunge soltanto volume. Cambia anche il suono:
-le note durano di più, l'attacco del plettro si sente meno, e il
-chitarrista può suonare piano restando udibile. Per una chitarra che
-accompagna con accordi brevi questi cambiamenti contano poco. Per una
-chitarra che vuole suonare melodie lunghe, come un sassofono, cambiano
-tutto.
+Con l'amplificatore il chitarrista può pizzicare una corda più piano
+e farsi sentire lo stesso. Anche la coda della nota, mentre la corda
+continua a vibrare, emerge meglio nell'insieme. Chi accompagna con
+accordi brevi e chi costruisce una frase di note tenute possono così
+scegliere attacchi e durate diversi a seconda di ciò che suona il gruppo.
 
 .. figure:: immagini/capitolo-03/gibson-es150-pubblicita.jpg
    :width: 45%
@@ -117,8 +117,8 @@ I primi chitarristi amplificati
 **Eddie Durham**, trombonista, chitarrista e arrangiatore, suona con
 l'orchestra di Jimmie Lunceford e poi con Count Basie. In *Hittin' the
 Bottle*, inciso con Lunceford nel 1935, la sua chitarra affiora
-dall'orchestra per un breve assolo. Le fonti divergono su come fu
-ripresa. Durham raccontava che, quando suonava con Lunceford, il
+dall'orchestra per un breve assolo. La tecnica di ripresa di quella
+seduta resta incerta. Durham raccontava che, quando suonava con Lunceford, il
 direttore avvicinava il microfono alla chitarra con risuonatore.
 Il ricordo descrive come lavoravano insieme. È Dann Baker ad
 attribuire un pickup e un amplificatore a quella specifica
@@ -129,15 +129,15 @@ chitarra.
 Nel 1938 Durham incide a New York per la Commodore, l'etichetta del
 produttore Milt Gabler, con due piccoli gruppi di musicisti di Basie:
 i Kansas City Five a marzo e i Kansas City Six a settembre. Nel
-sestetto non c'è il pianoforte. Lester Young suona il sax tenore e,
-cosa rara per lui, il clarinetto. I ruoli delle due chitarre sono
+sestetto manca il pianoforte e Lester Young alterna sax tenore
+e clarinetto. I ruoli delle due chitarre sono
 distinti: Green tiene il tempo sull'acustica e Durham interviene con
 l'elettrica, nei temi e negli assoli. [#kcsix]_
 
-Senza pianoforte e senza fiati in sezione, la chitarra elettrica non
-deve farsi largo in un'orchestra. Il piccolo gruppo le dà lo spazio
-che l'orchestra non poteva darle, e sarà proprio nei piccoli gruppi che
-lo strumento troverà spesso la sua strada nei decenni successivi.
+Con due soli fiati e senza pianoforte, i Kansas City Six possono far
+emergere la chitarra di Durham anche negli scambi più brevi. Il
+confronto con *Hittin' the Bottle* fa sentire quanto spazio possa
+guadagnare lo strumento in un organico più piccolo.
 
 Con l'orchestra di Andy Kirk, **Floyd Smith** registra *Floyd's Guitar
 Blues* nel 1939, su una chitarra hawaiana elettrica (*lap steel*).
@@ -151,7 +151,7 @@ come Smith può cambiare l'intonazione mentre la nota sta già suonando.
    :width: 50%
    :alt: Floyd Smith con la chitarra e Dick Wilson al sassofono
 
-   Floyd Smith e il sassofonista Dick Wilson al Howard Theater di Washington, prima del 1941. Foto di William P. Gottlieb, pubblico dominio, Library of Congress, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Floyd_Smith_and_Dick_Wilson,_Howard_Theater,_Washington,_D.C.,_not_after_1941_(William_P._Gottlieb_07871)_(cropped).jpg>`__.
+   Floyd Smith e il sassofonista Dick Wilson all'Howard Theater di Washington, entro il 1941. Foto di William P. Gottlieb, pubblico dominio, Library of Congress, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Floyd_Smith_and_Dick_Wilson,_Howard_Theater,_Washington,_D.C.,_not_after_1941_(William_P._Gottlieb_07871)_(cropped).jpg>`__.
 
 Charlie Christian
 -----------------
@@ -169,9 +169,9 @@ Goodman, poco contento della sorpresa, attacca *Rose Room* pensando
 che il chitarrista non la conosca, e il brano va avanti per decine di
 minuti. I dettagli cambiano da un racconto all'altro e vanno presi come
 leggenda. È certo invece l'esito: Goodman lo prende nel sestetto e gli
-dà spazio anche con l'orchestra. [#christian]_ Il sestetto è un gruppo misto:
-Christian e il vibrafonista Lionel Hampton suonano accanto a Goodman in
-anni in cui le orchestre sono per lo più separate per colore. Goodman
+dà spazio anche con l'orchestra. [#christian]_ Nel sestetto Christian
+e il vibrafonista Lionel Hampton suonano accanto a Goodman in anni
+in cui la segregazione razziale segna anche la vita musicale. Goodman
 aveva già portato in pubblico gruppi misti, con il pianista Teddy Wilson
 e con lo stesso Hampton. [#goodman]_
 
@@ -187,14 +187,14 @@ gruppo gli risponde.
 
 Il 24 dicembre 1939 Christian suona alla Carnegie Hall nel secondo
 concerto *From Spirituals to Swing*, organizzato da Hammond, sia con il
-sestetto di Goodman sia con un piccolo gruppo di musicisti di Basie.
-Il concerto mette sullo stesso palco gospel, blues e jazz, e presenta
-la chitarra elettrica a un pubblico che non frequenta le sale da ballo.
+sestetto di Goodman sia con i Kansas City Six, accanto a Freddie Green
+e Lester Young. Quella sera il pubblico può sentire l'elettrica in due
+gruppi diversi, sullo stesso palco che ospita gospel, blues e jazz.
 [#spirituals]_
 
 La chitarrista **Mary Osborne**, che già suona nei locali di Bismarck,
-lo ascolta lì nel 1938, con il gruppo di Trent. Racconta di aver scambiato il suono amplificato di
-Christian per quello di un sax tenore. Nella stessa esibizione
+lo ascolta lì nel 1938, con il gruppo di Trent. Racconta di aver
+scambiato il suono amplificato di Christian per quello di un sax tenore. Nella stessa esibizione
 riconosce una versione di *Honeysuckle Rose* che le ricorda Django
 Reinhardt. L'incontro la spinge a passare alla chitarra elettrica.
 [#osborne]_
@@ -225,24 +225,24 @@ La chitarra nei piccoli gruppi
 Dal 1932 **Teddy Bunn** è il chitarrista degli Spirits of Rhythm, un
 gruppo vocale e strumentale che incide per Decca dal 1934. Suona frasi
 blues alla chitarra acustica, negli spazi fra le parti cantate. Dalla
-fine degli anni Trenta **Oscar Moore** suona nel trio di Nat King Cole, dove chitarra,
-pianoforte e contrabbasso condividono la pulsazione senza batteria.
+fine degli anni Trenta **Oscar Moore** suona nel trio di Nat King
+Cole, dove chitarra, pianoforte e contrabbasso condividono la
+pulsazione senza batteria.
 Moore può accompagnare la voce di Cole e prendere il primo piano quando
 il pianoforte gli lascia spazio. [#piccoli]_
 
 Dal 1934 **Al Casey**, appena diciottenne, suona in Fats Waller and
 His Rhythm, il gruppo con cui il pianista incide per Victor, e ci resta
-fino alla morte di Waller nel 1943. Per anni il suo compito è soprattutto ritmico: in un
-gruppo di sei musicisti, con il pianoforte di Waller in primo piano,
+fino alla morte di Waller nel 1943. Per anni il suo compito è
+soprattutto ritmico. Nel sestetto, con il pianoforte in primo piano,
 la chitarra acustica tiene il tempo insieme a contrabbasso e batteria.
 Nel 1941 Casey incide con Waller *Buck Jumpin'*, un brano firmato
 anche da lui, dove la chitarra prende l'assolo. [#casey]_
 
-In questi gruppi la chitarra non ha bisogno di un amplificatore per
-farsi sentire. Il volume complessivo è più basso, gli arrangiamenti
-lasciano vuoti fra una frase e l'altra, e il chitarrista può passare
-dall'accompagnamento alla melodia senza cambiare strumento. È la stessa
-condizione che, in un altro modo, ha il Quintette a Parigi.
+In formazioni come queste, gli spazi fra una frase cantata e l'altra
+e il minor numero di strumenti possono bastare a far emergere la
+chitarra acustica. A Parigi il Quintette segue un'altra soluzione:
+affida a due chitarre ritmiche il sostegno della chitarra solista.
 
 Parigi: il Quintette du Hot Club de France
 ------------------------------------------
@@ -265,11 +265,10 @@ del 1934. Nel 1937 Delaunay e Panassié fondano anche un'etichetta
 discografica, Swing, dedicata al jazz: è quella che pubblicherà
 *Nuages*. [#hotclub]_
 
-Il club, la rivista *Jazz Hot* e l'etichetta formano un piccolo
-circuito: organizzano concerti, recensiscono i dischi, portano in
-studio i musicisti. Per un chitarrista europeo è un sistema diverso da
-quello delle orchestre americane, che vivono di sale da ballo, radio e
-tournée.
+Attraverso il club, la rivista *Jazz Hot* e l'etichetta, gli appassionati
+parigini possono ascoltare il Quintette in concerto, leggerne sulla
+stampa e ritrovarlo su disco. Questi canali aiutano il gruppo a farsi
+conoscere anche oltre i locali in cui suona.
 
 **Django Reinhardt** viene da una famiglia manouche, una comunità romaní,
 ed è cresciuto suonando banjo e chitarra nei locali da ballo di Parigi. Nel
@@ -293,8 +292,7 @@ dove forma un nuovo quintetto. Il clarinetto prende il posto del
 violino e la batteria entra nella sezione ritmica, con una sola
 chitarra d'accompagnamento. Durante l'occupazione di Parigi Django
 incide due versioni di *Nuages* nel 1940. Quella di dicembre, con un
-secondo clarinetto, è la versione uscita su 78 giri per l'etichetta
-Swing. In
+secondo clarinetto, esce su 78 giri per l'etichetta Swing. In
 :ref:`Nuages <ascolto-nuages>` puoi sentire come cambia la
 sezione ritmica rispetto a *Dinah*.
 
@@ -319,32 +317,32 @@ all'assolo in un'orchestra jazz, da un ingaggio all'altro.
 Tre minuti per lato
 -------------------
 
-Quasi tutto quello che sappiamo del suono di questi anni arriva da
-dischi a 78 giri. Un lato da dieci pollici contiene circa tre minuti di
-musica. In quel tempo l'orchestra deve esporre il tema, lasciare spazio
-a uno o due solisti e chiudere. Un assolo di chitarra dura spesso un
-chorus, a volte meno. Quando ascolti *Hittin' the Bottle* o *Seven Come
+Molte delle incisioni di questi anni escono su dischi a 78 giri. Su
+un lato da dieci pollici ci stanno in genere circa tre minuti di
+musica. L'arrangiamento deve farci stare il tema, lo spazio per i
+solisti e la chiusa. La chitarra può avere un giro intero della forma,
+cioè un *chorus*, oppure poche battute. Quando ascolti *Hittin' the Bottle* o *Seven Come
 Eleven*, ricorda che lo spazio del solista è deciso anche dalla durata
 del disco.
 
-Ogni incisione ha una **matrice**, il numero che lo studio assegna alla
-registrazione, e spesso più **take**, cioè tentativi successivi dello
-stesso brano. Il disco in vendita ha un altro numero, quello di
-catalogo, e può uscire mesi o anni dopo la seduta. È il caso di *Solo
+Nei registri di studio il numero di **matrice** identifica l'incisione.
+Quando si registrano più esecuzioni dello stesso brano, si distinguono
+le diverse **take**, spesso con un suffisso. Il disco in vendita ha
+un proprio numero di catalogo e può uscire mesi o anni dopo la seduta. È il caso di *Solo
 Flight*, registrato nel 1941 e pubblicato nel 1943. Per questo, negli
 ascolti, trovi sia la data della registrazione sia l'etichetta e il
 numero del disco.
 
-Le ristampe successive, su LP e CD, a volte scelgono take diverse da
-quelle uscite all'epoca, oppure le montano insieme. Quando è possibile,
+Le ristampe su LP e CD possono includere anche take alternative a
+quelle pubblicate all'epoca. Quando è possibile,
 gli ascolti di questo volume rimandano a un trasferimento del 78 giri
 originale.
 
-Fuori dallo studio il limite dei tre minuti non vale. Le registrazioni
-dal vivo, come quelle che Jerry Newman fa al Minton's con un apparecchio
-portatile per incidere dischi, e le trasmissioni radiofoniche conservano assoli più lunghi.
-Per i chitarristi di questo capitolo sono spesso l'unica traccia di come
-suonavano quando nessuno li costringeva a stare nei tempi del disco.
+Dal vivo i musicisti possono suonare oltre i tre minuti di una facciata
+commerciale. Le registrazioni amatoriali di Jerry Newman al Minton's
+e alcune trasmissioni radiofoniche conservano assoli più lunghi.
+Permettono di seguire come il solista riprende o trasforma le proprie
+idee da un giro al successivo.
 
 Ascolti guidati
 ---------------
@@ -411,8 +409,8 @@ solista si alternano in primo piano.
   barra dal nuovo attacco di plettro.
 
 - **Benny Goodman Sextet** — *Seven Come Eleven* (Columbia 35349,
-  matrice WCO 26286-A), registrazione del 22 novembre 1939, con Charlie Christian alla
-  chitarra e Lionel Hampton al vibrafono.
+  matrice WCO 26286-A), registrazione del 22 novembre 1939, con
+  Charlie Christian alla chitarra e Lionel Hampton al vibrafono.
 
   .. _ascolto-seven:
 
@@ -422,7 +420,7 @@ solista si alternano in primo piano.
      :width: 200px
      :alt: Etichetta del disco Columbia 35349
 
-     Etichetta del 78 giri Columbia 35349 (matrice WCO 26286), mostrata nel video di Historic Records Music Preservation, un altro trasferimento dello stesso disco.
+     Etichetta del 78 giri Columbia 35349 (matrice WCO 26286). L'immagine viene dal video di Historic Records Music Preservation. Il collegamento porta al trasferimento della stessa incisione pubblicato da Hot Jazz 78rpms.
 
   Segui il riff del tema, poi ascolta come Christian alterna motivi
   brevi e frasi più lunghe quando arriva il suo assolo. Tieni il tempo
@@ -468,8 +466,9 @@ solista si alternano in primo piano.
   piano la chitarra di Django.
 
 - **Django Reinhardt et le Quintette du Hot Club de France** — *Nuages*
-  (Swing), registrazione del 13 dicembre 1940, con i clarinetti di Hubert
-  Rostaing e Alix Combelle e Pierre Fouad alla batteria.
+  (Swing 88, matrice OSW 146-1), registrazione del 13 dicembre 1940,
+  con Hubert Rostaing e Alix Combelle ai clarinetti e Pierre Fouad
+  alla batteria.
 
   .. _ascolto-nuages:
 
@@ -498,9 +497,9 @@ Parole del capitolo
 -------------------
 
 *Archtop*
-   Chitarra acustica con la tavola armonica bombata, scolpita o
-   pressata, e i fori a forma di *f*. È lo strumento delle orchestre
-   swing, acustico o con un *pickup*.
+   Chitarra con la tavola armonica bombata, scolpita o pressata.
+   I modelli più comuni nelle orchestre swing hanno due fori a forma
+   di *f*. Esistono versioni acustiche ed elettriche.
 
 Chitarra resofonica
    Chitarra con uno o più coni metallici sotto il ponte, che
@@ -511,13 +510,14 @@ Chitarra resofonica
    metallica che scorre sulle corde al posto delle dita.
 
 *Pickup*
-   Dispositivo che trasforma la vibrazione delle corde metalliche in un
-   segnale elettrico, da inviare all'amplificatore.
+   Trasduttore che invia un segnale elettrico all'amplificatore. Nei
+   modelli elettromagnetici il segnale nasce dal movimento delle corde
+   metalliche nel campo magnetico.
 
 *Pompe*
    L'accompagnamento delle chitarre ritmiche del Quintette: accordi brevi
-   e percussivi su ogni quarto, con un accento leggero sul secondo e sul
-   quarto movimento.
+   e percussivi sui quattro movimenti. Il peso di ciascun colpo può
+   variare secondo il tempo e il modo di suonare del gruppo.
 
 Sezione ritmica
    Gli strumenti che sostengono il tempo e l'armonia: di solito
@@ -529,29 +529,29 @@ Matrice e take
    seduta.
 
 78 giri
-   Il disco in gommalacca dell'epoca, che gira a 78 giri al minuto e
-   contiene circa tre minuti di musica per lato.
+   Il disco dell'epoca, in genere di gommalacca. Nel formato da dieci
+   pollici contiene di solito circa tre minuti di musica per lato.
 
 Fonti
 -----
 
-- Per la sezione ritmica di Basie, l'`intervista di Stanley Dance a Freddie Green <https://w.freddiegreen.org/interviews/dance.html>`__ e Whitney Balliett, `Goodbyes and Other Messages <https://w.freddiegreen.org/book/balliett.html>`__.
+- Per la sezione ritmica di Basie, l'`intervista di Stanley Dance a Freddie Green <https://w.freddiegreen.org/interviews/dance.html>`__ e Whitney Balliett, `Goodbyes and Other Messages <https://w.freddiegreen.org/book/balliett.html>`__. Per gli esperimenti con l'amplificazione, Jim Ferguson, `Freddie Green: Mr. Rhythm Remembered <https://www.freddiegreen.com/articles/gp_mrhythm.html>`__, *Guitar Player*, 1987.
 - Per gli strumenti, lo Smithsonian Lemelson Center, `The Invention of the Electric Guitar <https://invention.si.edu/invention-stories/invention-electric-guitar>`__, e la `scheda della Gibson ES-150 <https://americanhistory.si.edu/collections/object/nmah_608100>`__ del National Museum of American History.
 - Per le incisioni statunitensi, Brian Rust, `Jazz and Ragtime Records (1897–1942) <https://archive.org/details/rust_jazz-records_free-edition-6>`__, 6ª edizione. Il National Museum of American History conserva un esemplare di `Floyd's Guitar Blues <https://americanhistory.si.edu/collections/object/nmah_1058934>`__.
 - Per Christian, l'`Oklahoma Music Trail <https://www.travelok.com/music-trail/artists/charlie-christian>`__, la biografia di `Blue Note <https://www.bluenote.com/artist/charlie-christian/>`__ e le `registrazioni del Minton's <https://sirismm.si.edu/EADpdfs/CFCH.ASCH.pdf#page=3678>`__ nel catalogo dello Smithsonian.
-- Per Reinhardt, il dossier della Cité de la musique `Django Reinhardt, Paris swing <https://drop.philharmoniedeparis.fr/CMDE/CMDE000002800/pdf/Itinerance-Exposition-django-Reinhardt-anglais.pdf>`__, Paul Vernon, `Jean ‘Django’ Reinhardt: A Contextual Bio-Discography <https://api.pageplace.de/preview/DT0400.9781351561730_A30395391/preview-9781351561730_A30395391.pdf#page=11>`__ per *Dinah* e, per le due sedute di *Nuages* del 1940, la scheda `Nuages <https://en.wikipedia.org/wiki/Nuages>`__ di Wikipedia e il volume 10 dell'`Intégrale Django Reinhardt <https://musicbrainz.org/release/8e138888-fcd9-4738-bbef-c0947dc5cbea>`__ su MusicBrainz.
+- Per Reinhardt, il dossier della Cité de la musique `Django Reinhardt, Paris swing <https://drop.philharmoniedeparis.fr/CMDE/CMDE000002800/pdf/Itinerance-Exposition-django-Reinhardt-anglais.pdf>`__, Paul Vernon, `Jean ‘Django’ Reinhardt: A Contextual Bio-Discography <https://api.pageplace.de/preview/DT0400.9781351561730_A30395391/preview-9781351561730_A30395391.pdf#page=11>`__ per *Dinah*. Per le incisioni di *Nuages*, la discografia di `Brian Rust <https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1375>`__ e la `scheda della registrazione e delle altre versioni <https://musicbrainz.org/work/0857a15e-c2ea-3763-a253-a9264b38a2c8>`__.
 - Per Alemán, Sergio Pujol, `Las grabaciones europeas de Oscar Aleman <https://sedici.unlp.edu.ar/handle/10915/161381>`__.
 
-.. [#strumenti] Per la *Frying Pan*, la scheda `"Frying Pan" Electro Hawaiian Guitar <https://www.metmuseum.org/art/collection/search/729575>`__ del Metropolitan Museum of Art. Per il *pickup* Gibson e la sigla della ES-150, `The Original ES-150 <https://vintageguitar.com/36268/the-original-es-150>`__ di *Vintage Guitar* e la scheda `Lap Steel Electric Guitar <https://www.metmuseum.org/art/collection/search/718416>`__ del Metropolitan Museum of Art.
+.. [#strumenti] Per la *Frying Pan*, la scheda `"Frying Pan" Electro Hawaiian Guitar <https://www.metmuseum.org/art/collection/search/729575>`__ del Metropolitan Museum of Art e il `brevetto di George Beauchamp <https://patents.google.com/patent/US2089171A/en>`__. Per il *pickup* Gibson e la sigla della ES-150, `The Original ES-150 <https://vintageguitar.com/36268/the-original-es-150>`__ di *Vintage Guitar* e la scheda `Lap Steel Electric Guitar <https://www.metmuseum.org/art/collection/search/718416>`__ del Metropolitan Museum of Art.
 .. [#durham] Susan Schmidt Horning riporta il ricordo sul microfono in `Recording: The Search for the Sound <https://www.academia.edu/4703222/Recording_The_Search_for_the_Sound>`__. Dann Baker, in `Eddie Durham: Forgotten Guitar Pioneer <https://brooklynrail.org/2003/12/music/eddie-durham-forgotten-guitar-pioneer/>`__, descrive l'uso del pickup. La `scheda di Durham della Texas State Historical Association <https://www.tshaonline.org/handbook/entries/durham-eddie>`__ documenta gli esperimenti e le incisioni del 1938.
-.. [#kcsix] Personale e date nella discografia `The Lester Young–Count Basie Sessions 1936–1947 <https://www.mosaicrecords.com/the-lester-young-count-basie-sessions-1936-1947/>`__ di Mosaic Records e nella `discografia dei Kansas City Five <https://www.jazzdisco.org/kansas-city-five/discography>`__ di Jazz Discography Project. Le fonti danno per la seduta del sestetto il 27 o il 28 settembre.
+.. [#kcsix] Personale e date nella discografia `The Lester Young–Count Basie Sessions 1936–1947 <https://www.mosaicrecords.com/the-lester-young-count-basie-sessions-1936-1947/>`__ di Mosaic Records e nella `discografia dei Kansas City Five <https://www.jazzdisco.org/kansas-city-five/discography>`__ di Jazz Discography Project. Per il sestetto si segue la collocazione a settembre riportata da Mosaic Records.
 .. [#christian] Encyclopedia.com, `Christian, Charlie <https://encyclopedia.com/education/news-wires-white-papers-and-books/christian-charlie>`__, e Indiana Public Media, `Electrifying Charlie Christian <https://indianapublicmedia.org/nightlights/electrifying-charlie-christian/>`__, che definisce il racconto di *Rose Room* «forse apocrifo».
 .. [#goodman] NPR, `Benny Goodman: Forever The King Of Swing <https://www.npr.org/2009/05/30/104713445/benny-goodman-forever-the-king-of-swing>`__ e `How Benny Goodman Orchestrated The Most Important Concert In Jazz History <https://www.npr.org/2018/01/16/578312844/how-benny-goodman-orchestrated-the-most-important-concert-in-jazz-history>`__.
-.. [#spirituals] Programma e personale nella voce `From Spirituals to Swing <https://en.wikipedia.org/wiki/From_Spirituals_to_Swing>`__ di Wikipedia, basata sulla pubblicazione Vanguard delle registrazioni.
+.. [#spirituals] Personale e brani nella `discografia di John Hammond <https://www.jazzdisco.org/john-hammond/discography/>`__ del Jazz Discography Project, alla data del 24 dicembre 1939.
 .. [#osborne] Jim Carlton, `Mary Osborne <https://www.vintageguitar.com/8559/mary-osborne/>`__, riprende la testimonianza della chitarrista nell'intervista a Leonard Ferris per *Guitar Player* del 1974.
 .. [#piccoli] Per Bunn, le schede `Teddy Bunn <https://adp.library.ucsb.edu/names/103512>`__ e `Spirits of Rhythm <https://adp.library.ucsb.edu/names/344901>`__ della Discography of American Historical Recordings e la voce `Bunn, Teddy <https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/bunn-teddy-actually-theodore-leroy>`__ di Encyclopedia.com. Per Moore, la scheda `Oscar Moore <https://adp.library.ucsb.edu/names/106527>`__ della stessa discografia e la biografia di `All About Jazz <https://www.allaboutjazz.com/musicians/oscar-moore>`__.
 .. [#casey] La scheda `Al Casey <https://adp.library.ucsb.edu/names/106890>`__ e la matrice `BS-067947, Buck jumpin' <https://adp.library.ucsb.edu/index.php/matrix/refer/200052221>`__ della Discography of American Historical Recordings; la voce `Casey, Al <https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/casey-albert-aloysius>`__ di Encyclopedia.com.
-.. [#hotclub] Le voci `Hot Club de France <https://en.wikipedia.org/wiki/Hot_Club_de_France>`__, `Quintette du Hot Club de France <https://en.wikipedia.org/wiki/Quintette_du_Hot_Club_de_France>`__ e `Charles Delaunay <https://en.wikipedia.org/wiki/Charles_Delaunay>`__ di Wikipedia, che danno date diverse per la fondazione del club.
+.. [#hotclub] Bibliothèque nationale de France, `Charles Delaunay, une vie dédiée au jazz <https://www.bnf.fr/fr/charles-delaunay-une-vie-dediee-au-jazz>`__ e `scheda di Jazz Hot <https://catalogue.bnf.fr/ark:/12148/cb34422725s>`__. Per Pierre Nourry e l'etichetta Swing, `materiali della mostra della Ville de Paris <https://cdn.paris.fr/paris/2021/12/14/5527bdea85775f0530411ce3c65adad2.pdf#page=15>`__.
 .. [#aleman] Le date delle incisioni sono nel catalogo della Bibliothèque nationale de France, `Buenos-Aires–Paris (1928–1943) <https://catalogue.bnf.fr/ark:/12148/cb38353607t>`__. Tomás Mooney segnala gli assoli della seduta di Bill Coleman in `Oscar Alemán, swing guitarist <https://jazzjournal.co.uk/2022/04/28/jj-04-82-oscar-aleman-swing-guitarist-1/>`__.
 
 .. note::
