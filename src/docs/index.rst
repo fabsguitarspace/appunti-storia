@@ -12,6 +12,7 @@ Appunti di Storia della Chitarra Jazz
   1-introduzione
   come-leggere
   03-swing-amplificazione
+  04-bebop-dopoguerra
   note-di-rilascio
 
 .. rst-class:: ultimo-aggiornamento
