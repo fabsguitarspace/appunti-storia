@@ -13,8 +13,9 @@ Il volume è in costruzione.
 8 dicembre 2026
 ~~~~~~~~~~~~~~~
 
-- Nuovo capitolo: *Bebop e piccoli gruppi del dopoguerra* (dai primi anni Quaranta alla metà degli anni Cinquanta). Lo sciopero delle incisioni, la tassa sui locali e le piccole etichette; la chitarra nelle prime incisioni bebop; ES-175, nastro magnetico e Les Paul; i trii e i quintetti di Peterson, Shearing e Red Norvo con Tal Farlow; Mary Osborne e le Girl Stars di Mary Lou Williams; Lennie Tristano e Billy Bauer; Jimmy Raney, Stan Getz e Johnny Smith; l'ultimo Django Reinhardt; il passaggio dal 78 giri all'LP. Sette ascolti guidati su YouTube e un glossario.
+- Nuovo capitolo: *Bebop e piccoli gruppi del dopoguerra* (dai primi anni Quaranta alla metà degli anni Cinquanta). Lo sciopero delle incisioni, la tassa sui locali e le piccole etichette; la chitarra nelle prime incisioni bebop; ES-175, nastro magnetico e Les Paul; i trii e i quintetti di Peterson, Shearing e Red Norvo con Tal Farlow; Mary Osborne e le Girl Stars di Mary Lou Williams; Lennie Tristano e Billy Bauer; Jimmy Raney, Stan Getz e Johnny Smith; l'ultimo Django Reinhardt; il passaggio dal 78 giri all'LP. Otto ascolti guidati su YouTube e un glossario.
 - Immagini del capitolo sul bebop: sei foto di William P. Gottlieb (Minton's, Cinquantaduesima strada, Chuck Wayne con Parker e Gillespie, il trio di Barbara Carroll, Billy Bauer con Lennie Tristano, Mary Lou Williams), la Gibson ES-175 di Herb Ellis, etichette e copertine degli ascolti.
+- Revisione del capitolo sul bebop. Aggiunto *Yardbird Suite* con Arvin Garrison, precisati gli organici e le indicazioni di ascolto per Shearing e Reinhardt, aggiornate le fonti su Tristano e sui primi dischi Dial.
 
 7 dicembre 2026
 ~~~~~~~~~~~~~~~

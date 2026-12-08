@@ -5,38 +5,33 @@ Bebop e piccoli gruppi del dopoguerra
 
 *Dai primi anni Quaranta alla metà degli anni Cinquanta*
 
-Alla fine del capitolo precedente Charlie Christian suona nelle jam
-session del Minton's Playhouse, a Harlem. Pochi anni dopo la musica che
-nasce in quei locali ha un nome, *bebop*, e i suoi protagonisti sono
-soprattutto sassofonisti, trombettisti, pianisti e batteristi. La
-chitarra non ha un posto garantito. Nei quintetti di Charlie Parker e
-Dizzy Gillespie gli accordi li suona il pianoforte, il tempo lo tengono
-contrabbasso e batteria. Il chitarrista deve trovarsi uno spazio, e lo
-trova soprattutto in organici nuovi: trii senza batteria, quintetti con
-il vibrafono, gruppi in cui la chitarra suona il tema insieme a un fiato.
+Nel capitolo sullo swing, :ref:`Freddie Green e Charlie Christian <capitolo-swing>`
+occupano due posti diversi. Green tiene il tempo nell'orchestra di Basie.
+Christian usa l'elettrica per fraseggiare tra clarinetto e vibrafono.
+Nelle jam del Minton's Playhouse, all'inizio degli anni Quaranta, la
+chitarra di Christian entra in una sezione ritmica che distribuisce
+diversamente pulsazione e accenti. Quel cambiamento attraversa il bebop.
 
-Il capitolo parte dalle condizioni che spingono il jazz verso i piccoli
-gruppi: lo sciopero delle incisioni, le tasse sui locali, le piccole
-etichette e i concerti di Norman Granz. Segue poi i chitarristi nelle
-prime incisioni bebop e negli organici che danno alla chitarra un ruolo
-preciso, da George Shearing a Red Norvo, da Lennie Tristano a Stan
-Getz. Racconta le musiciste attive nella New York di quegli anni e la
-risposta europea, con l'ultimo Django Reinhardt. Chiude con il
-passaggio dal 78 giri al disco a lunga durata, che cambia di nuovo lo
-spazio a disposizione del solista. Alla fine trovi sette ascolti guidati
-e un glossario.
+Che cosa può fare una chitarra in un piccolo gruppo, quando contrabbasso,
+batteria e pianoforte si dividono già tempo e accordi? Nelle incisioni di
+Parker resta spesso nell'accompagnamento. Con Shearing entra nella
+scrittura del tema, nel trio di Red Norvo alterna sostegno e assolo e con
+Tristano si intreccia con le altre linee. Le differenze si sentono nei
+dischi e dipendono anche dai luoghi in cui si suona e da come si incide.
 
 Dalle jam alla Cinquantaduesima strada
 --------------------------------------
 
 All'inizio degli anni Quaranta, dopo l'orario di lavoro nelle orchestre,
-molti musicisti si ritrovano a suonare nei locali di Harlem come il
-Minton's. Lì possono provare idee che nelle orchestre da ballo non
-trovano posto: tempi molto veloci, accordi arricchiti, frasi che corrono
+molti musicisti si ritrovano a suonare nei locali di Harlem, tra cui
+il Minton's e il Monroe's Uptown House. Lì possono provare idee che
+nelle orchestre da ballo trovano poco spazio: tempi molto veloci,
+accordi arricchiti, frasi che corrono
 per molte battute e finiscono dove l'ascoltatore non se lo aspetta. Il
-batterista Kenny Clarke sposta il tempo dalla grancassa al piatto e usa
-la grancassa per accenti improvvisi. Il pianista accompagna con accordi
-brevi e irregolari invece di scandire tutti i quarti.
+batterista Kenny Clarke porta sul piatto una parte sempre più evidente
+della pulsazione e usa la grancassa anche per accenti improvvisi. Il
+pianoforte può intervenire con accordi brevi fra le frasi del solista.
+[#minton]_
 
 .. figure:: immagini/capitolo-04/minton-1947.jpg
    :width: 50%
@@ -54,13 +49,11 @@ brevi, occupa già lo spazio armonico. Il chitarrista deve scegliere:
 accompagnare in modo più rado, raddoppiare i fiati nei temi o prendere
 la parola come solista.
 
-Dalla metà degli anni Quaranta il centro di questa musica a New York è
-la Cinquantaduesima strada, tra la Quinta e la Sesta Avenue. In pochi
-isolati si susseguono piccoli club ricavati negli scantinati, con un
-palco minuscolo e poche decine di posti. Un gruppo di cinque musicisti
-ci sta a fatica; un'orchestra di sedici non ci entrerebbe. Molti
-musicisti lavorano lì per settimane o mesi di seguito, con due o tre
-gruppi che si alternano nella stessa sera.
+Dalla metà degli anni Quaranta la Cinquantaduesima strada, tra la Quinta
+e la Sesta Avenue, è uno dei centri di questa musica a New York. I club
+hanno palchi adatti ai piccoli organici. Il pubblico ascolta da vicino
+musicisti che nelle orchestre aveva sentito soprattutto come parte di
+una sezione. [#minton]_
 
 .. figure:: immagini/capitolo-04/52-strada-1948.jpg
    :width: 60%
@@ -90,11 +83,12 @@ direzione. [#contesto]_
   a pagare lunghe tournée. Diverse chiudono tra la fine del 1946 e il
   1947.
 
-Mentre le grandi etichette si fermano, ne nascono di piccole, spesso
-fondate da appassionati o da negozianti di dischi: Guild, Savoy,
-Apollo, Dial in California, poi Discovery, Prestige e Roost. Incidono
-rapidamente, con pochi musicisti e budget ridotti. Sono queste etichette
-a documentare il bebop nei suoi primi anni.
+Etichette indipendenti come Guild e Savoy nell'area di New York e Dial
+in California pubblicano molte incisioni dei primi anni del bebop. I
+loro cataloghi permettono di seguire formazioni che cambiano anche fra
+due sedute dello stesso musicista. Dopo la guerra, Roost e Discovery
+documentano altri organici, fra cui il quintetto di Getz e il trio di
+Red Norvo.
 
 Anche il concerto cambia. Il 2 luglio 1944 il giovane produttore Norman
 Granz organizza al Philharmonic Auditorium di Los Angeles una *jam
@@ -106,9 +100,9 @@ separati per colore della pelle. [#granz]_
 
 Lo stesso anno Granz produce con il fotografo Gjon Mili il cortometraggio
 *Jammin' the Blues*. Alla chitarra c'è Barney Kessel, unico musicista
-bianco del gruppo. Per non urtare i distributori degli Stati del Sud la
-sua figura resta in ombra; nelle inquadrature si vedono soprattutto le
-mani. [#kessel]_
+bianco del gruppo. Nelle inquadrature la sua figura resta in ombra e
+si vedono soprattutto le mani. Nelle ricostruzioni dell'episodio la scelta è legata alle
+resistenze alla distribuzione di un film con un gruppo integrato. [#kessel]_
 
 La chitarra nelle prime incisioni bebop
 ---------------------------------------
@@ -125,15 +119,13 @@ L'anno dopo, in California, Parker incide per Dial con un settetto che
 comprende Miles Davis alla tromba e **Arvin Garrison** alla chitarra
 elettrica (28 marzo 1946). Il 26 febbraio 1947, nella seduta di
 *Relaxin' at Camarillo*, la chitarra è quella di **Barney Kessel**.
-[#dial]_ In queste incisioni il chitarrista suona spesso accordi brevi,
-lontani dal passo continuo dello swing, e lascia al pianoforte la parte
-principale dell'accompagnamento.
-
-.. figure:: immagini/capitolo-04/downbeat-parker-gillespie-wayne.jpg
-   :width: 50%
-   :alt: Charlie Parker e Red Rodney seduti; nello specchio Dizzy Gillespie, Marjorie Hyams e Chuck Wayne con la chitarra
-
-   Al club Downbeat di New York, intorno al 1947: in primo piano Charlie Parker e il trombettista Red Rodney; nello specchio Dizzy Gillespie, la vibrafonista Marjorie Hyams e il chitarrista Chuck Wayne. Foto di William P. Gottlieb, pubblico dominio, Library of Congress, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Charlie_Parker,_Red_Rodney,_Dizzy_Gillespie,_Margie_Hyams,_and_Chuck_Wayne,_Downbeat,_New_York,_N.Y.,_ca._1947_(William_P._Gottlieb_06861).jpg>`__.
+[#dial]_ Sul 78 giri di :ref:`Yardbird Suite <ascolto-yardbird>`
+Garrison ha sedici battute di assolo. In quello stesso periodo suona
+a Hollywood anche con la contrabbassista **Vivien Garry** e la pianista
+Wini Beatty. In *Mop Mop*, registrato per la trasmissione radiofonica
+*Jubilee*, il trio gli lascia più spazio per improvvisare. L'organico
+senza batteria ricompare più avanti nel trio di Peterson.
+[#garrison]_
 
 Kessel, nato in Oklahoma come Christian, lo aveva conosciuto da ragazzo
 e ne aveva assorbito il fraseggio. Negli anni seguenti lavora molto
@@ -142,19 +134,20 @@ discografia. Il suo percorso mostra una strada che molti chitarristi
 del dopoguerra seguiranno: suonare jazz nei club e nei dischi di
 piccole etichette, e vivere soprattutto del lavoro in studio.
 
-Il bebop chiede al chitarrista linee veloci, con molte note cromatiche,
-che attraversano accordi che cambiano anche due volte per battuta. Sulla
-chitarra elettrica dell'epoca, con corde spesse e un'azione alta, è una
-sfida fisica. I chitarristi la affrontano in modi diversi: alcuni
-alleggeriscono il tocco e fanno lavorare l'amplificatore, altri cercano
-diteggiature che permettono di suonare lunghe frasi senza spostare
-troppo la mano.
+Una frase bebop può continuare oltre la stanghetta e arrivare a una nota
+dell'accordo attraverso un passaggio cromatico. Per un chitarrista la
+difficoltà è dare continuità a quella frase anche quando cambia corda o
+quando l'armonia cambia due volte nella stessa battuta. Si sente la
+parentela con Christian nell'uso della chitarra come voce melodica. Con
+Raney, più avanti, la stessa funzione si ascolta anche nel tema, dove
+la chitarra deve articolare le frasi insieme al sax.
 
 .. tip::
 
-   Le scale e il cromatismo che entrano nel linguaggio del bebop sono
-   descritti negli `Appunti di Teoria e Armonia <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/4-scale.html>`__,
-   nel capitolo sulle scale.
+   Negli Appunti di Repertorio, la scheda di
+   `Ornithology <https://appunti-di-repertorio-per-chitarra-jazz.readthedocs.io/it/latest/brani/ornithology.html>`__
+   propone un percorso per imparare a orecchio un altro tema inciso
+   nella stessa seduta Dial del 28 marzo 1946.
 
 Strumenti e suono nel dopoguerra
 --------------------------------
@@ -171,11 +164,12 @@ modelli che resteranno a lungo nelle mani dei chitarristi jazz. [#strumenti]_
   vuole variare il timbro dallo strumento.
 
 Il *pickup* P-90 ha una sola bobina, come quello della ES-150 di
-Christian, ma è più compatto e si regola meglio. Le nuove *archtop*
-elettriche hanno ancora la cassa vuota e risuonano con l'amplificatore.
-Molti chitarristi jazz scelgono un suono pieno e scuro, con i toni
-acuti ridotti, che ricorda una voce di sax tenore più di una chitarra
-acustica.
+Christian, ed è più compatto. La cassa è ancora vuota. La posizione del
+pickup lungo la corda cambia ciò che si sente nell'amplificatore. Vicino
+al manico il timbro è in genere più rotondo, vicino al ponte risalta di
+più l'attacco. Il suono dipende anche da come il musicista articola e
+lascia spegnere le note. Il paragone con un fiato riguarda anche il
+fraseggio.
 
 .. figure:: immagini/capitolo-04/herb-ellis-es175.jpg
    :width: 30%
@@ -202,11 +196,12 @@ esiste.
 Nuovi organici: trii e quintetti
 --------------------------------
 
-Il bebop ha messo in difficoltà la chitarra ritmica, ma i piccoli gruppi
-del dopoguerra le offrono altri ruoli. Gli organici più adatti sono
-spesso quelli senza batteria o senza pianoforte, dove la chitarra
-sostiene l'armonia, oppure quelli in cui suona il tema all'unisono con
-un altro strumento.
+Il posto della chitarra cambia quando si toglie o si aggiunge uno
+strumento. Nel trio di Peterson la chitarra può tenere il passo insieme
+al contrabbasso, lasciando libero il pianoforte. Nel quintetto di
+Shearing la stessa chitarra può far parte della scrittura del tema.
+Nel trio di Norvo può passare dagli accordi all'assolo senza perdere
+il sostegno del basso.
 
 Il trio di Nat King Cole, con Oscar Moore alla chitarra e Johnny Miller
 al contrabbasso, aveva già mostrato negli anni Quaranta un modello
@@ -221,29 +216,29 @@ sostiene con accordi brevi e il pianoforte si muove libero sopra.
 Il pianista inglese **George Shearing**, che vive a New York dal 1947,
 forma all'inizio del 1949 un quintetto con il vibrafono di **Marjorie
 Hyams**, la chitarra di **Chuck Wayne**, il contrabbasso di John Levy e
-la batteria di Denzil Best. Nel tema il pianoforte suona la melodia con
-accordi a blocchi, le mani vicine, e vibrafono e chitarra la
-raddoppiano. Il risultato è un impasto morbido, riconoscibile da poche
-note. *September in the Rain*, inciso per MGM il 17 febbraio 1949,
-vende centinaia di migliaia di copie. [#shearing]_ Dopo Wayne la
-chitarra del quintetto passa, fra gli altri, al belga Toots
+la batteria di Denzil Best. Shearing si ispira alla disposizione delle
+voci nella sezione di sax di Glenn Miller. Affida alla chitarra la linea grave, al vibrafono
+quella acuta e al pianoforte le voci interne. *September in the Rain*,
+inciso per MGM il 17 febbraio 1949, porta il quintetto al successo.
+[#shearing]_ Dopo Wayne la chitarra del quintetto passa, fra gli altri, al belga Toots
 Thielemans, che diventerà famoso anche come armonicista. In
 :ref:`September in the Rain <ascolto-september>` puoi sentire come la
-chitarra rinuncia a una voce propria per entrare nel suono collettivo.
+chitarra dà corpo al registro grave dell'insieme.
 
 Ancora più radicale è il trio del vibrafonista **Red Norvo**. Norvo ha
 suonato nelle orchestre degli anni Trenta e alla fine degli anni
 Quaranta forma un trio con vibrafono, chitarra e contrabbasso, senza
-batteria e senza pianoforte. Dal 1949 i suoi partner sono **Tal
-Farlow** alla chitarra e **Charles Mingus** al contrabbasso. [#norvo]_
+batteria e senza pianoforte. Nelle incisioni del 1950 i suoi partner
+sono **Tal Farlow** alla chitarra e **Charles Mingus** al contrabbasso.
+[#norvo]_
 
 Farlow viene dalla Carolina del Nord, ha imparato a suonare da solo e
 lavora come pittore di insegne. Ha cominciato a suonare la chitarra da
 adulto, dopo aver sentito Charlie Christian. Ha mani grandi, che si
 allungano sulla tastiera e gli valgono il soprannome di «Octopus»
-(polpo). Nel trio di Norvo deve fare tutto: tenere il tempo con il
-contrabbasso quando suona il vibrafono, fornire gli accordi, suonare il
-tema e gli assoli. I tempi del trio sono spesso velocissimi. Farlow
+(polpo). Nel trio di Norvo alterna accordi, linee del tema e assoli.
+Sotto il vibrafono gli attacchi della chitarra si appoggiano al passo del
+contrabbasso. I tempi del trio sono spesso velocissimi. Farlow
 risponde con frasi lunghe e leggere e con un accompagnamento che a
 volte imita il rullante di una batteria, battendo le corde smorzate. In
 :ref:`Move <ascolto-move>` puoi seguire come la chitarra passa dal
@@ -274,18 +269,17 @@ passa dallo *stride* al *boogie-woogie* alle armonie più moderne. In
 :ref:`Harmony Grits <ascolto-harmony-grits>` la chitarra di Osborne
 divide lo spazio con il vibrafono di Hyams.
 
-Le Girl Stars sono un caso raro su disco, non sul palco. Durante la
-guerra molte orchestre femminili, come le International Sweethearts of
-Rhythm, avevano girato gli Stati Uniti. Alla fine del conflitto, con il
-ritorno dei musicisti dal fronte, quelle opportunità si riducono. Hyams
-suona con Woody Herman e poi nel quintetto di Shearing, prima di
-ritirarsi all'inizio degli anni Cinquanta. Osborne continua a suonare
-per decenni, spesso in trio e alla radio.
+Le Girl Stars avevano già inciso per Continental con una formazione
+che comprendeva Williams, Osborne e Hyams. Riascolta il rapporto tra
+chitarra e vibrafono quando Hyams passa al quintetto di Shearing.
+Con Williams i due strumenti possono rispondersi. Nell'arrangiamento
+di Shearing contribuiscono a una sola sonorità d'insieme. Osborne
+continua a suonare per decenni, spesso in trio e alla radio. [#osborne]_
 
 Sulla Cinquantaduesima strada suonano anche altre musiciste alla guida
 di piccoli gruppi. Nel 1947 la pianista Barbara Carroll si esibisce al
 Downbeat in trio con il contrabbassista Clyde Lombardi e il chitarrista
-Chuck Wayne, lo stesso organico del trio di Nat King Cole.
+Chuck Wayne. Anche qui i tre strumenti sono quelli del trio di Nat King Cole.
 
 .. figure:: immagini/capitolo-04/carroll-lombardi-wayne-1947.jpg
    :width: 50%
@@ -314,19 +308,17 @@ Bauer non accompagna come un chitarrista swing né come un pianista bebop.
 Nei gruppi di Tristano la chitarra suona spesso linee indipendenti, che
 si intrecciano con quelle dei fiati e del pianoforte. Il 16 maggio 1949,
 in una seduta per Capitol, Tristano decide di registrare qualcosa di
-nuovo. Lui, Konitz, Marsh, Bauer e il contrabbassista Arnold Fishkin
-suonano due brani, *Intuition* e *Digression*, senza tema, senza
-accordi stabiliti, senza un tempo o una tonalità fissati in anticipo.
-Si decide solo l'ordine e il momento approssimativo degli ingressi.
+nuovo. Dopo i brani con il batterista Denzil Best, il gruppo incide
+*Intuition* e *Digression* senza batteria, senza tema, senza accordi
+stabiliti, senza un tempo o una tonalità fissati in anticipo.
+Warne Marsh ricorda un ordine concordato per gli ingressi e una durata
+complessiva di circa tre minuti, adatta a una facciata di 78 giri.
 [#tristano]_
 
-Tristano racconterà che il tecnico, a quel punto, smise di seguire la
-registrazione e che la casa discografica non voleva pubblicare quei
-lati. *Intuition* esce alla fine del 1950. È una delle prime
-improvvisazioni libere registrate nel jazz, dieci anni prima del free
-jazz di Ornette Coleman. In :ref:`Intuition <ascolto-intuition>` la
-chitarra di Bauer è una delle cinque voci di una conversazione senza
-copione.
+Capitol pubblica *Intuition* nel 1950 e *Digression* nel 1954. Sono
+fra i primi esempi incisi di improvvisazione collettiva libera nel
+jazz. In :ref:`Intuition <ascolto-intuition>` la chitarra di Bauer è
+una delle voci che costruiscono la forma attraverso gli scambi.
 
 Raney, Getz e Johnny Smith
 --------------------------
@@ -343,30 +335,24 @@ timbro simile, morbido e senza asprezze, e si fondono come due fiati.
 Il 28 ottobre 1951 il quintetto suona allo Storyville di Boston, il club
 del pianista e impresario George Wein, con Al Haig al pianoforte, Teddy
 Kotick al contrabbasso e Tiny Kahn alla batteria. La serata, registrata
-dal vivo, esce poi su due LP dell'etichetta Roost. Lontano dai tre minuti
-dello studio, Raney e Getz possono suonare più giri ciascuno. In
-:ref:`Parker 51 <ascolto-parker-51>` senti come il tempo velocissimo
-del brano metta alla prova la precisione dei due strumenti nel tema.
+dal vivo, esce poi su due LP dell'etichetta Roost. Per
+:ref:`Parker 51 <ascolto-parker-51>` Raney scrive un nuovo tema sugli
+accordi di *Cherokee*, un procedimento detto *contrafact*.
+Il titolo richiama Charlie Parker, che aveva usato la stessa griglia
+in *Ko Ko*. Sul disco dal vivo il tema passa in fretta e Raney e Getz
+hanno il tempo di sviluppare il proprio assolo su più giri.
 
 Getz è anche il sassofonista di uno dei dischi più popolari del jazz di
 quegli anni. **Johnny Smith**, chitarrista dell'Alabama, lavora come
 musicista stipendiato negli studi della radio e della televisione NBC
 a New York, dove suona di tutto, dalla musica sinfonica ai programmi di
-varietà. Nel marzo del 1952 incide per Roost *Moonlight in Vermont*,
+varietà. Nel 1952 incide per Roost *Moonlight in Vermont*,
 con Getz, il pianista Sanford Gold, il contrabbassista Eddie Safranski
 e il batterista Don Lamond. Smith suona la melodia con accordi stretti,
 nei quali le note sono vicine fra loro anche dove la chitarra le
-renderebbe scomode. Il brano diventa un successo nei *juke box* e alla
-radio e arriva secondo fra i dischi jazz dell'anno nel referendum dei
-lettori di *DownBeat*. [#smith]_ In :ref:`Moonlight in Vermont <ascolto-moonlight>`
-puoi ascoltare la chitarra come strumento di accordi in primo piano,
-non solo di accompagnamento.
-
-Dal bebop di Parker alla ballad di Smith, questi chitarristi mostrano
-come la chitarra elettrica, nel giro di pochi anni, possa occupare ruoli
-diversi: voce solista accanto ai fiati, voce d'insieme nel quintetto di
-Shearing, sezione ritmica e solista nel trio di Norvo, strumento
-d'accordi in primo piano.
+renderebbe scomode. Il brano diventa un successo alla radio e nei
+*juke box*. [#smith]_ In :ref:`Moonlight in Vermont <ascolto-moonlight>`
+gli accordi stessi della chitarra portano il tema.
 
 L'Europa e l'ultimo Django
 --------------------------
@@ -375,15 +361,18 @@ Nel 1946 Django Reinhardt va negli Stati Uniti per una tournée con
 l'orchestra di Duke Ellington. Suona una chitarra elettrica prestata e
 ascolta da vicino il jazz americano del dopoguerra. Tornato in Francia,
 continua a suonare con Stéphane Grappelli in alcune occasioni, ma
-cerca anche il linguaggio nuovo. Monta un *pickup* sulla sua chitarra
-Selmer e, all'inizio degli anni Cinquanta, suona con giovani musicisti
-parigini che conoscono bene i dischi del bebop.
+cerca anche il linguaggio nuovo. All'inizio degli anni Cinquanta
+l'elettrica si sente nei dischi che incide con giovani musicisti
+parigini, tra cui il sassofonista Hubert Fol. Il pianoforte e la
+batteria gli danno un accompagnamento diverso
+da quello delle chitarre ritmiche del vecchio Quintette.
 
 Il 30 gennaio 1953, a Parigi, incide per Decca con un gruppo che
-comprende il pianista Maurice Vander, il contrabbassista Pierre
-Michelot e il batterista Pierre Lemarchand. Fra i brani di quella seduta
-c'è *Anouman*, una sua composizione lenta. [#django]_ Pochi mesi dopo,
-il 16 maggio 1953, Django muore a Fontainebleau a quarantatré anni. In
+comprende il trombettista Roger Guérin, Hubert Fol al sax contralto e
+una sezione ritmica con Maurice Vander, Pierre Michelot e Pierre
+Lemarchand. In *Anouman*, una ballad di Django, Fol espone il tema e
+la chitarra entra in primo piano nel corso del brano. [#django]_ Pochi
+mesi dopo, il 16 maggio 1953, Django muore a Fontainebleau a quarantatré anni. In
 :ref:`Anouman <ascolto-anouman>` puoi confrontare il suono amplificato
 con quello di *Nuages*, ascoltato nel capitolo precedente.
 
@@ -408,10 +397,10 @@ o quattro minuti. Ma lo spazio è cambiato. [#lp]_
 *Moonlight in Vermont* esce prima su 78 giri e poi in un LP da dieci
 pollici dell'etichetta Roost, *Jazz at NBC*; nel 1956 dà il titolo a
 un LP da dodici pollici che raccoglie le incisioni del quintetto di Smith.
-Il concerto di Getz allo Storyville, registrato su nastro, esce
-direttamente su LP: *Parker 51* dura più di sei minuti. Il nastro e il
-disco a lunga durata permettono di documentare un assolo intero, così
-come si sviluppava nei club, non solo la sintesi richiesta dal 78 giri.
+Roost registra il quintetto di Getz allo Storyville pensando già al
+formato LP. *Parker 51* dura più di sei minuti. In un brano così
+lungo si può seguire come un solista torna su una propria idea da un
+giro al successivo, in condizioni vicine a quelle del club.
 
 Anche i dati di un ascolto cambiano. Per i dischi di questo capitolo
 trovi a volte il numero del 78 giri, a volte quello dell'LP. Un brano
@@ -422,10 +411,35 @@ Le ristampe in CD e in digitale riprendono spesso la versione dell'LP.
 Ascolti guidati
 ---------------
 
-Gli ascolti seguono l'ordine cronologico delle registrazioni. Comincia
-da *September in the Rain* e *Move*: nel primo la chitarra rinuncia
-alla propria voce per entrare nel suono collettivo, nel secondo deve
-fare il lavoro di un'intera sezione ritmica.
+Comincia da :ref:`Yardbird Suite <ascolto-yardbird>` e
+:ref:`Move <ascolto-move>`. In entrambi, durante un assolo altrui,
+segui il contrabbasso e cerca gli attacchi della chitarra. Nel primo
+brano suonano anche pianoforte e batteria. Nel secondo la chitarra
+condivide il tempo con il contrabbasso. Quando ciascun chitarrista
+passa in primo piano, ascolta quale strumento rende più chiaro il
+pulsare dei quarti.
+
+- **Charlie Parker Septet** — *Yardbird Suite* (Dial 1003, matrice
+  D1011-4), registrazione del 28 marzo 1946 a Los Angeles, con Arvin
+  Garrison alla chitarra, Miles Davis alla tromba, Lucky Thompson al
+  sax tenore, Dodo Marmarosa al pianoforte, Vic McMillan al
+  contrabbasso e Roy Porter alla batteria.
+
+  .. _ascolto-yardbird:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=S_fQysbh-Vk>`__
+
+  .. figure:: immagini/capitolo-04/downbeat-parker-gillespie-wayne.jpg
+     :width: 50%
+     :alt: Charlie Parker e Red Rodney seduti; nello specchio Dizzy Gillespie, Marjorie Hyams e Chuck Wayne con la chitarra
+
+     In un'altra serata, al Downbeat di New York intorno al 1947: in primo piano Charlie Parker e il trombettista Red Rodney; nello specchio Dizzy Gillespie, la vibrafonista Marjorie Hyams e il chitarrista Chuck Wayne. Foto di William P. Gottlieb, pubblico dominio, Library of Congress, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Charlie_Parker,_Red_Rodney,_Dizzy_Gillespie,_Margie_Hyams,_and_Chuck_Wayne,_Downbeat,_New_York,_N.Y.,_ca._1947_(William_P._Gottlieb_06861).jpg>`__.
+
+  La descrizione del video dà novembre come mese di registrazione.
+  Il catalogo Dial data la matrice al 28 marzo. [#dial]_ Ascolta il
+  cambio di timbro quando Garrison passa dagli accordi alle sedici
+  battute del suo assolo. Quando la chitarra torna ad accompagnare,
+  usa quel timbro per ritrovarla sotto le altre voci.
 
 - **Mary Lou Williams' Girl Stars** — *Harmony Grits* (RCA Victor
   20-2174, matrice D6VB-2524), registrazione del 24 luglio 1946, con
@@ -463,9 +477,10 @@ fare il lavoro di un'intera sezione ritmica.
 
      Etichetta del 78 giri MGM 10426, mostrata nel video di The78Prof.
 
-  Ascolta il tema: cerca di distinguere la chitarra dentro l'impasto
-  di pianoforte e vibrafono. Poi segui il passaggio dall'insieme agli
-  assoli, quando ciascuno strumento torna ad avere una voce propria.
+  Nelle prime due esposizioni della frase cerca la chitarra in basso
+  e il vibrafono sopra. Nella sezione centrale ascolta Shearing quando
+  passa alle note singole, poi riconosci il ritorno del suono
+  d'insieme.
 
 - **Lennie Tristano** — *Intuition* (Capitol 7-1224),
   registrazione del 16 maggio 1949, pubblicata alla fine del 1950, con
@@ -484,14 +499,14 @@ fare il lavoro di un'intera sezione ritmica.
 
   Il collegamento porta al canale ufficiale di Tristano (Universal
   Music Group), con la versione della raccolta *Intuition*, che
-  riprende il brano dall'LP *Crosscurrents* (Capitol, 1972). Il brano non ha tema né accordi stabiliti: conta
-  gli ingressi, uno ogni venti secondi circa, e cerca il momento in cui
-  entra la chitarra. Ascolta come Bauer riprende una figura appena
-  suonata da un altro strumento.
+  riprende il brano dall'LP *Crosscurrents* (Capitol, 1972). Ascolta
+  come si aggiungono le voci una dopo l'altra. Quando riconosci la
+  chitarra di Bauer, segui la sua linea mentre gli altri strumenti
+  continuano le proprie.
 
-- **Red Norvo Trio** — *Move* (Discovery 145), registrazione del 13
-  ottobre 1950 a Chicago, con Tal Farlow alla chitarra e Charles Mingus
-  al contrabbasso.
+- **Red Norvo Trio** — *Move* (Discovery 145, matrice D-376),
+  registrazione dell'ottobre 1950 a Chicago, con Tal Farlow alla
+  chitarra e Charles Mingus al contrabbasso. [#norvo]_
 
   .. _ascolto-move:
 
@@ -506,8 +521,8 @@ fare il lavoro di un'intera sezione ritmica.
   Il video di Jazz Crazy riproduce il 78 giri Discovery di *Move*.
   Dopo il tema, durante l'assolo del vibrafono, segui la chitarra che
   accompagna insieme al contrabbasso senza batteria. Poi ascolta
-  l'assolo di Farlow, intorno al primo minuto e venti, e confronta il
-  peso delle sue frasi con il tempo molto veloce.
+  il cambio di ruolo quando Farlow prende l'assolo. Chiediti quale
+  strumento mantiene più evidente la pulsazione in quel passaggio.
 
 - **Stan Getz Quintet** — *Parker 51* (Roost RLP 407, *Jazz at
   Storyville*), registrazione dal vivo del 28 ottobre 1951 allo
@@ -528,9 +543,10 @@ fare il lavoro di un'intera sezione ritmica.
   e cerca i punti dove le due linee si separano. Durante l'assolo di
   Raney, nota come il pianoforte di Haig lasci spazio alla chitarra.
 
-- **Johnny Smith Quintet** — *Moonlight in Vermont* (Royal Roost 547),
-  registrazione del 1952, con Stan Getz al sax tenore, Sanford Gold al
-  pianoforte, Eddie Safranski al contrabbasso e Don Lamond alla batteria.
+- **Johnny Smith Quintet** — *Moonlight in Vermont* (Royal Roost 547,
+  matrice 1108), registrazione del 1952, con Stan Getz al sax tenore,
+  Sanford Gold al pianoforte, Eddie Safranski al contrabbasso e Don
+  Lamond alla batteria.
 
   .. _ascolto-moonlight:
 
@@ -542,14 +558,15 @@ fare il lavoro di un'intera sezione ritmica.
 
      Copertina dell'LP *Moonlight in Vermont* (Roost, 1956), che raccoglie l'incisione del 1952, mostrata nel video di 60otaku4.
 
-  Ascolta come
-  Smith suona la melodia con accordi pieni, senza che il tema si perda.
-  Poi senti come cambia il clima quando entra il sax tenore di Getz.
+  Nell'esposizione di Smith, segui la nota più acuta degli accordi
+  come se fosse cantata. All'ingresso di Getz, ascolta quale voce
+  porta la frase e dove si sposta la chitarra nell'insieme.
 
-- **Django Reinhardt et son Quintette** — *Anouman* (Decca),
-  registrazione del 30 gennaio 1953 a Parigi, con Maurice Vander al
-  pianoforte, Pierre Michelot al contrabbasso e Pierre Lemarchand alla
-  batteria.
+- **Django Reinhardt** — *Anouman* (Decca MF 36124,
+  matrice P 1617), registrazione del 30 gennaio 1953 a Parigi, con
+  Roger Guérin alla tromba, Hubert Fol al sax contralto, Maurice
+  Vander al pianoforte, Pierre Michelot al contrabbasso e Pierre
+  Lemarchand alla batteria.
 
   .. _ascolto-anouman:
 
@@ -561,20 +578,20 @@ fare il lavoro di un'intera sezione ritmica.
 
      Copertina della raccolta *Nuits de Saint-Germain-des-Prés* (collana *Jazz in Paris*, Universal), mostrata nel video del canale ufficiale di Django Reinhardt.
 
-  Ascolta il suono amplificato della chitarra nelle note tenute e
-  confrontalo con quello acustico di *Nuages*. Nota anche come la
-  sezione ritmica, con pianoforte e batteria, non ha più le chitarre
-  della *pompe*.
+  Segui il tema esposto dal contralto di Fol, poi l'ingresso in primo
+  piano della chitarra. Confronta le note tenute di Django con quelle
+  del suo assolo in :ref:`Nuages <ascolto-nuages>`. Nel brano del 1940
+  una chitarra ritmica sostiene ancora il gruppo. Qui ascolta come il
+  pianoforte si divide l'accompagnamento con basso e batteria.
 
 Verso il capitolo successivo
 ----------------------------
 
 A metà degli anni Cinquanta la chitarra elettrica è ormai una voce
-riconosciuta dei piccoli gruppi. Il bebop si divide in molte strade: il
-jazz *cool* della costa occidentale, l'*hard bop* di New York, i gruppi
-con l'organo Hammond, gli incontri con la musica brasiliana. Il prossimo
-capitolo segue la chitarra in queste modernità plurali, con Jim Hall,
-Kenny Burrell, Grant Green e Wes Montgomery.
+riconosciuta dei piccoli gruppi. Nel prossimo capitolo, con Jim Hall,
+Kenny Burrell, Grant Green e Wes Montgomery, la ritroveremo fra jazz
+*cool*, *hard bop*, trii con l'organo Hammond e incontri con la musica
+brasiliana.
 
 Parole del capitolo
 -------------------
@@ -586,15 +603,19 @@ Bebop
 
 Accordi a blocchi
    Una melodia suonata con accordi completi che seguono ogni nota del
-   tema, con le mani vicine sulla tastiera. È il suono del pianoforte
-   di George Shearing, raddoppiato da vibrafono e chitarra.
+   tema, con le mani vicine sulla tastiera. Nell’insieme di Shearing
+   chitarra e vibrafono danno rilievo alle voci esterne.
 
 *Chord melody*
    Il modo di suonare la melodia di un brano alla chitarra insieme ai
-   suoi accordi, senza accompagnamento esterno.
+   suoi accordi. Si può usare anche in gruppo, come fa Johnny Smith.
 
 Contrappunto
    Due o più linee melodiche indipendenti che suonano insieme.
+
+*Contrafact*
+   Un nuovo tema costruito su una progressione armonica già nota, a
+   volte con varianti. *Parker 51* riprende la griglia di *Cherokee*.
 
 *Cutaway*
    La spalla mancante della cassa della chitarra, vicino al manico, che
@@ -615,7 +636,8 @@ Nastro magnetico
 
 Improvvisazione libera
    Un'improvvisazione senza tema, accordi, tempo o forma decisi in
-   anticipo, come *Intuition* e *Digression* di Lennie Tristano.
+   anticipo. In *Intuition* e *Digression* di Lennie Tristano i musicisti
+   concordano comunque una durata indicativa e come entrare.
 
 Fonti
 -----
@@ -625,23 +647,25 @@ Fonti
 - Per Granz e Jazz at the Philharmonic, NPR, `Norman Granz: Jazz Genius Behind The Scenes <https://www.npr.org/2008/08/06/93324539/norman-granz-jazz-genius-behind-the-scenes>`__.
 - Per gli strumenti e lo studio, Guitar World, `History of the Gibson ES-175 <https://www.guitarworld.com/gear/electric-guitars/history-of-the-gibson-es-175>`__, e la Library of Congress, `The First Long-Playing Disc <https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/>`__.
 - Per Osborne e le Girl Stars, Indiana Public Media, `Mary Osborne, Queen of Jazz Guitar <https://indianapublicmedia.org/nightlights/mary-osborne-queen-jazz-guitar/>`__.
-- Per Tristano, Eunmi Shim, *Lennie Tristano: His Life in Music*, University of Michigan Press, 2007, citata nella voce `Intuition <https://en.wikipedia.org/wiki/Intuition_(free_improvisation)>`__ di Wikipedia.
+- Per Tristano, Eunmi Shim, *Lennie Tristano: His Life in Music*, University of Michigan Press, 2007, capitolo `New York, 1946–1950 <https://www.jazzstudiesonline.org/files/jso/resources/pdf/ShimTristanoNYC4650.pdf>`__.
 
+.. [#minton] Peter Rutkoff e William Scott, `Bebop: Modern New York Jazz <https://www.amherst.edu/media/view/91508/original/Rutskoff%2Band%2BScott%2B-%2BBebop-%2BModern%2BNew%2BYork%2BJazz.pdf>`__. Per il piatto di Clarke, `The Evolution of the Ride Cymbal Pattern from 1917–1941 <https://digital.library.unt.edu/ark:/67531/metadc1505181/>`__, University of North Texas.
 .. [#contesto] Le date dello sciopero e degli accordi con le etichette sono nella mostra dell'`University of Maryland <https://exhibitions.lib.umd.edu/songsofwar/wwii/currents/recording-ban>`__. Per la tassa sui locali con ballo, NPR, `How Taxes And Moving Changed The Sound Of Jazz <https://www.npr.org/sections/ablogsupreme/2013/04/16/177486309/how-taxes-and-moving-changed-the-sound-of-jazz>`__, e WRTI, `Did the Cabaret Tax Kill Big Bands? <https://www.wrti.org/arts-desk/2015-02-19/did-the-cabaret-tax-kill-big-bands>`__. La tassa e lo sciopero non sono le sole cause del declino delle grandi orchestre.
-.. [#granz] NPR, `Norman Granz: Jazz Genius Behind The Scenes <https://www.npr.org/2008/08/06/93324539/norman-granz-jazz-genius-behind-the-scenes>`__.
+.. [#granz] Tom Maxwell, `Jazz at the Philharmonic <https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/JazzAtThePhilharmonic.pdf>`__, National Recording Preservation Board, Library of Congress.
 .. [#kessel] University of Missouri–Kansas City, `Jammin' the Blues <https://info.umkc.edu/specialcollections/archives/3271>`__ e la `scheda di Barney Kessel <https://finding-aids.library.umkc.edu/agents/people/132>`__ nell'archivio dell'università. I racconti sul modo in cui Kessel fu ripreso non coincidono in ogni dettaglio.
 .. [#palmieri] Personale e data nella `discografia Savoy del 1945 <https://jazzdisco.org/savoy-records/discography-1945>`__ del Jazz Discography Project, che comprende le matrici Guild. Le fonti non concordano su quale seduta abbia prodotto la prima versione pubblicata di *Groovin' High*.
-.. [#dial] Le sedute Dial di Parker nella `cronologia delle sedute <https://plosin.com/milesAhead/BirdSessions.aspx?s=460328>`__ di Peter Losin e nella voce `Relaxin' at Camarillo <https://en.wikipedia.org/wiki/Relaxin%27_at_Camarillo>`__ di Wikipedia.
+.. [#dial] Date, organici e matrici nella `discografia Dial <https://www.jazzdisco.org/dial-records/discography-1943-1951/>`__ e nel `catalogo dei 78 giri Dial <https://www.jazzdisco.org/dial-records/catalog-78-rpm-1000-750-78-rpm-album-series/>`__. Per Kessel, Peter Losin, `seduta del 26 febbraio 1947 <https://www.plosin.com/MilesAhead/BirdSessions.aspx?s=470226>`__.
+.. [#garrison] Jan Evensmo, `Arvin Garrison Solography <https://www.jazzarcheology.com/artists/arvin_garrison.pdf#page=3>`__, pp. 3–4. Indica otto battute di assolo nella prima versione di *Yardbird Suite* e sedici nella quarta, pubblicata sul Dial 1003. Per *Mop Mop*, vedi la scheda della trasmissione *Jubilee* n. 183.
 .. [#strumenti] Guitar World, `History of the Gibson ES-175 <https://www.guitarworld.com/gear/electric-guitars/history-of-the-gibson-es-175>`__, e la voce `Gibson ES-175 <https://en.wikipedia.org/wiki/Gibson_ES-175>`__ di Wikipedia.
 .. [#lespaul] Guitar Player, `The Incredible Story of Les Paul's "Lover" <https://guitarplayer.com/players/the-incredible-story-of-les-pauls-lover-the-breakthrough-multitrack-recording-that-changed-the-world-part-1>`__. Le fonti non concordano sul modello del primo registratore Ampex di Les Paul.
 .. [#peterson] All About Jazz, `Oscar Peterson: Hello Herbie <https://www.allaboutjazz.com/news/oscar-peterson-hello-herbie/>`__, e The Canadian Encyclopedia, `Oscar Peterson <https://thecanadianencyclopedia.ca/en/article/oscar-peterson>`__.
-.. [#shearing] Data e personale nel `database di Radio Swiss Jazz <https://www.radioswissjazz.ch/en/music-database/title/103652d0a90c11344b22df6e818ba37ca7c77>`__; il numero di catalogo è sull'etichetta del disco mostrata nel video dell'ascolto. Per le vendite e i chitarristi successivi, la voce `George Shearing <https://en.wikipedia.org/wiki/George_Shearing>`__ di Wikipedia.
+.. [#shearing] Per data, organico e disposizione delle voci, il brano in `Jazz: The Smithsonian Anthology <https://folkways.si.edu/jazz-the-smithsonian-anthology/ragtime/music/album/smithsonian>`__. Il contrabbassista racconta il successo del disco nell'`intervista a John Levy <https://amhistory.si.edu/jazz/Levy-John/Levy_John_Transcript.pdf#page=67>`__ dello Smithsonian Jazz Oral History Program.
 .. [#norvo] Charles Mingus, `October 13, 1950 – Charles Mingus records with Red Norvo Trio in Chicago <https://www.charlesmingus.com/blog/october-13-1950-charles-mingus-records-with-red-norvo-trio-in-chicago>`__, sul sito ufficiale di Mingus. La descrizione del video dell'ascolto indica invece il 31 ottobre. Per Farlow, la biografia di `Blue Note <https://www.bluenote.com/artist/tal-farlow/>`__ e la voce `Tal Farlow <https://en.wikipedia.org/wiki/Tal_Farlow>`__ di Wikipedia.
-.. [#osborne] Indiana Public Media, `Mary Osborne, Queen of Jazz Guitar <https://indianapublicmedia.org/nightlights/mary-osborne-queen-jazz-guitar/>`__; la matrice `PD6VB-2524, Harmony grits <https://adp.library.ucsb.edu/index.php/matrix/refer/300007451>`__ della Discography of American Historical Recordings.
-.. [#tristano] Eunmi Shim, *Lennie Tristano: His Life in Music*, 2007, pp. 48–53, ripresa nella voce `Intuition <https://en.wikipedia.org/wiki/Intuition_(free_improvisation)>`__ di Wikipedia, che riporta anche il numero di catalogo Capitol.
-.. [#raney] La biografia di `All About Jazz <https://www.allaboutjazz.com/musicians/jimmy-raney>`__ e la recensione di Chris May, `Stan Getz Quintette: Jazz at Storyville <https://www.allaboutjazz.com/stan-getz-quintette-jazz-at-storyville-by-chris-may.php>`__, per la serata del 28 ottobre 1951.
+.. [#osborne] Indiana Public Media, `Mary Osborne, Queen of Jazz Guitar <https://indianapublicmedia.org/nightlights/mary-osborne-queen-jazz-guitar/>`__. Per *Harmony Grits*, la `copia del disco conservata dallo Smithsonian <https://www.si.edu/object/archives/components/sova-cfch-rams-ref869>`__ e la `scheda della matrice <https://adp.library.ucsb.edu/index.php/matrix/refer/300007451>`__ della Discography of American Historical Recordings. Per la seduta precedente, `Gayle Murchison su Mary Lou Williams <https://tools.bard.edu/wwwmedia/fisher-files/Murchison%20Mary%20Lou%20Williams.pdf#page=36>`__ in *The Musical Quarterly*, p. 626.
+.. [#tristano] Eunmi Shim, `Lennie Tristano: His Life in Music <https://www.jazzstudiesonline.org/files/jso/resources/pdf/ShimTristanoNYC4650.pdf#page=25>`__, 2007, pp. 50–53. La testimonianza di Marsh distingue la libertà musicale dal limite stabilito per la durata del brano. Per gli organici dei quattro brani, vedi la `discografia di Tristano <https://www.jazzdisco.org/lennie-tristano/discography/>`__.
+.. [#raney] La biografia di `Jimmy Raney <https://www.allaboutjazz.com/musicians/jimmy-raney>`__ e la `discografia di Stan Getz <https://www.jazzdisco.org/stan-getz/discography/>`__. Per il *contrafact* e il progetto Roost, lo `studio sul fraseggio di Stan Getz <https://www.ideals.illinois.edu/items/14572/bitstreams/52519/data.pdf#page=28>`__, University of Illinois, p. 18.
 .. [#smith] DownBeat, `Guitarist Johnny Smith Dies at 90 <https://downbeat.com/news/detail/guitarist-johnny-smith-dies-at-90>`__; All About Jazz, `Moonlight in Vermont <https://www.allaboutjazz.com/moonlight-in-vermont-johnny-smith-roulette-jazz-review-by-chris-may>`__. Il numero del 78 giri è nella scheda della `matrice Roost 1108 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000727754>`__ della Discography of American Historical Recordings, che indica la data come approssimativa; altre fonti indicano l'11 marzo 1952.
-.. [#django] Personale e data nel catalogo della `Bibliothèque nationale de France <https://catalogue.bnf.fr/ark:/12148/cb37878981d>`__ e nella raccolta `The Last Studio Sessions 1951–1953 <https://freshsoundrecords.com/django-reinhardt-albums/6056-the-last-studio-sessions-1951-1953.html>`__ di Fresh Sound Records. Per la tournée con Ellington, il dossier della Cité de la musique `Django Reinhardt, Paris swing <https://drop.philharmoniedeparis.fr/CMDE/CMDE000002800/pdf/Itinerance-Exposition-django-Reinhardt-anglais.pdf>`__.
+.. [#django] Personale e data nel catalogo della `Bibliothèque nationale de France <https://catalogue.bnf.fr/ark:/12148/cb37878981d>`__ e nella raccolta `The Last Studio Sessions 1951–1953 <https://freshsoundrecords.com/django-reinhardt-albums/6056-the-last-studio-sessions-1951-1953.html>`__ di Fresh Sound Records. Per il numero del Decca e la matrice, vedi la `scheda di Anouman <https://manouke.com/grilles/songs/anouman>`__. Per la tournée con Ellington, il dossier della Cité de la musique `Django Reinhardt, Paris swing <https://drop.philharmoniedeparis.fr/CMDE/CMDE000002800/pdf/Itinerance-Exposition-django-Reinhardt-anglais.pdf>`__.
 .. [#thomas] Jazz Journal, `Remembering René Thomas <https://jazzjournal.co.uk/2020/10/04/rene-thomas-remembering-rene-thomas/>`__.
 .. [#lp] Library of Congress, `Inside the Archival Box: The First Long-Playing Disc <https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/>`__. Per *Jazz at NBC*, la voce `Moonlight in Vermont (album) <https://en.wikipedia.org/wiki/Moonlight_in_Vermont_(album)>`__ di Wikipedia.
 
@@ -653,5 +677,6 @@ Fonti
    precedente. Jim Hall, Kenny Burrell e Wes Montgomery, che cominciano
    a incidere negli anni Cinquanta, sono nel capitolo successivo.
    Per ragioni di spazio restano fuori molti chitarristi attivi in
-   questi anni, come Bill DeArango, e le scene europee lontane da
-   Parigi.
+   questi anni, come Bill DeArango. Per l'Europa il racconto segue
+   Parigi e il percorso di René Thomas, due esempi della circolazione
+   del bebop attraverso l'Atlantico.
