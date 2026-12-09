@@ -5,61 +5,56 @@ Modernità plurali: cool, hard bop, soul jazz e incontri brasiliani
 
 *Dai primi anni Cinquanta alla metà degli anni Sessanta*
 
-Alla fine del :ref:`capitolo sul bebop <capitolo-bebop>` la chitarra
-elettrica ha trovato il suo posto nei piccoli gruppi. Tal Farlow e
-Jimmy Raney suonano linee lunghe come quelle dei fiati, Johnny Smith
-porta il tema con gli accordi, Billy Bauer si intreccia con le voci del
-gruppo di Tristano. Nei dieci anni seguenti quel posto non si allarga in
-una sola direzione. Si moltiplica.
+Nel :ref:`capitolo sul bebop <capitolo-bebop>` la chitarra elettrica
+ha già più di un ruolo. Tal Farlow e Jimmy Raney suonano linee lunghe
+come quelle dei fiati, Johnny Smith armonizza il tema, Billy Bauer
+intreccia le sue frasi con quelle di Tristano. Tra i primi anni
+Cinquanta e la metà dei Sessanta, a cambiare è anche chi sta accanto
+al chitarrista.
 
-In California un chitarrista appena uscito dal conservatorio suona in
-un quintetto con il violoncello e poi in un trio senza batteria. A New
-York e nelle città dell'Est la chitarra divide il palco con l'organo
-Hammond nei bar di quartiere e incide per etichette che pubblicano
-dischi a lunga durata e singoli per i *juke box*. Da Indianapolis
-arriva un musicista che suona con il pollice e che costruisce gli
-assoli con le ottave. Dal Brasile arrivano una chitarra con le corde di
-nylon e un modo nuovo di accompagnare il canto.
+In California, Jim Hall accompagna fiati e violoncello e poi entra in
+un trio senza batteria. Nei locali di Filadelfia, Newark e altre città,
+la chitarra divide la sezione ritmica con l'organo Hammond. Wes
+Montgomery dà alle ottave il peso di un'intera sezione melodica.
+A Rio de Janeiro, João Gilberto racchiude nella chitarra una parte
+del ritmo del samba e canta sopra il proprio accompagnamento.
 
-Questi percorsi convivono negli stessi anni e a volte nelle stesse
-persone. Per questo il capitolo li tiene distinti senza ordinarli in una
-gerarchia: *cool*, *hard bop*, *soul jazz* e bossa nova sono etichette
-utili per orientarsi, non compartimenti chiusi. Chiediti in ogni
-sezione che cosa fa la chitarra rispetto agli strumenti che la
-circondano.
+*Cool*, *hard bop*, *soul jazz* e bossa nova aiutano a situare queste
+esperienze. Per capire che cosa cambia per il chitarrista, segui tre
+elementi in ogni formazione: chi suona il basso, chi tiene il tempo
+e chi fa sentire gli accordi.
 
 La California e la chitarra da camera
 -------------------------------------
 
-Negli anni Cinquanta la stampa e le case discografiche parlano di
-*West Coast jazz* per indicare la musica di molti gruppi di Los
-Angeles e San Francisco: arrangiamenti curati, dinamiche contenute,
-strumenti insoliti nel jazz come il flauto, il corno o il violoncello.
-L'etichetta è comoda ma imprecisa. In California si suona anche
-*hard bop*, e molti musicisti *cool* lavorano a New York. Il nome dice
-soprattutto qualcosa sul suono di alcune formazioni e sul mercato che
-le promuove, come l'etichetta Pacific Jazz di Richard Bock.
+Negli anni Cinquanta *West Coast jazz* indica soprattutto una scena,
+quella di gruppi e studi discografici californiani, promossa anche
+dalla Pacific Jazz di Richard Bock. Il termine *cool jazz* indica
+invece una famiglia di approcci che valorizzano dinamiche contenute,
+arrangiamenti e contrappunto. Ne hai già incontrato un esempio a New
+York con Tristano e Bauer. [#correnti]_ In California, il quintetto di Chico
+Hamilton esplora queste possibilità con strumenti come il flauto e il
+violoncello.
 
 **Jim Hall** nasce a Buffalo nel 1930 e cresce a Cleveland. Studia
 teoria al Cleveland Institute of Music, dove si diploma nel 1955. Poco
 dopo si trasferisce a Los Angeles ed entra nel quintetto del batterista
 **Chico Hamilton**, con Buddy Collette ai fiati, Fred Katz al
 violoncello e Carson Smith al contrabbasso. Il gruppo incide per
-Pacific Jazz nell'estate del 1955. [#hamilton]_ In un organico così la
-chitarra non può accompagnare come in un quintetto bebop: il
-violoncello occupa il registro medio, i fiati cambiano spesso colore,
-la batteria di Hamilton suona piano e con le spazzole. Hall impara a
-scegliere poche note e a lasciare spazio.
+Pacific Jazz nel 1955. [#hamilton]_ La chitarra condivide il registro
+medio con il violoncello e accompagna fiati di timbro diverso a seconda
+del brano. Con la batteria spesso alle spazzole, Hall può sostenere
+una frase con poche note e far sentire dove comincia e dove finisce.
 
 Nel 1956 il clarinettista e sassofonista **Jimmy Giuffre** forma un
-trio con Hall e il contrabbassista Ralph Peña. Non c'è batteria e non
-c'è pianoforte. Giuffre scrive temi che ricordano i canti popolari e il
+trio con Hall e il contrabbassista Ralph Peña: tre strumenti per dividere fra loro basso,
+accordi e pulsazione. Giuffre scrive temi che ricordano i canti popolari e il
 blues rurale più che le canzoni di Broadway. Il 3 dicembre 1956, negli
 studi della Capitol Tower di Los Angeles, il trio incide
 :ref:`The Train and the River <ascolto-train-river>` per Atlantic.
 [#giuffre]_ Senza batteria il tempo lo tengono tutti e tre: il
-contrabbasso cammina, la chitarra ribatte gli accordi come un
-rullante leggero, il clarinetto e i sassofoni cambiano registro. Nella
+contrabbasso sostiene il passo, Hall ribatte gli accordi e Giuffre
+cambia registro e timbro. Nella
 versione registrata al festival di Newport nel 1958, dove il
 contrabbasso è sostituito dal trombone a pistoni di Bob Brookmeyer,
 il brano apre il film *Jazz on a Summer's Day* di Bert Stern.
@@ -67,9 +62,10 @@ il brano apre il film *Jazz on a Summer's Day* di Bert Stern.
 
 Il trio di Giuffre riprende un'idea che hai già incontrato nel trio di
 Red Norvo: togliere la batteria per rendere udibili le linee. La
-differenza sta nel repertorio e nelle dinamiche. Norvo e Farlow
-corrono su tempi velocissimi; Giuffre e Hall cercano un suono
-raccolto, quasi da musica da camera.
+differenza si sente nei due ascolti. Nel trio di Norvo, vibrafono e
+chitarra si scambiano frasi rapide. In Giuffre, gli accordi ribattuti
+di Hall contribuiscono al ritmo del tema e lasciano emergere ogni
+cambio di timbro del fiato.
 
 .. tip::
 
@@ -88,23 +84,23 @@ più avanti.
 Hard bop: le etichette di New York
 ----------------------------------
 
-A New York, nella seconda metà degli anni Cinquanta, molti gruppi
-riprendono il linguaggio del bebop e lo avvicinano al blues e al
-gospel delle chiese afroamericane. I critici chiamano questa musica
-*hard bop*. I temi sono spesso più cantabili, i tempi medi, la sezione
-ritmica più pesante e scandita. I protagonisti sono soprattutto
-sassofonisti, trombettisti e pianisti; la chitarra compare meno spesso,
-ma compare.
+Dalla metà degli anni Cinquanta, gruppi come i Jazz Messengers di
+Art Blakey e quelli di Horace Silver riprendono il linguaggio del
+bebop. In molto *hard bop* emergono riff blues, risposte che ricordano
+il canto gospel e accenti marcati della sezione ritmica. Il
+*soul jazz* condivide queste risorse e spesso le mette al servizio di
+un groove più ripetuto e vicino al *rhythm and blues*. Nelle incisioni
+con organo e chitarra le due etichette spesso si sovrappongono.
 
 Le etichette che documentano questa musica sono piccole e
-indipendenti. **Blue Note**, fondata nel 1939 da Alfred Lion e Francis
-Wolff, **Prestige** di Bob Weinstock e **Riverside** di Orrin Keepnews e
-Bill Grauer incidono decine di sedute all'anno. Molte avvengono nello
-stesso posto: lo studio di **Rudy Van Gelder**, un ingegnere del suono
-che lavora di giorno come optometrista e registra la sera nel soggiorno
-della casa dei genitori a Hackensack, nel New Jersey. Nel luglio del
-1959 Van Gelder lascia il lavoro di optometrista e apre uno studio costruito
-apposta a Englewood Cliffs, con un soffitto alto di legno. [#vangelder]_
+indipendenti. Alfred Lion avvia **Blue Note** nel 1939 e Francis
+Wolff lo affianca poco dopo. **Prestige** di Bob Weinstock e
+**Riverside** di Orrin Keepnews e Bill Grauer documentano anch'esse il jazz dei piccoli gruppi. Fra gli studi che lo
+documentano c'è quello di **Rudy Van Gelder**, optometrista e tecnico
+del suono, che registra nel soggiorno della casa dei genitori a
+Hackensack, nel New Jersey. Nel luglio del 1959 apre uno studio
+costruito apposta a Englewood Cliffs, con un alto soffitto in legno.
+[#vangelder]_
 
 .. figure:: immagini/capitolo-05/van-gelder-studio.jpg
    :width: 60%
@@ -112,29 +108,38 @@ apposta a Englewood Cliffs, con un soffitto alto di legno. [#vangelder]_
 
    Lo studio di Rudy Van Gelder a Englewood Cliffs, nel New Jersey, in uso dal luglio del 1959. Foto di Jerrye e Roy Klotz, 2022, `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:VAN_GELDER_STUDIO_AND_HOME_ENGLEWOOD_CLIFFS,_BERGEN_COUNTY_NJ.jpg>`__.
 
-Per un chitarrista questo sistema ha due conseguenze. La prima è che
-il disco a lunga durata, ormai da dodici pollici, lascia spazio per
-assoli lunghi e per brani lenti. La seconda è che le etichette cercano
-musicisti da far incidere spesso, come leader e come accompagnatori. Un
-chitarrista che sa leggere, accompagnare e improvvisare sul blues può
-lavorare in molte sedute diverse.
+L'LP da dodici pollici permette di mantenere sul disco molti più giri
+di assolo di quanti ne entrassero su un lato di un 78 giri. Nelle
+sedute per queste etichette, poi, gli stessi musicisti si alternano
+come leader e accompagnatori. Per un chitarrista come Kenny Burrell
+vuol dire poter passare da un gruppo con pianoforte a uno con organo,
+oppure guidare un proprio quintetto.
 
 **Kenny Burrell** nasce a Detroit nel 1931 e cresce in una scena locale
 ricca di musicisti, fra cui il pianista Tommy Flanagan. Dopo alcune
 sostituzioni importanti, fra cui quella di Herb Ellis nel trio di
 Peterson, si trasferisce a New York intorno al 1956 insieme a Flanagan.
-Il 12 marzo 1956 incide per Blue Note la sua prima seduta da leader,
-con Frank Foster al sax tenore, Flanagan, Oscar Pettiford e Shadow
-Wilson; a fine maggio, da Van Gelder a Hackensack, registra con
+Il 12 marzo 1956 tiene a New York la sua prima seduta da leader per
+Blue Note, con Frank Foster al sax tenore, Flanagan, Oscar Pettiford
+e Shadow Wilson. A fine maggio, da Van Gelder a Hackensack, registra con
 Flanagan, Paul Chambers, Kenny Clarke e il percussionista Candido il
-materiale di *Introducing Kenny Burrell*. [#burrell]_
+nucleo del suo primo LP, *Introducing Kenny Burrell*. [#burrell]_
 
 Da quel momento Burrell incide moltissimo, per Blue Note e per
 Prestige, con sassofonisti come John Coltrane e Hank Mobley e con
 l'organista Jimmy Smith. Il suo suono è pulito, con un attacco morbido
-e note piegate come nel canto blues. Nelle sue frasi si sentono
-insieme il bebop di Christian e Raney e il blues che si suona nei
-locali di Detroit.
+e note piegate come nel canto blues. Nei suoi assoli, le linee del bebop si intrecciano con le inflessioni
+del blues.
+
+Nella stessa New York continua a incidere anche **Mary Osborne**,
+la chitarrista che hai già ascoltato in
+:ref:`Harmony Grits <ascolto-harmony-grits>`. Nel 1959 registra
+*A Girl and Her Guitar*, con Tommy Flanagan al pianoforte e Jo Jones
+alla batteria fra gli altri. In
+`Body and Soul <https://www.youtube.com/watch?v=lJ7IP-43aLc&t=1639s>`__,
+segui la chitarra mentre dà forma alla melodia di una ballad: è
+un'altra strada percorsa dall'elettrica negli stessi anni del
+*hard bop*. [#osborne]_
 
 .. figure:: immagini/capitolo-05/gillespie-burrell-1966.jpg
    :width: 40%
@@ -145,14 +150,12 @@ locali di Detroit.
 L'organo Hammond e i bar di quartiere
 -------------------------------------
 
-Nel 1954 la Hammond Organ Company mette in produzione il modello
-**B-3**, un organo elettromeccanico a due tastiere con pedaliera. Il
-suono nasce da ruote dentate che girano davanti a magneti e si
-modifica con i registri a scorrimento (*drawbar*). Spesso l'organo è
-collegato a un altoparlante **Leslie**, un mobile separato con un
-diffusore rotante che fa ondeggiare il suono. Il Leslie non è un
-prodotto della Hammond: Don Leslie lo vende per conto suo, come
-accessorio. [#hammond]_
+A metà degli anni Cinquanta arriva l'**Hammond B-3**, un organo
+elettromeccanico a due tastiere e pedaliera. Ruote dentate in
+rotazione generano i segnali che l'organista combina con i registri a
+scorrimento (*drawbar*). Spesso il B-3 è collegato a un **Leslie**,
+un mobile amplificato con elementi rotanti che fanno oscillare il
+suono. Don Leslie lo sviluppa come accessorio separato. [#hammond]_
 
 .. figure:: immagini/capitolo-05/hammond-b3-1958.jpg
    :width: 55%
@@ -160,15 +163,14 @@ accessorio. [#hammond]_
 
    Un organo Hammond B-3 del 1958 al Musical Instrument Museum di Phoenix. Si vedono le due tastiere, i registri a scorrimento sopra di esse e la pedaliera. Foto di bobistraveling, 2017, `CC BY 2.0 <https://creativecommons.org/licenses/by/2.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Hammond_B-3_(1958)_tone-wheel_organ_-_MIM_Phoenix_AZ_(2017-12-04_14.14.22_by_bobistraveling_141422).jpg>`__.
 
-L'organo esisteva già nelle chiese e in alcuni gruppi jazz degli anni
-Trenta e Quaranta. Il musicista che ne fa uno strumento centrale del
-jazz moderno è **Jimmy Smith**, di Norristown, vicino a Filadelfia.
-Alfred Lion lo ascolta all'inizio del 1956 e lo mette subito sotto
-contratto con Blue Note. Nei primi dischi Smith suona in trio con il
-chitarrista **Thornel Schwartz** e il batterista Donald Bailey. Con la
-mano destra suona linee veloci come un sassofonista bebop, con la
-sinistra accordi brevi, con i piedi o con la mano sinistra le linee del
-basso. [#smith]_
+Prima del B-3, l'organo si sentiva già nelle chiese e in alcuni
+gruppi jazz. **Jimmy Smith**, cresciuto a Norristown, vicino a
+Filadelfia, lo porta in primo piano nel jazz moderno. Nel febbraio
+1956 incide per Blue Note con il chitarrista **Thornel Schwartz** e
+il batterista Bay Perry. Donald Bailey suona nelle sedute
+successive. Smith può articolare con la destra linee veloci da bebop
+mentre alterna accordi e basso con la sinistra e usa anche la pedaliera.
+[#smith]_
 
 .. figure:: immagini/capitolo-05/jimmy-smith-1958.jpg
    :width: 35%
@@ -176,68 +178,58 @@ basso. [#smith]_
 
    Jimmy Smith in una foto promozionale del 1958. Foto di Bruno of Hollywood, distribuita dall'agenzia Associated Booking Corporation; pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Jimmy_Smith_(1958_publicity_photo).jpg>`__.
 
-Nasce così una formazione che diventa comune nei bar e nei locali dei
-quartieri afroamericani di molte città statunitensi, da Filadelfia a
-Newark, da Chicago a St. Louis: l'**organ trio**, con organo, chitarra
-e batteria, spesso con l'aggiunta di un sax tenore. Il contrabbasso non
-serve, perché le note gravi le suona l'organista. Un organo e un
-amplificatore occupano meno spazio e costano meno di una sezione
-ritmica completa con il pianoforte. Il pubblico spesso balla e risponde ad alta voce ai
-musicisti. [#organtrio]_
+L'**organ trio**, con organo, chitarra e batteria, si diffonde nei
+locali dei quartieri afroamericani di città come Filadelfia, Newark e
+Chicago. L'organista può farsi carico anche del basso. Quando si
+aggiunge un sax tenore, il trio diventa un quartetto. La musica
+circola fra club, sale da ballo e jukebox. [#organtrio]_
 
-In questo gruppo la chitarra ha un compito preciso. L'organo riempie
-già lo spazio armonico con accordi tenuti, che possono durare quanto
-vuole l'organista. La chitarra accompagna con accordi brevi e
-staccati, spesso sul secondo e quarto movimento, come il rullante della
-batteria o le mani che battono in chiesa. Quando prende l'assolo suona
-soprattutto a note singole, perché sotto di lei l'organo sostiene già
-l'armonia. Ascolta come cambia l'impasto quando l'organista abbassa i
-registri per lasciarle spazio.
+Quando l'organo tiene un accordo, la chitarra può lasciarlo risuonare
+e segnare il tempo con colpi brevi, anche sul secondo e sul quarto
+movimento. Può cambiare registro, rispondere con una frase corta o
+tacere per qualche battuta. Durante il suo assolo, ascolta come
+l'organista distribuisce basso e accordi e quanto spazio lascia
+all'attacco delle note della chitarra.
 
-Anche le donne trovano posto in questo circuito, soprattutto
-all'organo. **Shirley Scott**, di Filadelfia, incide alla fine degli anni
-Cinquanta per Prestige con il sassofonista Eddie «Lockjaw» Davis una serie di dischi
-che fissano il modello del gruppo con sax tenore e organo. [#scott]_
-Nei gruppi della Scott e di molte altre organiste lavorano chitarristi
-che i dischi documentano poco: molti suonano soprattutto dal vivo, nei
-locali della loro città.
+**Shirley Scott**, di Filadelfia, incide per Prestige con il
+sassofonista Eddie «Lockjaw» Davis alla fine degli anni Cinquanta.
+In *The Eddie «Lockjaw» Davis Cookbook*, il contrabbasso di George
+Duvivier affianca l'organo. È un altro modo di distribuire il lavoro:
+Scott può appoggiarsi a un bassista anche in un gruppo costruito
+intorno all'Hammond. [#scott]_
 
-Le etichette rispondono a questo pubblico con i singoli a 45 giri, da
-mettere nei *juke box* dei bar. Un brano lungo viene diviso in due
-parti, sui due lati del disco. È una pratica che viene dalla musica
-*rhythm and blues* e che lega il jazz con l'organo al mercato della
-musica da ballo afroamericana.
+Le etichette pubblicano su 45 giri alcuni brani degli LP per farli
+circolare anche nei jukebox. Un singolo può accoppiare due pezzi o
+distribuire lo stesso brano sui due lati. Blue Note usa entrambe le
+soluzioni per il trio di Green. [#greendisco]_
 
 Grant Green e Blue Note
 -----------------------
 
-**Grant Green** nasce a St. Louis nel 1935 e suona da ragazzo nei
-gruppi di *gospel*, di *rhythm and blues* e di jazz della città. Nel
-1959 il sassofonista Lou Donaldson lo ascolta in un bar di St. Louis e
-lo porta nel suo gruppo. Poco dopo Green è a New York e Donaldson lo
-presenta ad Alfred Lion. Invece di usarlo solo come accompagnatore,
-Lion lo fa incidere come leader. Fino al 1965 Green è di fatto il
-chitarrista di casa di Blue Note e suona in decine di sedute. [#green]_
+**Grant Green** cresce a St. Louis, dove da ragazzo suona gospel,
+*rhythm and blues* e jazz. Il sassofonista Lou Donaldson lo ascolta
+in città e lo presenta ad Alfred Lion. Nei primi anni Sessanta Green
+incide per Blue Note sia come leader sia come accompagnatore.
+[#green]_
 
-Green suona quasi sempre a note singole, poco gli accordi. Il suo modo
-di frasare ricorda un fiato più di un pianista. Ripete una breve
-figura molte volte, cambiandone solo l'accento, finché il pubblico
-la riconosce. Questa insistenza viene dal blues e dalla musica di
-chiesa, e funziona bene sopra l'organo.
+Negli assoli Green privilegia le note singole. Può ripetere una
+figura di poche note finché diventa riconoscibile e poi spostarne
+l'accento o cambiare il finale. Col basso dell'organo a tenere il
+passo, anche un piccolo spostamento ritmico si sente.
 
 Il 28 gennaio 1961, a Englewood Cliffs, Green incide *Grant's First
 Stand* in trio con l'organista **«Baby Face» Willette** e il
-batterista Ben Dixon. Due giorni dopo, gli stessi musicisti tornano in
-studio per il primo disco di Willette, con Green alla chitarra. Uno dei
-brani del trio, :ref:`Miss Ann's Tempo <ascolto-miss-ann>`, esce anche
-su un 45 giri Blue Note. [#greendisco]_
+batterista Ben Dixon. Due giorni dopo il trio torna in studio con il
+tenorsassofonista Fred Jackson per *Face to Face*, l'esordio da leader
+di Willette. :ref:`Miss Ann's Tempo <ascolto-miss-ann>`, tratto dal disco
+di Green, esce anche su 45 giri. [#greendisco]_
 
-Negli anni seguenti Green incide in molti organici: con il pianista
-Sonny Clark, con il vibrafonista Bobby Hutcherson e il sassofonista
-Joe Henderson in *Idle Moments* (1963), con organisti come Larry Young.
-Il suo percorso mostra come un chitarrista di *soul jazz* possa
-passare con naturalezza a un *hard bop* più aperto, senza cambiare il
-proprio suono.
+Nelle sedute con Sonny Clark, Green condivide gli accordi con un
+pianoforte. Nel sestetto di *Idle Moments*, inciso nel 1963, ha accanto
+anche il vibrafono di Bobby Hutcherson e il sax tenore di Joe Henderson.
+Nella title track, molto più lenta di *Miss Ann's Tempo*, le sue linee
+mantengono un attacco riconoscibile e possono distendersi sopra gli
+accordi. [#green]_
 
 Wes Montgomery
 --------------
@@ -246,7 +238,7 @@ Wes Montgomery
 la chitarra tardi, intorno ai vent'anni, ascoltando i dischi di Charlie
 Christian. Fra il 1948 e il 1950 è in tournée con l'orchestra di
 Lionel Hampton; poi torna a Indianapolis, dove per anni lavora di
-giorno e suona la sera nei locali della città, spesso con i fratelli
+giorno e suona la sera nei locali della città, anche con i fratelli
 Monk e Buddy, al contrabbasso e al pianoforte. [#wes]_
 
 .. figure:: immagini/capitolo-05/wes-montgomery-l5.jpg
@@ -255,9 +247,9 @@ Monk e Buddy, al contrabbasso e al pianoforte. [#wes]_
 
    Wes Montgomery con la sua Gibson L-5 CES, in una foto promozionale per l'etichetta Verve della metà degli anni Sessanta. Foto di Bruno of Hollywood; pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Wes_Montgomery_(1960s_Verve_publicity_photo_with_Gibson_L-5_CES).jpg>`__.
 
-Il 17 settembre 1959, secondo il ricordo di Orrin Keepnews, il
-sassofonista Cannonball Adderley ascolta Montgomery a Indianapolis e
-insiste perché Riverside lo faccia incidere subito. Il 5 e il 6 ottobre
+Nel settembre 1959 il sassofonista Cannonball Adderley ascolta
+Montgomery a Indianapolis e lo segnala a Riverside, secondo il
+racconto del produttore Orrin Keepnews. Il 5 e il 6 ottobre
 1959, negli studi Reeves di New York, Montgomery registra *The Wes
 Montgomery Trio* con l'organista **Melvin Rhyne** e il batterista Paul
 Parker: anche il suo primo disco per Riverside è un trio con l'organo.
@@ -269,20 +261,18 @@ Montgomery pizzica le corde con il lato del pollice, senza plettro. Il
 suono è morbido e scuro, con un attacco meno netto di quello di Raney o
 di Farlow. Nei suoi assoli usa spesso le **ottave**, cioè la stessa
 nota suonata insieme su due corde, a dodici semitoni di distanza. Le
-ottave rendono la melodia più piena e la fanno emergere sopra la
-sezione ritmica senza alzare il volume. In molti assoli la tensione
+ottave danno più corpo alla melodia e la fanno emergere nel gruppo. In molti assoli la tensione
 cresce passando dalle note singole alle ottave e poi agli accordi. In
 :ref:`West Coast Blues <ascolto-west-coast>` puoi seguire questo
 passaggio dentro un blues in tre quarti.
 
-La tecnica e il linguaggio di Montgomery sono trattati negli altri
-volumi. Qui conta il suo posto nella storia: da Indianapolis, una città
-fuori dai circuiti principali, arriva un chitarrista che cambia il
-modo in cui l'elettrica suona nel jazz. Dopo la chiusura di Riverside,
-nel 1964, Montgomery passa a Verve con il produttore Creed Taylor e
-incide dischi con orchestra e brani di musica popolare, che lo portano
-a un pubblico molto più ampio. Muore a Indianapolis nel giugno del
-1968. Lo ritroveremo, come modello, nel capitolo successivo.
+Il trio con Rhyne e il quartetto con Flanagan mostrano due modi di
+mettere la chitarra al centro: nel primo Montgomery ha dietro il suono
+continuo dell'organo, nel secondo dialoga con il pianoforte mentre il
+contrabbasso sostiene il registro grave. Nel 1964 passa a Verve con il produttore
+Creed Taylor. Gli arrangiamenti orchestrali e le riletture di canzoni
+pop ampliano il suo pubblico. Muore a Indianapolis nel giugno del
+1968. [#wes]_
 
 .. tip::
 
@@ -296,16 +286,14 @@ a un pubblico molto più ampio. Muore a Indianapolis nel giugno del
 Strumenti e suono
 -----------------
 
-Le chitarre di questi anni sono ancora in gran parte *archtop* con la
-cassa vuota: la Gibson ES-175, la L-5 CES di Montgomery, la Super 400
-CES. Il cambiamento più importante riguarda il *pickup*. Nel 1957
-Gibson introduce un *pickup* progettato da Seth Lover, con due bobine
-avvolte in senso opposto. Le due bobine annullano a vicenda il ronzio
-che i *pickup* a una sola bobina raccolgono dalla rete elettrica e dagli
-amplificatori. Per questo il nuovo *pickup* si chiama *humbucker*, cioè
-«che elimina il ronzio». Sui primi esemplari un adesivo dice *Patent
-Applied For*, «brevetto richiesto»: da qui il nome PAF con cui i
-chitarristi lo conoscono ancora oggi. [#paf]_
+La Gibson ES-175, la L-5 CES di Montgomery e la Super 400 CES sono
+*archtop* a cassa cava. Nel 1957 Gibson monta sulle proprie chitarre
+elettriche il pickup a due bobine sviluppato da Seth Lover. Le bobine
+sono collegate in modo che il disturbo captato da entrambe si riduca
+e, grazie alle polarità magnetiche opposte, i segnali prodotti dalle
+corde si sommino. Da qui il nome *humbucker*, da *hum*, «ronzio».
+L'adesivo *Patent Applied For*, «brevetto richiesto», dà ai primi
+esemplari il soprannome PAF. [#paf]_
 
 .. figure:: immagini/capitolo-05/gibson-paf.jpg
    :width: 45%
@@ -313,20 +301,17 @@ chitarristi lo conoscono ancora oggi. [#paf]_
 
    Un *pickup* *humbucker* Gibson PAF originale, senza la copertura metallica: si vedono le due bobine, ciascuna con sei poli. Foto di Stratocaster27, 2015, `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gibson_PAF_Humbucker_Top_View.JPG>`__.
 
-Rispetto al P-90 della ES-175 del 1949, l'*humbucker* dà un suono più
-caldo e meno brillante, senza il ronzio di fondo. Molti chitarristi jazz
-abbassano ancora i toni e usano corde lisce (*flatwound*), che
-riducono il rumore delle dita che scorrono. Il risultato è il suono
-rotondo e senza spigoli che molti ascoltatori associano alla chitarra
-jazz di questi anni.
+I PAF tendono a suonare più pieni dei P-90 a bobina singola delle
+prime ES-175. Al timbro contribuiscono anche la posizione del pickup,
+la regolazione dei toni, l'amplificatore e il modo di attaccare le
+corde. Le corde lisce (*flatwound*) riducono, per esempio, il rumore
+delle dita quando cambiano posizione.
 
-Dall'altra parte c'è la chitarra classica, con le corde di nylon e la
-cassa piatta. **Laurindo Almeida** e **Charlie Byrd** la suonano con le
-dita, non con il plettro. **João Gilberto** la usa per accompagnare il
-proprio canto. Il suono è più debole e più breve di quello di
-un'elettrica, e nei club deve essere amplificato con un microfono. Ma
-permette di far suonare insieme basso, accordi e melodia, come fa un
-pianista con due mani.
+Almeida, Byrd e Gilberto suonano invece chitarre acustiche con corde
+di nylon. Pizzicando con le dita possono dare a bassi, accordi e
+melodia attacchi distinti. In Gilberto questa indipendenza serve a
+reggere il canto. In Almeida e Byrd permette anche di passare
+dall'accompagnamento a una linea solista.
 
 Incontri brasiliani
 -------------------
@@ -338,36 +323,31 @@ diventa il chitarrista solista dell'orchestra di Stan Kenton, dove
 resta fino ai primi anni Cinquanta. Lavora poi a Los Angeles, anche
 come musicista di studio per il cinema. [#almeida]_
 
-Nel 1953 Almeida incide per Pacific Jazz un quartetto con il
+Fra il 1953 e il 1954 Almeida incide per Pacific Jazz con il
 sassofonista **Bud Shank**, il contrabbassista Harry Babasin e il
-batterista Roy Harte. Suonano brani brasiliani, temi jazz e pezzi
-scritti da loro. Il repertorio comprende un *baião*, un ritmo del
-Nord-Est del Brasile reso popolare da Luiz Gonzaga. In
-:ref:`Blue Baião <ascolto-blue-baiao>` la chitarra classica di Almeida
-dialoga con il sax contralto di Shank, mentre contrabbasso e batteria
-cercano un ritmo che non è né swing né samba. I dischi del quartetto,
-usciti prima su LP da dieci pollici, vengono poi ristampati con il
-titolo *Brazilliance*. Escono anni prima della bossa nova, ma non hanno
-lo stesso successo. [#brazilliance]_
+batterista Roy Harte. Il repertorio accosta canzoni brasiliane e
+standard come *Speak Low*. In :ref:`Blue Baião <ascolto-blue-baiao>`,
+la chitarra di Almeida e il contralto di Shank si rispondono sopra
+un ritmo che viene dal Nord-Est brasiliano, reso popolare da Luiz
+Gonzaga. Il brano esce su un dieci pollici Pacific Jazz e confluisce
+poi in *Brazilliance*. [#brazilliance]_
 
-In Brasile, intanto, la musica cambia per conto suo. Nell'aprile del
-1958 la cantante Elizeth Cardoso incide l'LP *Canção do Amor Demais*,
+A Rio de Janeiro, un altro uso della chitarra prende forma attorno
+al canto. Nel 1958 Elizeth Cardoso incide l'LP *Canção do Amor Demais*,
 con canzoni di Antônio Carlos Jobim e Vinicius de Moraes. In due brani
 la chitarra è quella di **João Gilberto**, un cantante e chitarrista
 della Bahia. Il 10 luglio 1958 Gilberto incide per Odeon, a Rio de
 Janeiro, la propria versione di
 :ref:`Chega de Saudade <ascolto-chega-de-saudade>`, con arrangiamento
-di Jobim. Il 78 giri esce in agosto con *Bim Bom* sull'altro lato. Molti
-storici fanno cominciare la bossa nova da qui. [#bossa]_
+di Jobim. Il 78 giri esce nell'agosto del 1958 con *Bim Bom* sull'altro
+lato e diventa una delle incisioni di riferimento della bossa nova. [#bossa]_
 
-Gilberto non usa la chitarra per fare assoli. La usa per una figura
-d'accompagnamento chiamata **batida**, che riduce il ritmo del samba a
-pochi elementi: il pollice tiene il basso regolare, le altre dita
-pizzicano accordi in punti sfasati rispetto al basso. Gli accordi sono
-spesso ricchi di note aggiunte, vicini a quelli del jazz *cool*. Il
-canto resta quasi sussurrato, sopra la chitarra. Per un chitarrista
-jazz è un modello d'accompagnamento molto diverso da quello di Freddie
-Green o da quello dei trii con l'organo.
+Gilberto costruisce l'accompagnamento, la **batida**, a partire dal
+samba. Il pollice scandisce il basso e le altre dita pizzicano gli
+accordi, a volte insieme al basso e a volte in anticipo o in
+ritardo rispetto a esso. Il canto, a volume contenuto, può a sua
+volta anticipare o ritardare le sillabe. La pulsazione resta udibile
+anche quando voce e accordi seguono accenti diversi.
 
 .. figure:: immagini/capitolo-05/gilberto-chega-de-saudade.jpg
    :width: 40%
@@ -383,9 +363,8 @@ studiato la chitarra classica a Washington con Sophocles Papas e, nel
 con alcuni dischi, che fa ascoltare a Stan Getz. [#byrd]_
 
 Il 13 febbraio 1962 Getz, Byrd e il loro gruppo incidono per Verve
-*Jazz Samba*, non in uno studio ma nella Pierce Hall della chiesa
-unitariana di All Souls, a Washington. Il disco esce in aprile e il
-singolo :ref:`Desafinado <ascolto-desafinado>`, una canzone di Jobim e
+*Jazz Samba* nella Pierce Hall della chiesa unitariana di All Souls,
+a Washington. Il disco esce in aprile e il singolo :ref:`Desafinado <ascolto-desafinado>`, una canzone di Jobim e
 Newton Mendonça, entra nella classifica Billboard dei singoli più
 venduti. Per qualche anno la bossa nova diventa una moda negli Stati
 Uniti, con dischi, concerti e adattamenti di ogni genere. [#jazzsamba]_
@@ -405,22 +384,20 @@ dischi di jazz più venduti di sempre. [#getzgilberto]_
    racconta l'incisione di *Getz/Gilberto* e propone un ascolto di
    Charlie Byrd alla chitarra classica.
 
-Anche qui le storie non vanno confuse. Almeida è un chitarrista
-classico brasiliano che lavora a Los Angeles dagli anni Quaranta. Byrd
-è un chitarrista statunitense che porta a Washington la tecnica
-classica e poi la musica brasiliana. Gilberto è un cantante e
-chitarrista brasiliano per il quale lo strumento serve soprattutto ad
-accompagnare la voce. Il successo statunitense della bossa nova è
-legato a un sassofonista, Getz, e a un produttore, Creed Taylor; ma la
-musica nasce a Rio, da musicisti che ascoltano il jazz *cool* e lo
-riportano dentro le proprie canzoni.
+Le tre incisioni fanno sentire tre modi di usare la chitarra.
+Almeida si scambia frasi con il sax contralto; Gilberto distribuisce
+il ritmo fra le dita e la voce; Byrd porta l'accompagnamento
+brasiliano in un gruppo jazz che lascia spazio agli assoli. Il
+successo di Getz e del produttore Creed Taylor amplia la circolazione
+statunitense della bossa nova, che ha già un proprio repertorio e un
+proprio modo di intendere il samba a Rio.
 
-Fra i musicisti brasiliani che negli anni Sessanta suonano negli Stati
-Uniti c'è anche una chitarrista, **Rosinha de Valença**. Nel 1964 entra
-nel gruppo di Sérgio Mendes, Brasil '65, e partecipa a una lunga
-tournée statunitense documentata da due dischi dal vivo. Poi torna in
-Brasile, dove diventa una delle chitarriste più apprezzate della musica
-popolare del paese. [#valenca]_
+Fra i musicisti brasiliani che suonano negli Stati Uniti c'è anche
+**Rosinha de Valença**. Nel 1963 incide a suo nome
+*Apresentando Rosinha de Valença* per Elenco. A metà del decennio
+suona negli Stati Uniti con il Brasil '65 di Sérgio Mendes. Si può
+ascoltare la sua chitarra tanto nel disco di studio con Wanda Sá
+quanto nel concerto registrato all'El Matador. [#valenca]_
 
 Sonny Rollins e il ponte
 ------------------------
@@ -433,56 +410,46 @@ alla fine del 1961, forma un quartetto senza pianoforte, con **Jim
 Hall** alla chitarra, Bob Cranshaw al contrabbasso e Ben Riley alla
 batteria. [#rollins]_
 
-All'inizio del 1962 il quartetto incide per RCA Victor *The Bridge*.
-Rollins avrebbe potuto scegliere un pianista. Sceglie una chitarra
-che accompagna in modo rado e mobile, e che a volte si limita a due o
-tre note per accordo. In :ref:`Without a Song <ascolto-without-song>`
-puoi sentire come Hall lascia aperta l'armonia sotto il sax e come
-risponde alle sue frasi. Lo stesso anno Hall incide *Undercurrent* in
-duo con il pianista Bill Evans, un disco in cui chitarra e pianoforte
-si dividono accompagnamento e melodia senza contrabbasso né batteria.
-
-Il percorso di Hall attraversa così tutte le formazioni di questo
-capitolo: il quintetto da camera di Hamilton, il trio senza batteria di
-Giuffre, il quartetto di Rollins, il duo con Evans e i dischi con
-il sassofonista Paul Desmond, che a metà degli anni Sessanta
-riprendono anche ritmi brasiliani.
+All'inizio del 1962 il gruppo incide per RCA Victor *The Bridge*. In
+:ref:`Without a Song <ascolto-without-song>`, sotto il sax di Rollins,
+Jim Hall alterna piccoli accordi, risposte brevi e silenzi. Il
+contrabbasso continua a muoversi mentre l'armonia resta aperta. Nello
+stesso anno Hall incide *Undercurrent* con il pianista Bill Evans:
+in duo, senza contrabbasso né batteria, i due si scambiano melodia e
+accompagnamento. [#rollins]_
 
 Le strade che si incrociano
 ---------------------------
 
-Nel 1960 Jimmy Smith incide per Blue Note con Kenny Burrell, il
-sassofonista Stanley Turrentine e Donald Bailey: il materiale esce
-anni dopo in *Back at the Chicken Shack* e *Midnight Special*. [#chicken]_
-L'organista e il chitarrista che avevano lavorato per strade separate
-si incontrano nella stessa seduta.
+Il 25 aprile 1960 Jimmy Smith incide per Blue Note con Kenny
+Burrell, Stanley Turrentine al sax tenore e Donald Bailey alla
+batteria. Dalla stessa seduta escono *Midnight Special* nel 1961 e
+*Back at the Chicken Shack* nel 1963. [#chicken]_ In
+`Midnight Special <https://www.youtube.com/watch?v=lCNYt9oBJxE>`__
+ascolta come la chitarra entra nel groove già stabilito da organo
+e batteria. In *Midnight Blue*, con lo stesso Turrentine e una
+ritmica diversa, è Burrell a dare il riferimento armonico.
 
 L'8 gennaio 1963, a Englewood Cliffs, Burrell incide *Midnight Blue*
 con Turrentine, il contrabbassista Major Holley, il batterista Bill
-English e il percussionista portoricano **Ray Barretto** alle conga.
-Non c'è organo né pianoforte: la chitarra fa l'accompagnamento e,
-nei brani senza sax, anche il tema. In
-:ref:`Chitlins con Carne <ascolto-chitlins>`, un blues, le conga di
-Barretto portano nel *soul jazz* un colore che viene dalla musica
-latina di New York. Blue Note lo pubblica anche su 45 giri, diviso in
-due parti. [#midnight]_
+English e **Ray Barretto** alle conga. Barretto è nato a New York
+da genitori portoricani. In :ref:`Chitlins con Carne <ascolto-chitlins>`,
+un blues minore, le conga intrecciano i loro accenti con quelli
+della batteria, mentre la chitarra passa dal riff all'accompagnamento
+del sax. Blue Note pubblica il brano anche su 45 giri, diviso in due
+parti. [#midnight]_
 
-Nella stessa città, negli stessi anni, l'organista **Jack McDuff**
-cerca un chitarrista. Nel 1962 sceglie **George Benson**, nato a
-Pittsburgh nel 1943, che ha suonato da ragazzo *rhythm and blues* e si
-sta avvicinando al jazz. Benson resta con McDuff fino al 1965.
-Il 1° maggio 1964 incide per Prestige *The New Boss Guitar of George
-Benson*, con McDuff all'organo, Red Holloway al sax tenore, Ronnie
-Boykins al contrabbasso e Montego Joe alla batteria. [#benson]_ Il
-titolo presenta il giovane chitarrista come il nuovo «capo» della
-chitarra.
+Nei primi anni Sessanta l'organista **Jack McDuff** ingaggia
+**George Benson**, cresciuto a Pittsburgh e già attivo nel *rhythm
+and blues*. Il 1° maggio 1964 Benson incide a New York il suo primo
+LP, *The New Boss Guitar of George Benson*, con McDuff, Red Holloway
+al sax tenore, Ronnie Boykins al contrabbasso e Montego Joe alla
+batteria. [#benson]_
 
 In :ref:`The Sweet Alice Blues <ascolto-sweet-alice>` puoi sentire
 come Benson unisce la velocità del bebop, il suono rotondo
-dell'*archtop* e le inflessioni del blues. Nel 1965 il produttore John
-Hammond lo porta alla Columbia. Il suo percorso continua nel capitolo
-successivo, quando il successo commerciale cambierà di nuovo il
-rapporto fra la chitarra jazz e il pubblico.
+dell'elettrica e le inflessioni del blues. Il produttore John Hammond
+lo porta alla Columbia, dove nel 1966 esce *It's Uptown*. [#benson]_
 
 .. tip::
 
@@ -495,51 +462,53 @@ rapporto fra la chitarra jazz e il pubblico.
 Fuori dagli Stati Uniti
 -----------------------
 
-Anche in questi anni la musica circola nei due sensi. La bossa nova
-nasce in Brasile ascoltando il jazz *cool* statunitense e torna negli
-Stati Uniti come una novità. Dall'Europa arrivano musicisti che
-lasciano il proprio paese per ragioni politiche o di lavoro. Il
-chitarrista ungherese **Gábor Szabó**, nato a Budapest nel 1936,
-attraversa il confine con l'Austria nel novembre del 1956, dopo la
-repressione della rivoluzione ungherese, e si stabilisce in
-California. All'inizio degli anni Sessanta entra proprio nel quintetto
-di Chico Hamilton, che aveva lanciato Jim Hall. Nel suo modo di suonare
-si mescolano il jazz, la musica popolare ungherese e, più avanti, il
-pop e il rock. [#szabo]_
-
-Il percorso di Szabó, come quello di René Thomas nel capitolo
-precedente, ricorda che la storia della chitarra jazz non si scrive
-solo negli Stati Uniti, anche quando i dischi più noti escono da
-etichette di New York e Los Angeles.
+Il quintetto di Chico Hamilton, da cui siamo partiti, cambia
+chitarrista e cambia suono. All'inizio degli anni Sessanta ci suona
+**Gábor Szabó**, nato a Budapest e arrivato negli Stati Uniti dopo la
+rivoluzione ungherese del 1956. Nei dischi di Hamilton come *Passin'
+Thru*, inciso nel 1962, la chitarra lavora accanto al sax tenore di
+Charles Lloyd. Più avanti Szabó metterà in primo piano il proprio
+gusto per le melodie popolari e il pop, fra cui il repertorio dei
+Beatles. [#szabo]_
 
 Ascolti guidati
 ---------------
 
-Gli ascolti sono in ordine cronologico. Comincia da
-:ref:`The Train and the River <ascolto-train-river>` e
-:ref:`Miss Ann's Tempo <ascolto-miss-ann>`: in entrambi mancano il
-pianoforte e il contrabbasso o la batteria. Chiediti chi tiene il
-tempo e chi suona le note gravi, e che cosa resta da fare alla
-chitarra. Poi confronta la chitarra classica di
-:ref:`Blue Baião <ascolto-blue-baiao>` e
-:ref:`Desafinado <ascolto-desafinado>` con quella di João Gilberto in
-:ref:`Chega de Saudade <ascolto-chega-de-saudade>`.
+Puoi partire da tre confronti, poi seguire le incisioni in ordine
+cronologico.
+
+- In :ref:`The Train and the River <ascolto-train-river>` il trio ha
+  un contrabbasso e manca la batteria. In :ref:`Miss Ann's Tempo
+  <ascolto-miss-ann>` il batterista c'è e il basso viene dall'organo.
+  Segui gli accordi brevi della chitarra e ascolta su quali accenti
+  si appoggia.
+- In :ref:`Chega de Saudade <ascolto-chega-de-saudade>` segui basso,
+  accordi e canto come tre parti distinte. In :ref:`Desafinado
+  <ascolto-desafinado>` cerca gli accenti della chitarra quando
+  entra il sax. Torna poi a :ref:`Blue Baião <ascolto-blue-baiao>`
+  per sentire il dialogo tra chitarra e fiato sopra un altro ritmo
+  brasiliano.
+- Confronta :ref:`Without a Song <ascolto-without-song>` e
+  :ref:`Chitlins con Carne <ascolto-chitlins>`. In entrambi la chitarra
+  è l'unico strumento che suona accordi sotto il sax. Nota come
+  Hall alterna interventi e silenzi e come Burrell si appoggia
+  al riff e alle percussioni.
 
 - **Laurindo Almeida Quartet featuring Bud Shank** — *Blue Baião*
-  (Teixeira e Gonzaga), registrazione del 1953 a Los Angeles per
-  Pacific Jazz, con Laurindo Almeida alla chitarra classica, Bud Shank
+  (Humberto Teixeira e Luiz Gonzaga), registrazione del settembre 1953
+  a Los Angeles con Laurindo Almeida alla chitarra classica, Bud Shank
   al sax contralto, Harry Babasin al contrabbasso e Roy Harte alla
-  batteria. Raccolto poi nell'LP *Brazilliance*. [#brazilliance]_
+  batteria (Pacific Jazz PJLP-7; poi in *Brazilliance*). [#brazilliance]_
 
   .. _ascolto-blue-baiao:
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=BJmC1oS6wyk>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=ekdYjZSDjdM>`__
 
   .. figure:: immagini/capitolo-05/almeida-blue-baiao.jpg
      :width: 200px
      :alt: Copertina della ristampa Brazilliance di Laurindo Almeida e Bud Shank
 
-     Copertina di una ristampa digitale di *Brazilliance*, mostrata nel video del canale ufficiale di Laurindo Almeida (Topic).
+     Copertina di una ristampa digitale di *Brazilliance*, ripresa da un'anteprima del canale Laurindo Almeida (Topic).
 
   Ascolta prima il ritmo di contrabbasso e batteria, poi entra con la
   chitarra. Segui i momenti in cui Almeida suona accordi pizzicati e
@@ -548,10 +517,9 @@ chitarra. Poi confronta la chitarra classica di
   capitolo precedente.
 
 - **The Jimmy Giuffre 3** — *The Train and the River* (Atlantic LP
-  1254, *The Jimmy Giuffre 3*; matrice 2284), registrazione del 3
-  dicembre 1956 alla Capitol Tower di Los Angeles, con Jimmy Giuffre al
-  clarinetto e ai sassofoni tenore e baritono, Jim Hall alla chitarra e
-  Ralph Peña al contrabbasso. [#giuffre]_
+  1254, *The Jimmy Giuffre 3*), registrazione del 3 dicembre 1956 alla
+  Capitol Tower di Los Angeles, con Jimmy Giuffre ai fiati, Jim Hall
+  alla chitarra e Ralph Peña al contrabbasso. [#giuffre]_
 
   .. _ascolto-train-river:
 
@@ -563,10 +531,10 @@ chitarra. Poi confronta la chitarra classica di
 
      Copertina dell'LP *The Jimmy Giuffre 3* (Atlantic), mostrata nel video del canale ufficiale (Rhino Atlantic).
 
-  Giuffre cambia strumento nel corso del brano. Ogni volta ascolta
-  come Hall adatta l'accompagnamento al nuovo registro. Senza batteria,
-  segui gli accordi ribattuti della chitarra: dove sostengono il passo
-  del contrabbasso e dove imitano il ritmo di un treno?
+  Segui gli accordi ribattuti di Hall quando si presenta il tema.
+  Prova a tenere il tempo sul passo del contrabbasso, poi a seguire
+  soltanto la chitarra. Quando Giuffre cambia registro e timbro,
+  ascolta quali elementi dell'accompagnamento restano riconoscibili.
 
 - **João Gilberto** — *Chega de Saudade* (Jobim e de Moraes),
   78 giri Odeon, con *Bim Bom* sull'altro lato, registrazione del 10
@@ -575,24 +543,23 @@ chitarra. Poi confronta la chitarra classica di
 
   .. _ascolto-chega-de-saudade:
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=akrJeTBSLgc>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=k2WctARV8Dc>`__
 
-  Il video dell'archivio Confraria do Chiado riproduce il 78 giri
-  originale; l'immagine è nella sezione sugli incontri brasiliani.
-  Ascolta prima solo il basso della chitarra, regolare sotto il canto.
+  Il video di Confraria do Chiado riproduce il 78 giri Odeon.
+  Ascolta prima il basso della chitarra, regolare sotto il canto.
   Poi cerca gli accordi pizzicati che cadono fuori dai suoi colpi.
-  Confronta la voce sussurrata con quella dei cantanti dei capitoli
-  precedenti.
+  Infine segui la voce e nota in quali punti le sillabe cadono fra
+  due colpi della chitarra.
 
 - **Wes Montgomery** — *West Coast Blues* (Riverside RLP 12-320,
-  *The Incredible Jazz Guitar of Wes Montgomery*), registrazione del
-  26 o del 28 gennaio 1960 negli studi Reeves di New York, con Tommy
+  *The Incredible Jazz Guitar of Wes Montgomery*), registrazione di
+  gennaio 1960 negli studi Reeves di New York, con Tommy
   Flanagan al pianoforte, Percy Heath al contrabbasso e Albert Heath
   alla batteria. [#wesdisco]_
 
   .. _ascolto-west-coast:
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=VSkVxeJTiX8>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=uxqfavu858U>`__
 
   .. figure:: immagini/capitolo-05/montgomery-incredible.jpg
      :width: 300px
@@ -600,10 +567,10 @@ chitarra. Poi confronta la chitarra classica di
 
      Immagine del video del canale ufficiale di Wes Montgomery (Craft Recordings).
 
-  È un blues in tre quarti, una misura insolita per il jazz di quegli
-  anni. Ascolta il tema, poi segui l'assolo di Montgomery e segna il
-  momento in cui passa dalle note singole alle ottave. Che cosa
-  cambia nel volume percepito e nel rapporto con il pianoforte?
+  È un blues in tre quarti. Durante il tema conta tre movimenti
+  per battuta. Nell'assolo continua a tenere il tempo quando la
+  linea passa dalle note singole alle ottave. Ascolta come la
+  melodia acquista corpo mentre il pianoforte continua a sostenerla.
 
 - **Grant Green Trio** — *Miss Ann's Tempo* (Blue Note BLP 4064,
   *Grant's First Stand*, e 45 giri Blue Note 1811), registrazione del
@@ -622,9 +589,9 @@ chitarra. Poi confronta la chitarra classica di
      Copertina dell'LP *Grant's First Stand* (Blue Note, 1961), mostrata nel video del canale ufficiale di Grant Green (Universal Music Group).
 
   Durante l'assolo di chitarra, cerca la linea di basso dell'organo.
-  Poi ascolta che cosa suona Willette con le mani mentre Green
-  improvvisa. Nota quante volte Green ripete una figura prima di
-  cambiarla.
+  Poi individua gli accordi brevi dell'organo sopra il basso.
+  Scegli una figura ripetuta da Green e ascolta se cambia la nota
+  finale o il punto della battuta in cui la frase comincia.
 
 - **Stan Getz e Charlie Byrd** — *Desafinado* (Jobim e Mendonça;
   Verve V-8432, *Jazz Samba*, e singolo Verve VK-10260), registrazione
@@ -635,18 +602,18 @@ chitarra. Poi confronta la chitarra classica di
 
   .. _ascolto-desafinado:
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=npKGdsiQz9Q>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=bp2QFbOtkSM>`__
 
   .. figure:: immagini/capitolo-05/getz-byrd-jazz-samba.jpg
      :width: 200px
      :alt: Copertina arancione dell'LP Jazz Samba
 
-     Copertina dell'LP *Jazz Samba* (Verve, 1962), mostrata nel video di 60otaku4.
+     Copertina dell'LP *Jazz Samba* (Verve, 1962), dall'anteprima di un video di 60otaku4.
 
-  Confronta l'accompagnamento di Byrd con la *batida* di Gilberto:
-  quali elementi riprende e quali semplifica? Durante l'assolo di
-  chitarra, ascolta come Byrd alterna note singole e accordi senza
-  plettro.
+  Ascolta la chitarra sotto il tema del sax. Tieni il tempo con
+  il contrabbasso, poi segui i colpi pizzicati da Byrd. In
+  *Chega de Saudade* era Gilberto a far sentire insieme basso
+  e accordi sulla stessa chitarra.
 
 - **Sonny Rollins** — *Without a Song* (RCA Victor LPM-2527, *The
   Bridge*), registrazione del 14 febbraio 1962 a New York, con Jim
@@ -663,9 +630,10 @@ chitarra. Poi confronta la chitarra classica di
 
      Copertina dell'LP *The Bridge* (RCA Victor, 1962), mostrata nel video del canale ufficiale di Sonny Rollins (Sony Music).
 
-  Durante l'assolo di Rollins, conta quante note suona Hall in ogni
-  accordo e quanto spazio lascia fra un intervento e l'altro. Poi
-  ascolta l'assolo di Hall: dove riprende un'idea del sassofono?
+  Durante l'assolo di Rollins, segui il contrabbasso in una battuta
+  in cui Hall tace. Quando la chitarra rientra, ascolta come un
+  accordo di poche note basta a ridare un riferimento al sax.
+  Nell'assolo di Hall, segui gli spazi che lascia fra le frasi.
 
 - **Kenny Burrell** — *Chitlins con Carne* (Blue Note BLP 4123,
   *Midnight Blue*, e 45 giri Blue Note 1885 in due parti),
@@ -684,10 +652,10 @@ chitarra. Poi confronta la chitarra classica di
 
      Copertina dell'LP *Midnight Blue* (Blue Note, 1963), mostrata nel video del canale ufficiale di Kenny Burrell (Universal Music Group).
 
-  Senza organo né pianoforte, la chitarra deve fare anche
-  l'accompagnamento. Ascolta gli accordi di Burrell sotto il sax di
-  Turrentine e confrontali con quelli che suona sotto il proprio
-  assolo. Segui le conga: in quali punti si sentono di più?
+  Riconosci il riff iniziale, poi segui la chitarra quando il sax
+  passa in primo piano. Cerca i colpi brevi con cui Burrell
+  accompagna. Al ritorno della chitarra solista, segui le conga
+  per sentire come il ritmo prosegue sotto le frasi a note singole.
 
 - **George Benson con il Brother Jack McDuff Quartet** — *The Sweet
   Alice Blues* (Prestige PR 7310, *The New Boss Guitar of George
@@ -705,23 +673,22 @@ chitarra. Poi confronta la chitarra classica di
 
      Copertina dell'LP *The New Boss Guitar of George Benson* (Prestige, 1964), mostrata nel video del canale ufficiale di George Benson (Universal Music Group).
 
-  Qui c'è anche il contrabbasso, quindi McDuff non deve suonare le
-  note gravi. Ascolta come cambia il suo accompagnamento rispetto
-  all'organo di Willette in *Miss Ann's Tempo*. Nell'assolo di
-  Benson, segui le frasi veloci e i punti in cui piega le note come un
-  cantante di blues.
+  Segui il contrabbasso di Boykins e confronta il suo attacco con
+  il basso d'organo di Willette in *Miss Ann's Tempo*. Nell'assolo
+  di Benson, ascolta come una corsa di note può finire su una sola
+  nota piegata o tenuta.
 
 Verso il capitolo successivo
 ----------------------------
 
-A metà degli anni Sessanta la chitarra jazz ha molte voci: quella
-raccolta di Hall, quella blues di Burrell e Green, le ottave di
-Montgomery, le corde di nylon di Almeida, Byrd e Gilberto, la velocità
-di Benson. Nello stesso periodo il rock e il *soul* portano la chitarra
-elettrica al centro della musica popolare, con amplificatori più
-potenti, distorsione e nuovi effetti. Nel prossimo capitolo vedremo
-come i chitarristi jazz rispondono a questi cambiamenti, fra
-*jazz-rock*, *fusion* e *funk*.
+Negli stessi anni, la chitarra può prendere il posto del pianoforte
+con Rollins, dividere il tempo con un Hammond, portare il ritmo del
+samba sotto il canto o dare più corpo a una linea con le ottave.
+Restano possibilità aperte anche quando cambiano i gruppi, il
+pubblico e gli strumenti. Nella seconda metà degli anni Sessanta,
+il rock e il *soul* mettono la chitarra elettrica al centro di molta
+musica popolare. Il capitolo successivo seguirà le risposte del
+jazz a quella trasformazione, dal *jazz-rock* al *funk*.
 
 Parole del capitolo
 -------------------
@@ -731,9 +698,9 @@ Parole del capitolo
    anni Quaranta da Luiz Gonzaga.
 
 *Batida*
-   Il modo di accompagnare il canto alla chitarra di João Gilberto: il
-   pollice tiene il basso regolare, le altre dita pizzicano accordi in
-   punti sfasati rispetto al basso.
+   La figura ritmica dell'accompagnamento. Nella chitarra di João
+   Gilberto il pollice scandisce il basso e le altre dita pizzicano
+   gli accordi seguendo accenti che possono cadere fra i colpi del basso.
 
 Bossa nova
    La musica brasiliana nata a Rio de Janeiro alla fine degli anni
@@ -741,12 +708,12 @@ Bossa nova
    dal samba.
 
 *Cool jazz* e *West Coast jazz*
-   Nomi usati da critici e case discografiche per un jazz con
-   dinamiche contenute e arrangiamenti curati. Il secondo indica
-   soprattutto gruppi della California, ma il confine è incerto.
+   Il primo indica una famiglia di approcci con dinamiche
+   contenute, arrangiamenti e contrappunto. Il secondo designa
+   soprattutto la scena californiana, che comprende anche altri stili.
 
 *Drawbar*
-   I registri a scorrimento dell'organo Hammond: tirandoli o
+   I registri a scorrimento dell'organo Hammond. Tirandoli o
    spingendoli si cambia la quantità di ciascun armonico nel suono.
 
 *Hard bop*
@@ -754,17 +721,18 @@ Bossa nova
    riprende il bebop e lo avvicina al blues e al gospel.
 
 *Humbucker*
-   Un *pickup* con due bobine avvolte in senso opposto, che annullano
-   il ronzio. Gibson lo introduce nel 1957; i primi esemplari si
-   chiamano PAF.
+   Un *pickup* a due bobine progettato per ridurre il ronzio. Gibson
+   lo introduce sulle chitarre elettriche nel 1957. PAF è il soprannome
+   dei primi esemplari e viene dall'adesivo *Patent Applied For*.
 
 Leslie
-   Un altoparlante con un diffusore rotante, collegato all'organo, che
-   fa ondeggiare il suono.
+   Un mobile amplificato con elementi rotanti che fanno oscillare
+   il suono, spesso usato con l'organo Hammond.
 
 *Organ trio*
-   Un gruppo con organo, chitarra e batteria, spesso con un sax tenore.
-   L'organista suona anche le note gravi, al posto del contrabbasso.
+   Un trio con organo, chitarra e batteria. L'organista assume
+   anche la parte del basso. Con l'aggiunta di un sax tenore
+   la formazione diventa un quartetto.
 
 Ottave
    La stessa nota suonata insieme su due corde, a dodici semitoni di
@@ -783,44 +751,39 @@ Fonti
 - Per la bossa nova negli Stati Uniti, Carnegie Hall, `Bossa Nova at Carnegie Hall <https://carnegiehall.org/Explore/Articles/2020/08/10/Bossa-Nova-at-Carnegie-Hall>`__, e WETA, `The Bossa Nova Craze Started in DC <https://boundarystones.weta.org/2014/06/11/world-cup-brazil-bossa-nova-craze-started-dc>`__.
 - Per Montgomery, la `Library of Congress <https://www.loc.gov/static/programs/national-recording-preservation-board/documents/IncredibleJazzGuitarWesMontgomery.pdf>`__ (National Recording Registry) e la voce `Wes Montgomery <https://www.britannica.com/biography/Wes-Montgomery>`__ dell'Encyclopaedia Britannica.
 
-.. [#hamilton] Per il quintetto e le prime incisioni di Hall, la voce `Chico Hamilton Quintet featuring Buddy Collette <https://en.wikipedia.org/wiki/Chico_Hamilton_Quintet>`__ di Wikipedia e la raccolta `The Original Chico Hamilton Quintet <https://www.freshsoundrecords.com/chico-hamilton-albums/4959-the-original-chico-hamilton-quintet-complete-studio-recordings.html>`__ di Fresh Sound Records, che data le sedute di Hollywood fra l'agosto del 1955 e il febbraio del 1956. Per la formazione di Hall, NPR, `Remembering Jim Hall <https://www.npr.org/sections/ablogsupreme/2013/12/11/250107640/remembering-jim-hall-a-different-sort-of-guitar-god>`__. Le fonti indicano il 1955 o il 1956 per il trasferimento di Hall a Los Angeles.
+.. [#correnti] Per le correnti del dopoguerra, le note della `Smithsonian Anthology of Jazz <https://folkways-media.si.edu/docs/folkways/artwork/SFW40820.pdf#page=21>`__. Per il rapporto tra *hard bop*, *soul jazz* e circuito dell'organo, vedi la ricerca di Nelsen Hutchison citata sotto.
+.. [#hamilton] National Endowment for the Arts, `Jim Hall <https://www.arts.gov/honors/jazz/jim-hall>`__, e la raccolta di Fresh Sound Records, `The Original Chico Hamilton Quintet <https://www.freshsoundrecords.com/chico-hamilton-albums/4959-the-original-chico-hamilton-quintet-complete-studio-recordings.html>`__.
 .. [#giuffre] Data, luogo, organico, matrice e numeri di catalogo nella `discografia di Jimmy Giuffre <https://www.jazzdisco.org/jimmy-giuffre/discography/>`__ del Jazz Discography Project. Il brano esce sull'LP Atlantic 1254 e sull'EP Atlantic 604.
-.. [#newport] Per il film, la voce `Jazz on a Summer's Day <https://en.wikipedia.org/wiki/Jazz_on_a_Summer%27s_Day>`__ di Wikipedia e la recensione di `Jazz Journal <https://jazzjournal.co.uk/2020/08/02/jj-07-60-jazz-on-a-summers-day/>`__. La versione di Newport, del 4 luglio 1958, è nella `discografia di Giuffre <https://www.jazzdisco.org/jimmy-giuffre/discography/>`__. Le fonti indicano il 1959 o il 1960 per l'uscita del film.
-.. [#vangelder] National Endowment for the Arts, `Rudy Van Gelder <https://arts.gov/honors/jazz/rudy-van-gelder>`__, e la voce `Van Gelder Studio <https://en.wikipedia.org/wiki/Van_Gelder_Studio>`__ di Wikipedia per la data del trasferimento.
+.. [#newport] La `biografia di Jimmy Giuffre <https://www.bluenote.com/artist/jimmy-giuffre/>`__ di Blue Note documenta il trio con Brookmeyer e la sua presenza nel film. La versione di Newport, del 4 luglio 1958, è nella `discografia di Giuffre <https://www.jazzdisco.org/jimmy-giuffre/discography/>`__.
+.. [#vangelder] National Endowment for the Arts, `Rudy Van Gelder <https://www.arts.gov/honors/jazz/rudy-van-gelder>`__, e RVG Legacy, `Opening of Englewood Cliffs <https://rvglegacy.org/opening/>`__. Per l'avvio di Blue Note e il ruolo di Francis Wolff, vedi la `nota storica dell'etichetta <https://www.bluenote.com/the-kennedy-center-announces-blue-note-at-75/>`__.
 .. [#burrell] Date e organici delle sedute del 1956 nella `discografia di Kenny Burrell <https://www.jazzdisco.org/kenny-burrell/discography/>`__. Per Detroit e il trasferimento a New York, KNKX, `Guitarist Kenny Burrell stands as a key figure in Detroit's jazz ascent <https://www.knkx.org/jazz/2024-04-19/guitarist-kenny-burrell-detroit-ucla>`__, e uDiscover Music, `Introducing Kenny Burrell <https://www.udiscovermusic.com/stories/introducing-kenny-burrell-blue-note-album/>`__. Le fonti non concordano sull'anno esatto del trasferimento.
-.. [#hammond] Per il B-3 e il Leslie, la voce `Hammond organ <https://en.wikipedia.org/wiki/Hammond_organ>`__ e la voce `Leslie speaker <https://en.wikipedia.org/wiki/Leslie_speaker>`__ di Wikipedia, e Sound On Sound, `The History of Hammond <https://www.soundonsound.com/people/history-hammond>`__.
-.. [#smith] National Endowment for the Arts, `Jimmy Smith <https://arts.gov/honors/jazz/jimmy-smith>`__, e NPR, `Jimmy Smith: Organ Grinder Swing <https://www.npr.org/2008/09/03/94262921/jimmy-smith-organ-grinder-swing>`__. I racconti su come Lion conobbe Smith non coincidono: alcuni citano una serata a Filadelfia, altri lo Smalls' Paradise di Harlem. Le fonti non sono concordi sul chitarrista di ogni brano dei primi dischi.
-.. [#organtrio] Nelsen Hutchison, `Hammond B3 Organ Trios and Soul Jazz 1955–1965 <https://escholarship.org/uc/item/9n81m479>`__, University of California, Santa Cruz, 2017, e la voce `Organ trio <https://en.wikipedia.org/wiki/Organ_trio>`__ di Wikipedia.
-.. [#scott] Per i dischi con Davis, la voce `The Eddie "Lockjaw" Davis Cookbook <https://en.wikipedia.org/wiki/The_Eddie_%22Lockjaw%22_Davis_Cookbook>`__ di Wikipedia, che data la seduta al 20 giugno 1958, e All About Jazz, `Lockjaw Davis Meets the Hammond <https://www.allaboutjazz.com/news/lockjaw-davis-meets-the-hammond>`__.
-.. [#green] La biografia di `Grant Green <https://www.bluenote.com/artist/grant-green/>`__ di Blue Note e la voce `Grant Green <https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/grant-green>`__ di Encyclopedia.com. Le fonti non concordano sull'anno di nascita (1931 o 1935) né sull'inizio del lavoro stabile con Blue Note (1960 o 1961).
-.. [#greendisco] Data, organico, take e numeri di catalogo nella `discografia di Grant Green <https://www.jazzdisco.org/grant-green/discography/>`__. Per la seduta di Willette, uDiscover Music, `Face To Face <https://www.udiscovermusic.com/stories/face-to-face-baby-face-willette-album/>`__.
+.. [#osborne] Seduta e organico nel `catalogo di Tommy Flanagan <https://www.jazzdisco.org/tommy-flanagan/catalog/>`__ del Jazz Discography Project, sotto *A Girl and Her Guitar* (Warwick W 2004). Per l'incontro con la musica di Christian, vedi il `profilo biografico di Mary Osborne <https://music.apple.com/us/artist/mary-osborne/164642405>`__.
+.. [#hammond] Sound On Sound, `The History of Hammond <https://www.soundonsound.com/people/history-hammond>`__, per il funzionamento dell'organo e la storia del Leslie.
+.. [#smith] National Endowment for the Arts, `Jimmy Smith <https://www.arts.gov/honors/jazz/jimmy-smith>`__. Per l'organico delle prime sedute, `discografia Blue Note 1955–1956 <https://www.jazzdisco.org/blue-note-records/discography-1955-1956/>`__.
+.. [#organtrio] Nelsen Hutchison, `Hammond B3 Organ Trios and Soul Jazz 1955–1965 <https://escholarship.org/uc/item/9n81m479>`__, tesi di master, University of California, Santa Cruz, 2017.
+.. [#scott] Organico e sedute di *The Eddie «Lockjaw» Davis Cookbook* nella `discografia di Shirley Scott <https://www.jazzdisco.org/shirley-scott/discography/>`__.
+.. [#green] Biografia di `Grant Green <https://www.bluenote.com/artist/grant-green/>`__ per gli inizi a St. Louis e il rapporto con Donaldson. La `discografia di Green <https://www.jazzdisco.org/grant-green/discography/>`__ documenta le sedute con Sonny Clark e quelle di *Idle Moments*, inciso nel novembre 1963 e pubblicato nel 1965.
+.. [#greendisco] Sedute del 28 e 30 gennaio, organici e singoli nella `discografia Van Gelder Studio 1961 <https://www.jazzdisco.org/van-gelder-studio/discography-1961/>`__. Sul Blue Note 45-1811, *Miss Ann's Tempo* è accoppiato a *Ain't Nobody's Business If I Do*. *A Wee Bit O' Green* occupa entrambi i lati del 45-1812.
 .. [#wes] Encyclopaedia Britannica, `Wes Montgomery <https://www.britannica.com/biography/Wes-Montgomery>`__; NPR, `Wes Montgomery: The Unmistakable Jazz Guitar <https://www.npr.org/2007/09/26/14687657/wes-montgomery-the-unmistakable-jazz-guitar>`__; Indiana Historical Bureau, `Wes Montgomery <https://secure.in.gov/history/files/Wes-Montgomery-Annotated-Points.pdf>`__.
-.. [#wesdisco] Date, luogo e organici nella `discografia di Wes Montgomery <https://www.jazzdisco.org/wes-montgomery/discography/>`__, che non indica in quale dei due giorni fu inciso ciascun brano. La data del 17 settembre 1959 viene dalle note di copertina di Orrin Keepnews, riportate da uDiscover Music, `The Wes Montgomery Trio: A Dynamic New Sound <https://www.udiscovermusic.com/stories/rediscover-the-wes-montgomery-trio/>`__. Le fonti indicano il 1959 o il marzo del 1960 per l'uscita del primo disco del trio.
-.. [#paf] La voce `Humbucker <https://en.wikipedia.org/wiki/Humbucker>`__ di Wikipedia. Le fonti divergono sul primo modello con il nuovo *pickup* e sulla data esatta del progetto di Seth Lover.
-.. [#almeida] La voce `Laurindo Almeida <https://en.wikipedia.org/wiki/Laurindo_Almeida>`__ di Wikipedia ed Encyclopedia.com, `Almeida, Laurindo <https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/almeida-laurindo>`__. Le fonti indicano il 1950 o il 1952 per la fine del lavoro con Kenton.
-.. [#brazilliance] La voce `Laurindo Almeida Quartet Featuring Bud Shank <https://en.wikipedia.org/wiki/Laurindo_Almeida_Quartet_Featuring_Bud_Shank>`__ di Wikipedia e la scheda di `AllMusic <https://www.allmusic.com/album/laurindo-almeida-quartet-featuring-bud-shank-mw0000500482>`__. Le fonti non concordano sulle date delle sedute (1953 o aprile 1954) né su quale seduta abbia prodotto ogni brano. La descrizione del video dell'ascolto indica il 1954.
-.. [#bossa] Per la data e il disco, Time Out Lisboa, `Dez versões de «Chega de Saudade» <https://www.timeout.pt/lisboa/pt/musica/dez-versoes-de-chega-de-saudade>`__, e la voce `Canção do Amor Demais <https://en.wikipedia.org/wiki/Can%C3%A7%C3%A3o_do_Amor_Demais>`__ di Wikipedia. Il 78 giri è catalogato anche nell'`archivio di Antônio Carlos Jobim <https://www.jobim.org/jobim/handle/2010/11210>`__.
-.. [#byrd] La voce `Charlie Byrd <https://en.wikipedia.org/wiki/Charlie_Byrd>`__ di Wikipedia e WETA, `The Bossa Nova Craze Started in DC <https://boundarystones.weta.org/2014/06/11/world-cup-brazil-bossa-nova-craze-started-dc>`__. Le fonti descrivono in modo diverso l'itinerario della tournée del 1961 e il luogo delle lezioni con Segovia.
-.. [#jazzsamba] Luogo, organico, matrice e numero del singolo nella `discografia di Stan Getz <https://www.jazzdisco.org/stan-getz/discography/>`__. Per la data di uscita, la voce `Jazz Samba <https://en.wikipedia.org/wiki/Jazz_Samba>`__ di Wikipedia; per la data della seduta, `Jazz Journal <https://jazzjournal.co.uk/2022/05/23/stan-getz-charlie-byrd-jazz-samba-3/>`__.
-.. [#getzgilberto] Carnegie Hall, `Bossa Nova at Carnegie Hall <https://carnegiehall.org/Explore/Articles/2020/08/10/Bossa-Nova-at-Carnegie-Hall>`__. Per le sedute di *Getz/Gilberto*, la voce `Getz/Gilberto <https://en.wikipedia.org/wiki/Getz/Gilberto>`__ di Wikipedia e All About Jazz, `Interview: Phil Ramone, part 3 <https://www.allaboutjazz.com/news/interview-phil-ramone-part-3>`__.
-.. [#valenca] La voce `Rosinha de Valença <https://en.wikipedia.org/wiki/Rosinha_de_Valen%C3%A7a>`__ di Wikipedia. Le fonti non concordano sulla durata della tournée (1964 o 1964–1965).
-.. [#rollins] Per il ritiro e il ritorno, Indiana Public Media, `Crossing The Bridge: The Return Of Sonny Rollins <https://indianapublicmedia.org/nightlights/crossing-bridge-return-sonny-rollins/>`__. Data e organico nella `discografia di Sonny Rollins <https://www.jazzdisco.org/sonny-rollins/discography/>`__ e nella voce `The Bridge <https://en.wikipedia.org/wiki/The_Bridge_(Sonny_Rollins_album)>`__ di Wikipedia, che indica sedute il 30 gennaio e il 13 e 14 febbraio 1962.
-.. [#chicken] La voce `Back at the Chicken Shack <https://en.wikipedia.org/wiki/Back_at_the_Chicken_Shack>`__ di Wikipedia, che data la seduta al 25 aprile 1960 e l'uscita dell'LP al 1963.
-.. [#midnight] Data, organico, take e numeri di catalogo nella `discografia di Kenny Burrell <https://www.jazzdisco.org/kenny-burrell/discography/>`__, che scrive il titolo *Chittlins Con Carne*. Alcuni cataloghi indicano il 7 gennaio 1963. Per il disco, NPR, `Kenny Burrell: Midnight Blue <https://www.npr.org/2011/06/17/4556421/kenny-burrell-midnight-blue>`__.
-.. [#benson] National Endowment for the Arts, `George Benson <https://arts.gov/honors/jazz/george-benson>`__; per il disco, la voce `The New Boss Guitar of George Benson <https://en.wikipedia.org/wiki/The_New_Boss_Guitar_of_George_Benson>`__ di Wikipedia, secondo cui un solo brano, *My Three Sons*, fu inciso il 14 maggio 1964. Le fonti indicano il 1961, il 1962 o il 1963 per l'ingresso di Benson nel gruppo di McDuff.
-.. [#szabo] La voce `Gábor Szabó <https://en.wikipedia.org/wiki/G%C3%A1bor_Szab%C3%B3>`__ di Wikipedia e Budapest Business Journal, `Searching for Guitarist Gábor Szabó <https://bbj.hu/budapest/culture/art/searching-for-guitarist-gabor-szabo>`__.
+.. [#wesdisco] Date, luogo e organici nella `discografia di Wes Montgomery <https://www.jazzdisco.org/wes-montgomery/discography/>`__. Per *West Coast Blues*, il `libretto della raccolta Frémeaux <https://www.fremeaux.com/img/cms/Livret%20Montgomery%20FA3062.pdf#page=2>`__ indica il 26 gennaio, mentre Jazz Discography Project raggruppa le sedute del 26 e del 28 gennaio. L'incontro con Adderley è raccontato dal produttore Orrin Keepnews nelle note riprese da `uDiscover Music <https://www.udiscovermusic.com/stories/rediscover-the-wes-montgomery-trio/>`__.
+.. [#paf] Il `brevetto statunitense di Seth Lover <https://patents.google.com/patent/US2896491A/en>`__, depositato nel 1955 e concesso nel 1959, descrive la riduzione del ronzio. La `storia dei pickup pubblicata da Gibson <https://www.gibson.com/en-gb/blogs/gibson-gazette/the-history-of-gibson-electric-guitar-pickups-from-the-p-90-to-the-humbucker-and-beyond>`__ documenta l'arrivo sulle chitarre elettriche nel 1957.
+.. [#almeida] Cronologia biografica del fondo `Laurindo Almeida Papers <https://findingaids.loc.gov/repositories/15/resources/1397>`__ della Library of Congress.
+.. [#brazilliance] Il `catalogo Pacific Jazz <https://www.jazzdisco.org/pacific-jazz-records/catalog-ten-inch-series/>`__ assegna *Blue Baião* alla seduta del settembre 1953. La `scheda della ristampa World Pacific <https://www.jazzdisco.org/pacific-jazz-records/catalog-1400-21400-series/>`__ distingue la seduta del 1953 da quella dell'aprile 1954.
+.. [#bossa] L'`archivio di Antônio Carlos Jobim <https://www.jobim.org/jobim/handle/2010/14733>`__ e `Rádio Batuta <https://radiobatuta.ims.com.br/documentarios/cancao-do-amor-demais-caminho-da-bossa-nova>`__ documentano l'LP di Cardoso. La `Discografia Brasileira <https://discografiabrasileira.com.br/fonograma/133285/chega-de-saudade>`__ cataloga il 78 giri di Gilberto, Odeon 14360, e data l'incisione al 10 luglio 1958.
+.. [#byrd] Per gli studi di chitarra, la biografia di Byrd conservata nella `Gerald R. Ford Presidential Library <https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0126/1489704.pdf#page=45>`__. Per la tournée e l'incontro con Getz, WETA, `The Bossa Nova Craze Started in DC <https://boundarystones.weta.org/2014/06/11/world-cup-brazil-bossa-nova-craze-started-dc>`__.
+.. [#jazzsamba] Luogo, organico, matrice e numero del singolo nella `discografia di Stan Getz <https://www.jazzdisco.org/stan-getz/discography/>`__. Per le circostanze della registrazione e la ricezione del disco, vedi `Jazz Journal <https://jazzjournal.co.uk/2022/05/23/stan-getz-charlie-byrd-jazz-samba-3/>`__ e WETA, citata sopra.
+.. [#getzgilberto] Carnegie Hall, `Bossa Nova at Carnegie Hall <https://carnegiehall.org/Explore/Articles/2020/08/10/Bossa-Nova-at-Carnegie-Hall>`__. Per le sedute di *Getz/Gilberto*, la `discografia Verve del 1963 <https://www.jazzdisco.org/verve-records/discography-1963/>`__ e All About Jazz, `Interview: Phil Ramone, part 3 <https://www.allaboutjazz.com/news/interview-phil-ramone-part-3>`__.
+.. [#valenca] Il `Dicionário Cravo Albin da Música Popular Brasileira <https://dicionariompb.com.br/artista/rosinha-de-valenca/>`__ documenta l'LP per Elenco e i due dischi del Brasil '65, *Brasil '65 – Wanda de Sah Featuring the Sergio Mendes Trio* e *In Person at El Matador*.
+.. [#rollins] Per il ritiro e il ritorno, Indiana Public Media, `Crossing The Bridge: The Return of Sonny Rollins <https://indianapublicmedia.org/nightlights/crossing-bridge-return-sonny-rollins/>`__. Per data e formazione di *Without a Song*, il `catalogo di Sonny Rollins <https://www.jazzdisco.org/sonny-rollins/catalog/>`__. Il `National Endowment for the Arts <https://www.arts.gov/honors/jazz/jim-hall>`__ documenta la collaborazione di Hall con Bill Evans.
+.. [#chicken] Per data e musicisti, le `note di Blue Note alla ristampa di Midnight Special <https://shop.bluenote.com/products/midnight-special-classic-vinyl-series-vinyl-lp>`__. Gli anni di pubblicazione sono nel `catalogo Van Gelder Studio 1960 <https://www.jazzdisco.org/van-gelder-studio/catalog-1960/>`__.
+.. [#midnight] Per data, organico e 45 giri, `discografia di Kenny Burrell <https://www.jazzdisco.org/kenny-burrell/discography/>`__. Il titolo e la forma di blues minore sono riportati da `Blue Note <https://www.bluenote.com/spotlight/soul-lament-kenny-burrells-midnight-blue/>`__. Per Barretto, `National Endowment for the Arts <https://www.arts.gov/honors/jazz/ray-barretto>`__.
+.. [#benson] Il National Endowment for the Arts raccoglie il `ricordo di Benson su McDuff <https://www.arts.gov/stories/jazz-moments/george-benson-being-discovered>`__. Per la seduta di *The Sweet Alice Blues*, `discografia Prestige 1964 <https://www.jazzdisco.org/prestige-records/discography-1964/>`__. Per il passaggio a Columbia, `profilo di Benson <https://www.arts.gov/honors/jazz/george-benson>`__.
+.. [#szabo] Per la formazione di *Passin' Thru*, `discografia Van Gelder Studio 1962 <https://www.jazzdisco.org/van-gelder-studio/discography-1962/>`__. Per la carriera di Szabó, vedi il `profilo di JazzProfiles <https://jazzprofiles.com/profile/co-gabor-szabo/>`__.
 
 .. note::
 
-   Il capitolo segue soprattutto New York, la California, le città
-   dell'organ trio e Rio de Janeiro. Per ragioni di spazio restano fuori
-   molti chitarristi attivi in questi anni, come Herb Ellis e Barney
-   Kessel nei loro dischi da leader, Howard Roberts, Joe Pass agli
-   inizi, Jimmy Raney e Tal Farlow negli anni Cinquanta inoltrati, Luiz
-   Bonfá e Baden Powell in Brasile, Attila Zoller e René Thomas in
-   Europa e negli Stati Uniti. Delle musiciste del circuito con
-   l'organo i dischi documentano soprattutto le organiste; le
-   chitarriste di questi anni, come Mary Osborne, che continua a
-   suonare in trio, sono poco presenti nelle discografie. Il *jazz
-   samba* e la bossa nova sono trattati qui per i loro rapporti con la
-   chitarra jazz, non come storia della musica brasiliana.
+   Il capitolo segue soprattutto New York, la California, i circuiti
+   dell'organo e Rio de Janeiro. Il quadro potrebbe estendersi ai
+   dischi da leader di Herb Ellis e Barney Kessel, agli esordi di Joe
+   Pass, alla musica di Luiz Bonfá e Baden Powell in Brasile e ai
+   percorsi di Attila Zoller e René Thomas fra Europa e Stati Uniti.
