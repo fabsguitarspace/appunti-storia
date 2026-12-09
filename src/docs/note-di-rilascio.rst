@@ -15,6 +15,7 @@ Il volume è in costruzione.
 
 - Nuovo capitolo: *Modernità plurali: cool, hard bop, soul jazz e incontri brasiliani* (dai primi anni Cinquanta alla metà degli anni Sessanta). Jim Hall con Chico Hamilton, Jimmy Giuffre e Sonny Rollins; le etichette di New York e lo studio di Rudy Van Gelder; Kenny Burrell; l'organo Hammond, Jimmy Smith, Shirley Scott e i trii con organo, chitarra e batteria; Grant Green; Wes Montgomery; il *pickup humbucker*; Laurindo Almeida, João Gilberto, Charlie Byrd, *Jazz Samba* e *Getz/Gilberto*, Rosinha de Valença; George Benson con Jack McDuff; Gábor Szabó. Nove ascolti guidati su YouTube e un glossario.
 - Immagini del capitolo: sei da Wikimedia Commons (lo studio Van Gelder, Dizzy Gillespie con Kenny Burrell, un Hammond B-3 del 1958, Jimmy Smith, Wes Montgomery con la Gibson L-5 CES, un *pickup* PAF) e le anteprime dei video degli ascolti, con copertine e il 78 giri di *Chega de Saudade*.
+- Revisione del capitolo sulle modernità plurali. Riscritte l'apertura e la parte sulla California, con la distinzione fra *West Coast jazz* e *cool jazz* e una nota sulle fonti delle correnti; precisati i ruoli della chitarra nelle varie formazioni e le indicazioni d'ascolto. Nuovi collegamenti per *Body and Soul* e *Midnight Special*; per *Blue Baião*, *Chega de Saudade*, *West Coast Blues* e *Desafinado* cambiano i video di riferimento. Aggiunta una fonte su Mary Osborne.
 
 8 dicembre 2026
 ~~~~~~~~~~~~~~~
