@@ -562,10 +562,10 @@ cronologico.
   `Ascolta su YouTube <https://www.youtube.com/watch?v=uxqfavu858U>`__
 
   .. figure:: immagini/capitolo-05/montgomery-incredible.jpg
-     :width: 300px
-     :alt: Immagine grafica con il nome di Wes Montgomery e il titolo West Coast Blues
+     :width: 200px
+     :alt: Copertina dell'LP The Incredible Jazz Guitar of Wes Montgomery
 
-     Immagine del video del canale ufficiale di Wes Montgomery (Craft Recordings).
+     Copertina dell'LP *The Incredible Jazz Guitar of Wes Montgomery* (Riverside, 1960), mostrata nel video del canale Wes Montgomery Trio (Topic).
 
   È un blues in tre quarti. Durante il tema conta tre movimenti
   per battuta. Nell'assolo continua a tenere il tempo quando la
