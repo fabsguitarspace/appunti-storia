@@ -10,6 +10,12 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+9 dicembre 2026
+~~~~~~~~~~~~~~~
+
+- Nuovo capitolo: *Modernità plurali: cool, hard bop, soul jazz e incontri brasiliani* (dai primi anni Cinquanta alla metà degli anni Sessanta). Jim Hall con Chico Hamilton, Jimmy Giuffre e Sonny Rollins; le etichette di New York e lo studio di Rudy Van Gelder; Kenny Burrell; l'organo Hammond, Jimmy Smith, Shirley Scott e i trii con organo, chitarra e batteria; Grant Green; Wes Montgomery; il *pickup humbucker*; Laurindo Almeida, João Gilberto, Charlie Byrd, *Jazz Samba* e *Getz/Gilberto*, Rosinha de Valença; George Benson con Jack McDuff; Gábor Szabó. Nove ascolti guidati su YouTube e un glossario.
+- Immagini del capitolo: sei da Wikimedia Commons (lo studio Van Gelder, Dizzy Gillespie con Kenny Burrell, un Hammond B-3 del 1958, Jimmy Smith, Wes Montgomery con la Gibson L-5 CES, un *pickup* PAF) e le anteprime dei video degli ascolti, con copertine e il 78 giri di *Chega de Saudade*.
+
 8 dicembre 2026
 ~~~~~~~~~~~~~~~
 
