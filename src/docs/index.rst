@@ -14,6 +14,7 @@ Appunti di Storia della Chitarra Jazz
   03-swing-amplificazione
   04-bebop-dopoguerra
   05-modernita-plurali
+  06-elettricita-espansa
   note-di-rilascio
 
 .. rst-class:: ultimo-aggiornamento

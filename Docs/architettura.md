@@ -17,7 +17,7 @@ src/docs/
   index.rst
   1-introduzione.rst
   come-leggere.rst        Apertura (ADR 0001)
-  NN-titolo.rst           capitoli 1–10 dell'ADR 0001, numero a due cifre; per ora 03-swing-amplificazione.rst, 04-bebop-dopoguerra.rst e 05-modernita-plurali.rst
+  NN-titolo.rst           capitoli 1–10 dell'ADR 0001, numero a due cifre; per ora 03-swing-amplificazione.rst, 04-bebop-dopoguerra.rst, 05-modernita-plurali.rst e 06-elettricita-espansa.rst
   note-di-rilascio.rst
   immagini/capitolo-NN/    immagini dei capitoli, ridotte a 800 px o meno (ADR 0001: autore e fonte in didascalia)
   _static/                logo.png, logo_128.png, logo_256.png (comuni), custom.css, menu-laterale.js,
