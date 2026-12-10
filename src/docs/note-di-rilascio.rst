@@ -13,8 +13,10 @@ Il volume è in costruzione.
 10 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
-- Nuovo capitolo: *Elettricità espansa: jazz-rock, fusion e funk* (dalla metà degli anni Sessanta ai primi anni Ottanta). Gábor Szabó e Larry Coryell, il quartetto di Gary Burton; fuzz, wah-wah, Echoplex e amplificatori; John McLaughlin con Miles Davis, la Tony Williams Lifetime e la Mahavishnu Orchestra; Grant Green e il *jazz-funk*; George Benson alla CTI e *Breezin'*; Allan Holdsworth e il *legato*; ECM, Terje Rypdal e John Abercrombie; Monnette Sudler e Kazumi Watanabe; Pat Metheny e la chitarra sintetizzatore; John Scofield con Miles Davis. Dieci ascolti guidati su YouTube e un glossario.
+- Nuovo capitolo: *Elettricità espansa: jazz-rock, fusion e funk* (dalla metà degli anni Sessanta alla metà degli anni Ottanta). Gábor Szabó e Larry Coryell, il quartetto di Gary Burton; fuzz, wah-wah, Echoplex e amplificatori; John McLaughlin con Miles Davis, la Tony Williams Lifetime e la Mahavishnu Orchestra; Grant Green e il *jazz-funk*; George Benson alla CTI e *Breezin'*; Allan Holdsworth e il *legato*; ECM, Terje Rypdal e John Abercrombie; Monnette Sudler e Kazumi Watanabe; Pat Metheny e la chitarra sintetizzatore; John Scofield con Miles Davis. Dieci ascolti guidati su YouTube e un glossario.
 - Immagini del capitolo: otto da Wikimedia Commons (Larry Coryell, John McLaughlin, la New Tony Williams Lifetime, Miles Davis nel 1984, una Gibson a doppio manico, un Maestro Fuzz-Tone, un wah-wah Vox, un Fender Twin Reverb) e le anteprime dei video degli ascolti.
+
+- Revisione del capitolo *Elettricità espansa*. Precisati gli organici e le date delle incisioni, aggiunto il confronto con Return to Forever e rielaborati gli ascolti intorno a ritmo, timbro e ruolo della chitarra. Aggiornate le fonti su *In a Silent Way*, *Offramp* e *Decoy*. Aggiunte le prime sedute di Miles Davis con la chitarra (Joe Beck, Bucky Pizzarelli, George Benson), la fonte della partitura in 18/8 di *Birds of Fire* e l'ordine degli ingressi; precisati Monnette Sudler (*New Horizons*, gli anni di New York) e Kazumi Watanabe (i Kylyn, studio e organici di *To Chi Ka*); sostituita una fonte non più raggiungibile; riordinato il glossario.
 
 9 dicembre 2026
 ~~~~~~~~~~~~~~~

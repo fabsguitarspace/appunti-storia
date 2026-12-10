@@ -3,30 +3,27 @@
 Elettricità espansa: jazz-rock, fusion e funk
 =============================================
 
-*Dalla metà degli anni Sessanta ai primi anni Ottanta*
+*Dalla metà degli anni Sessanta alla metà degli anni Ottanta*
 
-Il :ref:`capitolo sulle modernità plurali <capitolo-modernita>` si è
-chiuso con chitarristi che dividono il tempo con un organo Hammond,
-portano il samba sotto il canto o danno più corpo alla melodia con le
-ottave. Nella seconda metà degli anni Sessanta la chitarra elettrica
-diventa lo strumento centrale del rock e del *soul*. Molti giovani
-musicisti di jazz sono cresciuti ascoltando anche quella musica, e la
-portano con sé nei gruppi in cui suonano.
+Nel :ref:`capitolo sulle modernità plurali <capitolo-modernita>`
+l'organo si prendeva il basso e lasciava alla chitarra compiti diversi
+da quelli di un quartetto con pianoforte. Nel giro di pochi anni lo
+stesso trio di chitarra, organo e batteria può suonare con la
+distorsione e il volume di un gruppo rock. Altrove il basso elettrico
+tiene un riff mentre la chitarra lo raddoppia, risponde con pochi
+accordi o prende il posto di un fiato.
 
-Cambiano gli strumenti e il loro volume. Al posto del contrabbasso
-arriva spesso il basso elettrico, il pianoforte lascia spazio al
-pianoforte elettrico, all'organo e poi ai sintetizzatori. La batteria
-suona più forte e con figure più vicine al rock e al *funk*. Per farsi
-sentire, il chitarrista usa amplificatori più potenti e una serie di
-effetti che modificano il suono prima che arrivi all'altoparlante.
-
-*Jazz-rock*, *fusion* e *jazz-funk* sono le etichette che si usano di
-solito per questa musica. Non indicano uno stile unico: dietro lo
-stesso nome ci sono gruppi che improvvisano a lungo su un solo accordo,
-orchestre con arrangiamenti scritti nei dettagli e dischi pensati per
-la radio. In ogni ascolto segui tre elementi: che cosa fa il basso,
-quanto spazio lascia la batteria e se la chitarra accompagna, raddoppia
-una linea o guida il gruppo.
+Fra la metà degli anni Sessanta e la metà degli anni Ottanta queste scelte
+prendono forme diverse. Intorno a Miles Davis, l'elettricità cambia
+anche il modo di costruire un disco. Nel *jazz-funk* viene in primo
+piano l'incastro fra basso, batteria e percussioni. Gruppi come la
+Mahavishnu Orchestra lavorano su temi scritti e metri irregolari,
+mentre le incisioni della CTI portano brani pop e rock dentro
+l'arrangiamento jazz. *Jazz-rock* e *fusion* sono nomi che in parte si
+sovrappongono. Negli ascolti segui tre cose: chi dà il riferimento
+ritmico, come la chitarra cambia ruolo rispetto a quella figura e
+come effetti e amplificazione cambiano l'attacco e la durata delle
+note.
 
 Volume e nuovi ascoltatori
 --------------------------
@@ -36,34 +33,26 @@ una storia. Nel capitolo precedente vi hai incontrato Jim Hall e poi
 **Gábor Szabó**. Quando Szabó lascia il gruppo per incidere come
 leader, il suo posto passa a **Larry Coryell**. [#coryell]_
 
-Szabó è nato a Budapest nel 1936. Nei dischi incisi per Impulse! a
-metà degli anni Sessanta mescola melodie di tradizione ungherese,
-ritmi latinoamericani, accordi tenuti a lungo e una nota ripetuta come
-un bordone. Il 6 maggio 1966, al Van Gelder Studio di Englewood
-Cliffs, incide *Spellbinder* con Ron Carter al contrabbasso, Chico
-Hamilton alla batteria e le percussioni di Willie Bobo e Victor
-Pantoja. Il disco contiene :ref:`Gypsy Queen <ascolto-gypsy-queen>`,
-una composizione di Szabó. [#spellbinder]_ Qualche anno dopo il
-gruppo rock di Carlos Santana la collegherà a *Black Magic Woman* in
-un'unica traccia del disco *Abraxas* (1970): un segno di quanto
-circolino ormai le idee fra pubblici diversi.
+Szabó porta nei dischi per Impulse! melodie di tradizione ungherese,
+ritmi latinoamericani e figure costruite intorno a poche note.
+Il 6 maggio 1966 incide *Spellbinder* nello studio di Rudy Van Gelder
+con Ron Carter, Chico Hamilton, Willie Bobo e Victor Pantoja. In
+:ref:`Gypsy Queen <ascolto-gypsy-queen>`, contrabbasso e percussioni
+fanno da base alla chitarra. Nel 1970 il gruppo di Carlos Santana unisce il brano a
+*Black Magic Woman* in *Abraxas*. Una figura nata in un piccolo
+gruppo jazz arriva così al pubblico del rock. [#spellbinder]_
 
-Coryell nasce a Galveston, in Texas, nel 1943 e cresce nello stato di
-Washington. Arriva a New York nel 1965 e, accanto al lavoro con
-Hamilton, suona con i Free Spirits, un gruppo che unisce
-improvvisazione e canzoni rock, con cui incide il disco *Out of Sight
-and Sound*. [#coryell]_
-
-Nello stesso anno il vibrafonista **Gary Burton**, reduce da due anni
-con Stan Getz, forma un quartetto con Coryell, il contrabbassista
-Steve Swallow e il batterista Roy Haynes. Fra il 18 e il 20 aprile
-1967 il gruppo incide *Duster* negli studi RCA Victor di New York.
-[#duster]_ Il National Endowment for the Arts ricorda il quartetto
-come uno dei primi a portare elementi del rock nel jazz. [#burton]_ La
-sezione ritmica è quella di un gruppo jazz, con un contrabbasso e un
-batterista che viene dal bebop. A cambiare è il suono della chitarra:
-nelle note lunghe di Coryell si sentono la distorsione leggera e le
-corde piegate del blues elettrico.
+Coryell arriva a New York nel 1965. Con i Free Spirits sperimenta
+come inserire l'improvvisazione nelle canzoni rock. Il gruppo pubblica
+*Out of Sight and Sound* nel 1967. Lo stesso anno Gary Burton forma
+con lui, Steve Swallow al contrabbasso e Roy Haynes alla batteria il
+quartetto di *Duster*. [#coryell]_ [#burton]_ Il vibrafono, già
+presente nel trio di Red Norvo del :ref:`capitolo sul bebop
+<capitolo-bebop>`, dà al gruppo un attacco riconoscibile. La chitarra
+cambia quell'equilibrio con note lunghe, corde piegate e un attacco che ricorda
+il blues elettrico. In :ref:`General Mojo's Well Laid Plan
+<ascolto-general-mojo>` puoi sentire la differenza di attacco fra
+chitarra e vibrafono. [#duster]_
 
 .. figure:: immagini/capitolo-06/coryell-1979.jpg
    :width: 40%
@@ -71,22 +60,24 @@ corde piegate del blues elettrico.
 
    Larry Coryell nel 1979 a Half Moon Bay, in California. Foto di Brian McMillen, `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Larry_Coryell_1979.jpg>`__.
 
-Burton continuerà a cercare chitarristi per i suoi gruppi. Negli anni
-seguenti ci suoneranno, fra gli altri, Pat Metheny e John Scofield,
-che ritroverai più avanti in questo capitolo. [#burton]_
+Burton continuerà a usare la chitarra nei suoi gruppi. Nei Settanta
+ci passeranno Pat Metheny e John Scofield, con un rapporto diverso
+fra chitarra elettrica, vibrafono e sezione ritmica. [#burton]_
 
 Effetti e amplificatori
 -----------------------
 
-Gli strumenti di questi anni non sono soltanto più rumorosi. Alcuni
-dispositivi cambiano il modo in cui la nota nasce, dura e si spegne.
+Un effetto può cambiare ciò che il chitarrista fa con una nota.
+Un attacco morbido può lasciare spazio sotto una melodia. Una nota
+che rimane udibile più a lungo può invece occupare lo spazio di
+un'intera risposta.
 
-Il **fuzz** satura il segnale fino a deformarlo: l'onda si appiattisce,
-compaiono nuovi armonici e la nota resta più a lungo. Il Maestro
-Fuzz-Tone di Gibson, in vendita dal 1962, è di solito indicato come il
-primo pedale di questo tipo prodotto in serie. Il suo suono si diffonde
-nel 1965 con *(I Can't Get No) Satisfaction* dei Rolling Stones.
-[#effetti]_
+Il **fuzz** taglia i picchi del segnale e cambia il timbro con nuovi
+armonici. La compressione può far percepire più a lungo la coda della
+nota. Il Maestro Fuzz-Tone, in commercio dal 1962, è fra i primi
+pedali di questo tipo prodotti in serie. Il riff di *(I Can't Get
+No) Satisfaction* dei Rolling Stones ne fa conoscere il suono nel
+1965. [#effetti]_
 
 .. figure:: immagini/capitolo-06/maestro-fuzz-tone.jpg
    :width: 45%
@@ -94,15 +85,11 @@ nel 1965 con *(I Can't Get No) Satisfaction* dei Rolling Stones.
 
    Un Maestro Fuzz-Tone FZ-1A del 1966. Foto di Red Rooster, uso libero dichiarato dall'autore, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gibson_maestro_fuzz_tone_1_752.jpg>`__.
 
-Il **wah-wah** è un filtro che il chitarrista sposta con il piede:
-abbassando e alzando il pedale cambia la zona di frequenze messa in
-risalto, e la nota sembra aprirsi e chiudersi come una vocale. Il
-pedale viene sviluppato alla Thomas Organ Company, che distribuisce
-negli Stati Uniti gli amplificatori Vox, e arriva nei negozi fra il
-1966 e il 1967. Le fonti non concordano su chi abbia avuto l'idea.
-[#effetti]_ Nel *funk* il wah-wah serve anche come strumento ritmico:
-il pedale mosso a tempo su un accordo smorzato produce una figura che
-si incastra con la batteria.
+Il **wah-wah** è un filtro. Muovendo il pedale si sposta la zona
+di frequenze messa in risalto e la nota cambia colore come una
+vocale. Tra il 1966 e il 1967 Thomas Organ sviluppa e commercializza
+il pedale per il marchio Vox. Su un accordo smorzato, il movimento
+del piede può diventare parte della figura ritmica. [#effetti]_
 
 .. figure:: immagini/capitolo-06/vox-wah.jpg
    :width: 45%
@@ -110,18 +97,17 @@ si incastra con la batteria.
 
    Un pedale wah-wah Vox. Foto di Marco Raaphorst, 2008, `CC BY 2.0 <https://creativecommons.org/licenses/by/2.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:VOX_Wah-Wah_front.jpg>`__.
 
-L'**Echoplex**, in commercio dal 1959, registra il suono su un nastro
-e lo fa riascoltare con un piccolo ritardo, così la frase si ripete
-come un'eco. Nel 1970 Maestro ne mette in vendita una versione
-aggiornata, l'EP-3. [#effetti]_ Più avanti arriveranno pedali con
-circuiti elettronici per l'eco, il *chorus* e il *flanger*, che
-moltiplicano o fanno oscillare il suono.
+L'**Echoplex** usa il nastro per ripetere una frase con un ritardo
+regolabile. Con l'EP-3, all'inizio degli anni Settanta, l'eco può
+lasciare una scia dietro la nota oppure produrre ripetizioni tanto
+marcate da entrare nella pulsazione. [#effetti]_
 
-Per reggere il volume di una batteria rock servono anche
-amplificatori più potenti. Il Fender Twin Reverb, con due altoparlanti
-e un riverbero a molla incorporato, è uno degli amplificatori usati in
-questi anni, nel jazz come nel rock. A volume
-alto le valvole aggiungono una saturazione che allunga le note.
+Una batteria amplificata o suonata a volume da palco rock cambia
+anche la scelta dell'amplificatore. Il Fender Twin Reverb, con due
+altoparlanti e riverbero a molla, permette di ottenere molto volume
+prima che la saturazione diventi evidente. Un chitarrista può
+quindi tenere il suono pulito oppure aggiungere la distorsione con
+un effetto. [#fender]_
 
 .. figure:: immagini/capitolo-06/fender-twin-reverb.jpg
    :width: 45%
@@ -129,48 +115,52 @@ alto le valvole aggiungono una saturazione che allunga le note.
 
    Un Fender Twin Reverb del 1965 con due altoparlanti Jensen. Foto di Paulus 2, 2019, `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Fender_Twin_Reverb_Blonde.jpg>`__.
 
-Cambiano anche le chitarre. Accanto alle *archtop* dei capitoli
-precedenti compaiono le *solid body*, chitarre con il corpo pieno, e
-le semiacustiche come la Gibson ES-335. Un corpo pieno vibra meno e
-dà meno fischi (*feedback*) anche quando l'amplificatore è vicino e
-il volume è alto. Negli ascolti di questo capitolo prova a distinguere
-il suono pulito da quello saturato, anche nella stessa chitarra.
+Accanto alle *archtop* a cassa cava si usano chitarre *solid body* e
+semicave, come la Gibson ES-335, che ha un blocco di legno centrale.
+A volume elevato la cassa cava può entrare più facilmente in
+risonanza con l'altoparlante e innescare il *feedback*. Negli ascolti
+il suono dell'elettrica cambia anche con le mani di chi suona. Il
+volume e la saturazione possono rendere più udibile la coda di una nota, mentre il
+plettro e le dita decidono quanto se ne sente l'attacco. [#fender]_
 
 Miles Davis e la chitarra elettrica
 -----------------------------------
 
-Fra il 1968 e il 1969 **Miles Davis** cambia il proprio gruppo. Herbie
-Hancock e Chick Corea suonano il pianoforte elettrico, Joe Zawinul
-l'organo e il pianoforte elettrico; nel gruppo dal vivo e in studio
-Dave Holland alterna contrabbasso e basso elettrico. Il batterista Tony
-Williams, nel gruppo dal 1963, sta per formarne uno proprio.
+Miles Davis ha già provato la chitarra in studio prima di
+incontrare McLaughlin. Il 4 dicembre 1967 Joe Beck suona in *Circle
+in the Round*. Nelle sedute del gennaio e del febbraio 1968 passano
+anche Bucky Pizzarelli e **George Benson**, che il 16 gennaio incide
+*Paraphernalia*, poi pubblicata in *Miles in the Sky*. Nei mesi
+successivi Davis dà più spazio alle tastiere elettriche e, secondo
+la seduta, affianca il basso elettrico al contrabbasso. [#silentway]_
 
-**John McLaughlin** nasce a Doncaster, in Inghilterra, il 4 gennaio
-1942. Negli anni Sessanta suona a Londra nei gruppi di *rhythm and
-blues* e di jazz, e in sala di registrazione per la musica pop.
-All'inizio del 1969 arriva a New York per suonare nel nuovo trio di
-Tony Williams. [#mclaughlin]_
+**John McLaughlin** arriva a New York all'inizio del 1969 per
+suonare con Tony Williams. A Londra aveva già lavorato nel jazz,
+nel *rhythm and blues* e nelle sedute pop. Nel giro di pochi mesi
+suona sia nel gruppo di Williams sia in studio con Davis, in due
+contesti che gli chiedono attacchi e dinamiche molto diverse.
+[#mclaughlin]_
 
-Il 18 febbraio 1969, negli studi Columbia di New York, McLaughlin
-partecipa alla seduta di *In a Silent Way*, con Davis, Wayne Shorter
-al sax soprano, Hancock, Corea, Zawinul, Holland e Williams. Il disco
-esce lo stesso anno: due lunghe facciate, :ref:`Shhh/Peaceful
-<ascolto-shhh-peaceful>` e *In a Silent Way/It's About That Time*.
-[#silentway]_ Il produttore **Teo Macero** costruisce le due facciate
-tagliando e rimontando il nastro: alcune parti vengono ripetute, altre
-spostate. La forma che ascolti sul disco non coincide quindi con
-quella suonata in studio.
+Il 18 febbraio 1969 McLaughlin partecipa alla seduta di *In a
+Silent Way*, con Davis, Wayne Shorter al sax soprano, Herbie
+Hancock, Chick Corea, Joe Zawinul, Dave Holland e Tony Williams.
+In :ref:`Shhh/Peaceful <ascolto-shhh-peaceful>` il piatto di Williams
+e il basso di Holland danno un riferimento stabile. Le tastiere e
+la chitarra cambiano il colore e la densità della musica sopra
+quella pulsazione. Il produttore **Teo Macero** rimonta i nastri
+per costruire le due facciate. Il ritorno di una sezione già
+ascoltata fa parte della forma del disco. [#silentway]_
 
-Ad agosto dello stesso anno, sempre negli studi Columbia, McLaughlin
-partecipa alle sedute di *Bitches Brew*, pubblicato nel 1970. In
-studio ci sono due o tre tastieristi, due batteristi, basso elettrico
-e contrabbasso, percussioni e il clarinetto basso di Bennie Maupin.
-[#silentway]_ Il 7 aprile 1970 McLaughlin registra con Davis, Steve
-Grossman, Hancock, il bassista Michael Henderson e il batterista Billy
-Cobham *Right Off*, il brano che apre *Jack Johnson*, colonna sonora
-di un documentario sul pugile. Qui la chitarra parte da un riff ripetuto
-su un solo accordo, più vicino al *rhythm and blues* che al jazz
-modale. [#silentway]_
+Nell'agosto dello stesso anno Davis registra *Bitches Brew*,
+pubblicato nel 1970. L'organico cambia da una seduta all'altra:
+si sovrappongono pianoforti elettrici, batteria e percussioni,
+basso elettrico, contrabbasso e clarinetto basso. La chitarra può
+tagliare la trama con una risposta breve al posto di tenere
+accordi continui. Il 7 aprile 1970, all'inizio di *Right Off*,
+McLaughlin dà invece l'avvio con un riff di sapore blues. Il basso
+elettrico di Michael Henderson e la batteria di Billy Cobham
+costruiscono il groove prima dell'ingresso della tromba. Il brano
+apre *A Tribute to Jack Johnson*, pubblicato nel 1971. [#silentway]_
 
 .. figure:: immagini/capitolo-06/mclaughlin-1973.jpg
    :width: 35%
@@ -178,48 +168,48 @@ modale. [#silentway]_
 
    John McLaughlin allo Zirkus Krone di Monaco di Baviera, 9 giugno 1973. Foto di Sduraybito, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:JohnMcLaughlin.jpg>`__.
 
-Nei gruppi di Davis la chitarra non ha un ruolo fisso. A volte tiene
-un accordo come un pedale d'organo, a volte entra nel *groove* con
-una figura ritmica, a volte suona assoli brevi fra quelli dei fiati.
-Negli anni Settanta Davis lavorerà con altri chitarristi, fra cui
-Pete Cosey e Reggie Lucas, che usano molto il wah-wah e la
-distorsione.
+Nei dischi di Davis la chitarra può quindi essere una voce fra
+tastiere e fiati oppure dare il riff su cui parte tutto il gruppo.
+Fra il 1972 e il 1975, con Reggie Lucas e Pete Cosey, Davis
+accentua un'altra possibilità: la chitarra ritmica e la chitarra
+che interviene con effetti, distorsione e linee solistiche possono
+coesistere nella stessa formazione. [#silentway]_
 
 Tony Williams Lifetime
 ----------------------
 
-Il trio per cui McLaughlin è venuto a New York si chiama **Lifetime**.
-Accanto a Williams e a lui c'è l'organista **Larry Young**, che a metà degli anni Sessanta ha inciso per Blue
-Note anche con Grant Green. Il 26 e il 28 maggio 1969 il trio incide negli Olmsted Sound
-Studios di New York il doppio LP *Emergency!*, pubblicato da Polydor.
-[#lifetime]_
+La **Tony Williams Lifetime** nasce con tre strumenti
+già familiari al lettore del capitolo precedente: batteria, organo
+e chitarra. All'Hammond c'è **Larry Young**, che aveva inciso per
+Blue Note con Grant Green. Nel maggio 1969 il trio registra
+*Emergency!* agli Olmsted Sound Studios di New York. [#lifetime]_
 
-La formazione è la stessa di un *organ trio*: l'organo suona anche il
-basso, la chitarra divide con lui gli accordi e la melodia, la
-batteria tiene il tempo. Ma il volume, la distorsione e la batteria di
-Williams, che suona spesso più forte e più densa di quella di un
-gruppo *soul jazz*, ne cambiano del tutto il carattere. In
-:ref:`Emergency <ascolto-emergency>` ascolta come i tre strumenti
-alternano parti scritte molto veloci e lunghi tratti di
-improvvisazione collettiva.
-
-Nel 1970 al trio si aggiunge il bassista Jack Bruce. McLaughlin lascia
-il gruppo nel 1971.
+Il rapporto con il trio *soul jazz* si sente nelle parti gravi che
+Young può sostenere mentre chitarra e organo si spartiscono gli
+accordi. In :ref:`Emergency <ascolto-emergency>`, Williams può
+occupare molto più spazio con i piatti e le figure della batteria.
+Il riff della chitarra e le risposte dell'organo emergono attraverso
+quella trama densa. Con il basso elettrico di **Jack Bruce**, che
+incide con il gruppo nel 1970 per *(Turn It Over)*, l'organo può
+lasciare ancora più spazio al registro medio. [#lifetime]_
 
 La Mahavishnu Orchestra
 -----------------------
 
-Nel 1971 McLaughlin forma un proprio gruppo. Il nome, **Mahavishnu
-Orchestra**, viene da quello spirituale che gli ha dato Sri Chinmoy,
-il maestro indiano che segue in quegli anni. [#mahavishnu]_ Con lui
-suonano il tastierista ceco **Jan Hammer**, il violinista **Jerry
-Goodman**, il bassista irlandese **Rick Laird** e il batterista
-**Billy Cobham**, nato a Panama.
+Nel 1971 McLaughlin forma la **Mahavishnu Orchestra** con Jan
+Hammer alle tastiere, Jerry Goodman al violino, Rick Laird al
+basso elettrico e Billy Cobham alla batteria. *The Inner Mounting
+Flame* esce nel 1971. Il secondo LP, *Birds of Fire*, è inciso nel
+1972 e pubblicato nel 1973. [#mahavishnu]_
 
-Il primo disco, *The Inner Mounting Flame*, è inciso a New York
-nell'agosto 1971. Il secondo, :ref:`Birds of Fire <ascolto-birds-of-fire>`,
-è registrato nell'agosto 1972 fra i Trident Studios di Londra e gli
-studi CBS di New York e pubblicato da Columbia nel 1973. [#mahavishnu]_
+In :ref:`Birds of Fire <ascolto-birds-of-fire>` la chitarra
+avvia una figura ripetuta a cui si aggiungono gli altri strumenti.
+L'ensemble può appoggiarsi a quella figura mentre Cobham sposta
+gli accenti oppure passare all'unisono, con chitarra, violino e
+tastiere sulla stessa linea. Nella partitura pubblicata nel 1976
+il motivo iniziale è notato in 18/8, con gli ingressi in quest'ordine:
+chitarra, tastiere, violino e basso, infine batteria. Seguirne il
+ritorno aiuta a sentire il ciclo prima di contarlo. [#metro]_
 
 .. figure:: immagini/capitolo-06/gibson-eds-1275.jpg
    :width: 35%
@@ -227,14 +217,19 @@ studi CBS di New York e pubblicato da Columbia nel 1973. [#mahavishnu]_
 
    Una Gibson EDS-1275 a doppio manico, con un manico a dodici corde e uno a sei. Foto di T. Wesley, 2007, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gibson_EDS1275.jpg>`__.
 
-In concerto McLaughlin suona spesso una chitarra a doppio manico, come
-nella foto di Monaco: un manico a dodici corde per gli accordi e gli
-arpeggi, uno a sei per gli assoli. Il gruppo è conosciuto per i temi
-in metri irregolari, per i passaggi all'unisono fra chitarra, violino
-e tastiere e per un volume che lo avvicina ai gruppi rock dello stesso
-periodo. Vengono anche dalla musica indiana alcune idee sul ritmo e
-sulla struttura delle frasi, che McLaughlin svilupperà poi con
-**Shakti**, un gruppo acustico con musicisti indiani attivo dal 1975.
+In concerto McLaughlin usa anche una chitarra a doppio manico,
+come nella foto di Monaco del 1973. Il manico a dodici corde dà agli
+arpeggi più risonanze; quello a sei serve alle linee soliste. Così
+il chitarrista può cambiare timbro senza cambiare strumento.
+
+Negli stessi anni **Return to Forever**, guidato da Chick Corea,
+mette la chitarra in un diverso equilibrio con le tastiere. In
+*Hymn of the Seventh Galaxy* (1973) suona Bill Connors. In
+*Romantic Warrior* (1976) la chitarra di Al Di Meola può imporsi
+con una linea fitta e poi rientrare nel disegno scritto con Corea,
+Stanley Clarke e Lenny White. Il gruppo affida l'insieme al
+dialogo fra chitarra e tastiere e al peso del basso elettrico,
+là dove la prima Mahavishnu dispone anche del violino. [#rtf]_
 
 .. figure:: immagini/capitolo-06/mahavishnu-birds-of-fire.jpg
    :width: 200px
@@ -242,8 +237,13 @@ sulla struttura delle frasi, che McLaughlin svilupperà poi con
 
    Copertina dell'LP *Birds of Fire* (Columbia, 1973), mostrata nel video del canale Mahavishnu Orchestra (Topic).
 
-La formazione originale si scioglie alla fine del 1973. McLaughlin
-riprenderà il nome con musicisti diversi.
+Dopo lo scioglimento della prima Mahavishnu alla fine del 1973,
+McLaughlin riprende il nome con altri musicisti. A metà decennio
+sviluppa il dialogo con le tradizioni indiane in **Shakti**, con
+il violinista L. Shankar e le percussioni di Zakir Hussain e
+T. H. Vinayakram. Il gruppo acustico gli permette di affidare
+alla chitarra e al violino cicli ritmici che si intrecciano con
+tabla e ghatam. [#shakti]_
 
 .. tip::
 
@@ -256,54 +256,62 @@ riprenderà il nome con musicisti diversi.
 Funk e soul jazz
 ----------------
 
-Non tutto il jazz elettrico di questi anni passa per il rock. Una parte
-viene dal *soul* e dal *funk* di James Brown, in cui ogni strumento
-suona una figura breve e la ripete, incastrandola con le altre.
+Nel *funk* di James Brown, basso, batteria, chitarra e fiati
+possono ripetere figure diverse all'interno dello stesso ciclo.
+L'accento sul primo movimento, il cosiddetto *one*, aiuta a
+sentire il ritorno della battuta anche quando le singole figure
+spostano gli accenti. Una chitarra può avere un compito quasi
+percussivo, fatto di colpi brevi e corde smorzate. [#funk]_
 
-**Grant Green**, che nel capitolo precedente hai ascoltato con l'organo
-di Baby Face Willette, resta lontano dalle sale di registrazione fra
-il 1967 e il 1969 per problemi personali e di dipendenza. Quando torna
-alla Blue Note, nel 1969, incide con gruppi più grandi, con il basso
-elettrico, le percussioni e un repertorio che comprende brani di
-James Brown e canzoni del momento. [#green]_
+**Grant Green** torna a incidere per Blue Note nel 1969. Nel
+trio del capitolo precedente il grave veniva dall'Hammond di
+Baby Face Willette. In *Green Is Beautiful*, registrato il 30
+gennaio 1970, è il basso elettrico di Jimmy Lewis a tenere il
+riff. Idris Muhammad, Candido Camero e Richie «Pablo» Landrum
+distribuiscono il ritmo fra batteria, conga e bonghi.
+In :ref:`Ain't It Funky Now <ascolto-funky-now>`, di James Brown,
+Green può ripetere una breve frase blues e farla risaltare
+cambiando una nota o spostando un accento. Blue Note pubblica
+il brano anche su 45 giri in due parti. [#green]_
 
-Il 30 gennaio 1970, al Van Gelder Studio di Englewood Cliffs, Green
-incide *Green Is Beautiful* con Blue Mitchell alla tromba, Claude
-Bartee al sax tenore, l'organista Emmanuel Riggins, il chitarrista
-ritmico Neal Creque, il bassista Jimmy Lewis, il batterista Idris
-Muhammad e le percussioni di Candido e Richie «Pablo» Landrum.
-:ref:`Ain't It Funky Now <ascolto-funky-now>`, di James Brown, esce
-anche su 45 giri, diviso in due parti. [#green]_ La chitarra di Green
-qui non accompagna: ripete brevi frasi blues, insiste su una nota e
-lascia che sia il gruppo a muoversi intorno.
-
-Diversi dischi e singoli di questo periodo entrano nelle classifiche
-di *rhythm and blues*, mentre una parte della critica jazz del tempo li
-giudica con diffidenza. [#green]_
+A Filadelfia, nei primi Settanta, **Monnette Sudler** suona con i
+**Sounds of Liberation**, un gruppo che unisce *free jazz*, *funk* e
+percussioni. Con lei ci sono il vibrafonista Khan Jamal e il
+sassofonista Byard Lancaster. Nel 1972 il gruppo pubblica
+*New Horizons* per la piccola etichetta Dogtown di Filadelfia. Il
+7 novembre 1976 Sudler incide il suo primo disco da leader,
+*Time for a Change*, per la danese SteepleChase. Nel
+`brano che dà il titolo al disco <https://www.youtube.com/watch?v=m4jhiY3Zk0M&t=557s>`__
+la sezione ritmica passa dal *funk* allo *swing*: ascolta come
+cambiano il fraseggio e gli attacchi della chitarra. Alla fine del
+decennio Sudler suona anche a New York, fra gli altri con la big
+band di Sam Rivers e con Sunny Murray. [#sudler]_
 
 George Benson, la CTI e il pubblico della radio
 -----------------------------------------------
 
-Nel capitolo precedente hai ascoltato **George Benson** con l'organo di
-Jack McDuff. Alla fine degli anni Sessanta Benson incide per A&M e poi
-per la **CTI**, l'etichetta fondata dal produttore Creed Taylor, lo
-stesso di *Jazz Samba*. I dischi CTI hanno arrangiamenti per fiati
-e archi, musicisti di studio di alto livello e un suono curato da Rudy
-Van Gelder. Il repertorio comprende canzoni pop e rock riarrangiate.
+Nel capitolo precedente **George Benson** suonava con Jack
+McDuff. Alla fine degli anni Sessanta incide nella serie che
+Creed Taylor produce per A&M. Lavora poi con la **CTI**,
+l'etichetta indipendente dello stesso produttore di *Jazz
+Samba*. Taylor affida spesso a un arrangiatore la scelta dei
+timbri intorno alla chitarra, chiama musicisti di studio e
+registra da Rudy Van Gelder. Canzoni note al pubblico pop o
+rock entrano così nel repertorio dei gruppi jazz. [#benson]_
 
-Nel novembre 1971, al Van Gelder Studio, Benson incide *White Rabbit*,
-pubblicato nel 1972. Il disco prende il titolo da una canzone dei
-Jefferson Airplane. Con lui suonano Herbie Hancock al pianoforte
-elettrico, Ron Carter al contrabbasso, Billy Cobham alla batteria e
-Airto Moreira alle percussioni, con Jay Berliner alla chitarra
-acustica e un gruppo di fiati arrangiato e diretto da Don Sebesky.
-[#benson]_
+Don Sebesky arrangia :ref:`White Rabbit <ascolto-white-rabbit>`,
+la canzone di Grace Slick per i Jefferson Airplane. La chitarra
+acustica di Jay Berliner contribuisce al colore dell'introduzione.
+La chitarra di Benson entra in un arrangiamento che assegna ai
+fiati risposte e accenti fra una frase e l'altra. La sessione è
+del 1971, l'LP CTI esce nel 1972. [#benson]_
 
-Nel 1976 Benson passa alla Warner. *Breezin'*, prodotto da Tommy
-LiPuma, arriva al primo posto della classifica degli album di
-*Billboard*. La sua versione cantata di *This Masquerade* vince il
-Grammy come registrazione dell'anno. [#benson]_ Benson diventa così
-uno dei musicisti venuti dal jazz più ascoltati nella musica pop.
+Nel 1976 Benson passa alla Warner. *Breezin'*, prodotto da
+Tommy LiPuma, arriva al primo posto nella classifica statunitense
+degli album. In *This Masquerade*, Grammy come registrazione
+dell'anno, è la voce a presentare la canzone. La chitarra occupa
+lo spazio dell'assolo e si intreccia con il canto. È un modo
+diverso di dare alla chitarra jazz accesso alla radio pop. [#benson]_
 
 .. tip::
 
@@ -316,13 +324,13 @@ uno dei musicisti venuti dal jazz più ascoltati nella musica pop.
 Allan Holdsworth e il legato
 ----------------------------
 
-**Allan Holdsworth** nasce a Bradford, in Inghilterra, il 6 agosto
-1946. Nei primi anni Settanta suona in Inghilterra con gruppi di
-*jazz-rock* e di rock progressivo, fra cui i Soft Machine. Nel 1975
-Tony Williams lo chiama nella **New Tony Williams Lifetime**, con il
-tastierista Alan Pasqua e il bassista Tony Newton. [#holdsworth]_ Il
-disco *Believe It* è inciso a New York nel luglio 1975 e pubblicato da
-Columbia. [#lifetime]_
+Dopo aver suonato in Gran Bretagna con i Soft Machine,
+**Allan Holdsworth** entra nella **New Tony Williams Lifetime**.
+Con lui ci sono Alan Pasqua alle tastiere e Tony Newton al basso
+elettrico. Il gruppo incide *Believe It* nel luglio 1975.
+Rispetto a *Emergency!*, Williams ha qui un bassista dedicato e
+le tastiere possono muoversi nel registro medio dietro la
+chitarra. [#holdsworth]_ [#lifetime]_
 
 .. figure:: immagini/capitolo-06/new-lifetime-1976.jpg
    :width: 60%
@@ -330,37 +338,38 @@ Columbia. [#lifetime]_
 
    La New Tony Williams Lifetime in una foto promozionale del 1976 circa, distribuita da Columbia Records. Fotografo sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:New_Tony_Williams_Lifetime_1976.jpg>`__.
 
-Holdsworth plettra poche note e ne fa sentire molte altre con il
-*legato*: le dita della mano sinistra battono sulle corde o le
-lasciano, e la nota suona senza un nuovo colpo di plettro. Il
-risultato è una linea fluida, con un attacco simile a quello di un
-sassofono. Gli accordi che usa sono spesso aperti su più ottave e
-difficili da collocare in una sola tonalità. In :ref:`Fred
-<ascolto-fred>`, una sua composizione, ascolta come la chitarra lega
-le frasi senza staccare le note.
-
-Holdsworth continuerà con i gruppi U.K. e Bruford e poi come leader,
-dagli anni Ottanta anche con la SynthAxe, uno strumento a forma di
-chitarra che comanda un sintetizzatore. Muore nel 2017. [#holdsworth]_
+Holdsworth collega molte note senza ripetere l'attacco del
+plettro. Il *legato* e il suono sostenuto rendono meno evidente
+il passaggio da una nota all'altra, anche quando la linea cambia
+registro. In :ref:`Fred <ascolto-fred>`, una sua composizione,
+segui la curva delle frasi invece dei singoli attacchi. Quando
+entra la tastiera come solista, cerca il sostegno degli accordi.
+Negli anni Ottanta Holdsworth userà anche la **SynthAxe**, un
+controller a forma di chitarra per sintetizzatori. [#holdsworth]_
 
 ECM e le scene europee
 ----------------------
 
-Nel 1969 il produttore **Manfred Eicher** fonda a Monaco di Baviera
-l'etichetta **ECM**. Molti dischi ECM lasciano spazio fra le note e
-hanno un suono riverberato, e una parte importante del catalogo è
-dedicata a musicisti europei. [#ecm]_
+Nel 1969 **Manfred Eicher** fonda la **ECM** a Monaco di Baviera.
+Il catalogo riunisce musicisti europei e statunitensi e documenta
+diversi modi di mettere la chitarra elettrica in un piccolo
+gruppo. Il norvegese **Terje Rypdal**, già in *Afric Pepperbird*
+di Jan Garbarek, incide il suo primo album per ECM nel 1971.
+Sfrutta il suono lungo della chitarra anche in passaggi radi,
+dove ogni ingresso acquista peso. [#ecm]_
 
-Il norvegese **Terje Rypdal** suona nel 1970 in *Afric Pepperbird* del
-sassofonista Jan Garbarek e nel 1971 pubblica il suo primo disco per
-ECM, *Terje Rypdal*, con lo stesso Garbarek. [#ecm]_
+In *Timeless*, inciso nel 1974, **John Abercrombie** ritrova una
+formazione di chitarra, tastiere e batteria con Jan Hammer e Jack
+DeJohnette. Il brano che dà il titolo al disco dà spazio alle
+note tenute e agli ingressi graduali della chitarra, un altro uso
+dell'elettricità rispetto alla densità di *Emergency!*. [#abercrombie]_
 
-Anche alcuni chitarristi statunitensi incidono per ECM. Nel giugno 1974
-**John Abercrombie** registra *Timeless* con l'organista e tastierista
-Jan Hammer e il batterista Jack DeJohnette. [#abercrombie]_ Nel 1975
-**Pat Metheny**, che suona allora nel gruppo di Gary Burton, pubblica
-*Bright Size Life*, in trio con il bassista Jaco Pastorius e il
-batterista Bob Moses. [#metheny]_
+**Pat Metheny** incide per ECM nel gruppo di Gary Burton e nel
+dicembre 1975 registra a Ludwigsburg il suo primo album di
+studio da leader, *Bright Size Life*, pubblicato nel 1976. Con
+il basso elettrico di Jaco Pastorius e la batteria di Bob Moses,
+la chitarra può lasciare scoperti alcuni accordi, mentre il basso
+si muove anche come voce melodica. [#metheny]_
 
 .. tip::
 
@@ -370,59 +379,53 @@ batterista Bob Moses. [#metheny]_
    *Sirabhorn*. Negli Appunti di Teoria trovi
    l'`analisi corrispondente <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/13-percorsi-autore.html#autore-metheny>`__.
 
-Fra Filadelfia e Tokyo
-----------------------
+Da Tokyo a New York
+-------------------
 
-Non tutta questa musica passa per le grandi etichette di New York.
-**Monnette Sudler** nasce a Filadelfia nel 1952. Nei primi anni
-Settanta suona con i Sounds of Liberation, un gruppo della città che
-unisce *free jazz*, percussioni e ritmi *funk*, con il vibrafonista
-Khan Jamal e il sassofonista Byard Lancaster. Il gruppo pubblica un
-solo disco per una piccola etichetta, ripubblicato nel 2010. Nel 1976
-Sudler incide il suo primo disco da leader, *Time for a Change*, per
-l'etichetta danese SteepleChase. Nel brano che dà il titolo al disco
-il gruppo passa dal *funk* allo *swing*. Muore nel 2022. [#sudler]_
-
-In Giappone la *fusion* trova un pubblico molto ampio. Il chitarrista
-**Kazumi Watanabe**, nato a Tokyo nel 1953, partecipa nel 1979 come
-ospite alla tournée internazionale della Yellow Magic Orchestra,
-gruppo di musica elettronica. Nel 1980 pubblica *To Chi Ka*, prodotto
-dal vibrafonista Mike Mainieri e inciso con musicisti statunitensi
-come Michael Brecker, Marcus Miller e Peter Erskine. [#watanabe]_
+In Giappone la *fusion* cresce attraverso circuiti propri. Nel
+1979 il chitarrista **Kazumi Watanabe** forma i Kylyn con Ryuichi
+Sakamoto, Akiko Yano e Shuichi «Ponta» Murakami. In autunno
+partecipa come chitarrista ospite alla tournée internazionale della
+Yellow Magic Orchestra. Nel marzo 1980 incide *To Chi Ka* ai Media
+Sound di New York, con la produzione di Mike Mainieri. I brani sono
+tutti suoi. Le sezioni ritmiche cambiano da un brano all'altro:
+Marcus Miller e Steve Jordan in alcuni, Tony Levin e Peter Erskine
+in altri, con Michael Brecker al sax tenore in due tracce. In
+*Don't Be Silly* Watanabe suona anche una chitarra sintetizzatore
+Korg. Il disco esce in Giappone per Better Days, un'etichetta di
+Nippon Columbia: un musicista già affermato a Tokyo incide con i
+turnisti della *fusion* newyorkese. [#watanabe]_
 
 Gli anni Ottanta: chitarra sintetizzatore e Miles Davis
 -------------------------------------------------------
 
-**Pat Metheny** nasce a Lee's Summit, nel Missouri, nel 1954.
-Giovanissimo insegna all'Università di Miami e poi alla Berklee di
-Boston, dove Gary Burton lo porta nel suo gruppo. [#metheny]_ Nel 1977
-forma il **Pat Metheny Group** con il tastierista **Lyle Mays**.
+Nel 1977 **Pat Metheny** e il tastierista **Lyle Mays** formano
+il Pat Metheny Group. Nell'ottobre 1981 il gruppo incide
+*Offramp* al Power Station di New York con Steve Rodby, Danny
+Gottlieb e il percussionista brasiliano Naná Vasconcelos.
+In :ref:`Are You Going with Me? <ascolto-going-with-me>`
+Metheny usa il sintetizzatore analogico **Roland GR-300**. Un
+pickup esafonico invia al sintetizzatore i segnali delle sei
+corde separatamente. La GR-300 genera un nuovo timbro a partire
+da quei segnali e segue gesti della mano come il *bending*.
+La chitarra può così sostenere una melodia sopra il gruppo con
+un timbro che ricorda un fiato. *Offramp*, pubblicato nel 1982,
+vince il Grammy per la migliore esecuzione di *jazz fusion*.
+[#offramp]_
 
-Nell'ottobre 1981 il gruppo incide *Offramp* negli studi Power Station
-di New York, con il bassista Steve Rodby, il batterista Danny Gottlieb
-e il percussionista brasiliano Naná Vasconcelos. È il primo disco in
-studio in cui Metheny usa la **Roland GR-300**, una chitarra
-sintetizzatore: un *pickup* speciale legge la nota di ogni corda e la
-trasmette a un sintetizzatore, che produce un suono simile a quello di
-una tromba o di un'ancia. [#offramp]_ Il disco, pubblicato da ECM nel
-1982, vince il Grammy per la migliore esecuzione di *jazz fusion*.
+**John Scofield** passa per i gruppi di Billy Cobham e George
+Duke e per quello di Gary Burton. Dal 1982 lavora con Miles
+Davis e suona in *Star People*, *Decoy* e *You're Under Arrest*.
+La chitarra conserva una voce riconoscibile anche accanto a parti
+di sintetizzatore molto presenti. [#scofield]_
 
-**John Scofield** nasce a Dayton, nell'Ohio, nel 1951 e studia alla
-Berklee. Negli anni Settanta suona, fra gli altri, con Gerry Mulligan
-e Chet Baker, nel quartetto di Billy Cobham e George Duke e con Gary
-Burton. Dal 1982 è nel gruppo
-con cui Miles Davis è tornato in attività dopo alcuni anni di
-silenzio. Le fonti indicano che ci resta circa tre anni e mezzo e suona in *Star People*,
-*Decoy* e *You're Under Arrest*. [#scofield]_
-
-Il 10 settembre 1983, al Record Plant di New York, Davis incide
-:ref:`Decoy <ascolto-decoy>` con Branford Marsalis al sax soprano,
-Robert Irving III ai sintetizzatori e alla programmazione della
-batteria elettronica, Scofield, il bassista Darryl Jones, il batterista
-Al Foster e il percussionista Mino Cinelu. Il disco omonimo esce nel
-1984. [#decoy]_ In questi gruppi Scofield usa poco gli effetti e lavora
-su un suono leggermente saturato, con frasi blues piegate e piccoli
-spostamenti fuori dall'armonia.
+Il 10 settembre 1983 Davis incide la traccia :ref:`Decoy
+<ascolto-decoy>` al Record Plant di New York. Robert Irving III
+affianca batteria programmata e sintetizzatori alla batteria di
+Al Foster e alle percussioni di Mino Cinelu. Sopra la figura di
+Darryl Jones, Scofield usa note piegate e frasi che escono per
+qualche istante dal centro armonico del riff. L'album esce nel
+1984. [#decoy]_
 
 .. figure:: immagini/capitolo-06/miles-davis-1984.jpg
    :width: 35%
@@ -441,23 +444,24 @@ spostamenti fuori dall'armonia.
 Ascolti guidati
 ---------------
 
-Puoi partire da tre confronti, poi seguire le incisioni in ordine
+Puoi partire da tre confronti e poi seguire le incisioni in ordine
 cronologico.
 
-- In :ref:`General Mojo's Well Laid Plan <ascolto-general-mojo>` c'è
-  ancora un contrabbasso; in :ref:`Emergency <ascolto-emergency>` il
-  basso viene dall'organo, come in un *organ trio*. Confronta il
-  volume della chitarra e quanto spesso si sente una nota tenuta a
-  lungo.
-- In :ref:`Shhh/Peaceful <ascolto-shhh-peaceful>` e in :ref:`Ain't It
-  Funky Now <ascolto-funky-now>` la musica resta a lungo su un solo
-  accordo. Segui in che modo il gruppo crea movimento: nel primo con
-  i colori delle tastiere, nel secondo con le figure ritmiche.
-- Ascolta la chitarra solista in :ref:`Birds of Fire
-  <ascolto-birds-of-fire>`, in :ref:`Fred <ascolto-fred>` e in
-  :ref:`Are You Going with Me? <ascolto-going-with-me>`. Nota
-  quando la nota viene plettrata, quando è legata e quando è
-  prodotta da un sintetizzatore.
+- Confronta :ref:`General Mojo's Well Laid Plan <ascolto-general-mojo>`
+  e :ref:`Emergency <ascolto-emergency>`. Senti il contrabbasso
+  accanto al vibrafono nel primo brano, poi cerca la parte grave
+  dell'organo nel secondo. Nota quanto spazio lasciano alla
+  chitarra Haynes e Williams.
+- In :ref:`Shhh/Peaceful <ascolto-shhh-peaceful>` e in
+  :ref:`Ain't It Funky Now <ascolto-funky-now>` la pulsazione e
+  le figure ripetute danno continuità al brano. Segui per qualche
+  battuta la chitarra e ascolta se il movimento viene soprattutto
+  dagli attacchi, dai cambi di registro o dagli accenti.
+- Confronta l'attacco delle note in :ref:`Birds of Fire
+  <ascolto-birds-of-fire>`, :ref:`Fred <ascolto-fred>` e
+  :ref:`Are You Going with Me? <ascolto-going-with-me>`.
+  Segui rispettivamente la ripetizione del riff, la continuità
+  delle note legate e il timbro del sintetizzatore.
 
 - **Gábor Szabó** — *Gypsy Queen* (Szabó), dall'LP *Spellbinder*
   (Impulse! A-9123/AS-9123), registrazione del 6 maggio 1966 al Van
@@ -475,10 +479,10 @@ cronologico.
 
      Copertina dell'LP *Spellbinder* (Impulse!, 1966), mostrata nel video del canale Gábor Szabó (Topic).
 
-  Ascolta le percussioni e il contrabbasso che ripetono la stessa
-  figura. Sopra, segui come la chitarra alterna la melodia a note
-  ribattute o tenute. Nota quanto a lungo il brano resta sulla stessa
-  armonia.
+  Isola il basso e le percussioni nelle prime frasi. Quando la
+  chitarra prolunga una nota o la ripete, segui come il ritmo
+  continua sotto la frase. Il contrasto fra nota tenuta e figura
+  ripetuta fa muovere il brano anche con pochi cambi armonici.
 
 - **Gary Burton Quartet** — *General Mojo's Well Laid Plan* (Steve
   Swallow), dall'LP *Duster* (RCA Victor LPM-3835/LSP-3835),
@@ -496,10 +500,10 @@ cronologico.
 
      Copertina dell'LP *Duster* (RCA Victor, 1967), mostrata nel video del canale Gary Burton (Topic).
 
-  Segui prima il passo regolare del contrabbasso, poi la chitarra
-  quando suona insieme al vibrafono. Nell'assolo di Coryell, ascolta
-  le note piegate e quelle tenute, con un suono più sporco di quello
-  delle chitarre jazz dei capitoli precedenti.
+  Segui il contrabbasso, poi ascolta l'attacco del vibrafono e
+  quello della chitarra quando suonano insieme. Nell'assolo di
+  Coryell cerca le note piegate o tenute più a lungo. Il modo
+  in cui finiscono le frasi è parte della differenza di timbro.
 
 - **Miles Davis** — *Shhh/Peaceful* (Davis), dall'LP *In a Silent Way*
   (Columbia CS 9875), registrazione del 18 febbraio 1969 negli studi
@@ -510,34 +514,35 @@ cronologico.
 
   .. _ascolto-shhh-peaceful:
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=VlIyqiIJ98w>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=1yeEZ-bx63c>`__
 
   .. figure:: immagini/capitolo-06/davis-silent-way.jpg
      :width: 200px
      :alt: Copertina dell'LP In a Silent Way di Miles Davis
 
-     Copertina dell'LP *In a Silent Way* (Columbia, 1969), mostrata nel video del canale ufficiale di Miles Davis.
+     Copertina dell'LP *In a Silent Way* (Columbia, 1969), ripresa da un'anteprima del canale ufficiale di Miles Davis.
 
   Tieni il tempo sul piatto della batteria, che resta quasi uguale
-  per tutto il brano. Poi segui le tastiere che entrano ed escono e la
-  chitarra che tiene note lunghe o suona brevi accordi. Nota dove il
-  montaggio fa ritornare una parte già ascoltata.
+  per gran parte del brano. Segui l'entrata della chitarra solista
+  e l'accompagnamento delle tastiere che continua sotto le sue
+  frasi. Verso la fine cerca il ritorno della sezione iniziale:
+  è uno dei raccordi che dà forma alla facciata dell'LP.
 
 - **The Tony Williams Lifetime** — *Emergency* (Williams), dal doppio
-  LP *Emergency!* (Polydor 25-3001), registrazione del 26 o 28 maggio
-  1969 negli Olmsted Sound Studios di New York, con Larry Young
+  LP *Emergency!* (Polydor 25-3001), dalle sedute del 26 e 28 maggio
+  1969 agli Olmsted Sound Studios di New York, con Larry Young
   all'organo, John McLaughlin alla chitarra e Tony Williams alla
   batteria. [#lifetime]_
 
   .. _ascolto-emergency:
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=TtX2nrWKaTE>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=bmMHckNkJP8>`__
 
   .. figure:: immagini/capitolo-06/lifetime-emergency.jpg
      :width: 200px
      :alt: Tony Williams seduto alla batteria in una foto in bianco e nero
 
-     Copertina della raccolta *Spectrum: The Anthology* (Verve, 1997), mostrata nel video del canale Tony Williams (Topic).
+     Copertina della raccolta *Spectrum: The Anthology* (Verve, 1997), ripresa da un'anteprima del canale Tony Williams (Topic).
 
   Ascolta come chitarra e organo si dividono il tema. Nelle parti
   improvvisate, cerca chi suona il basso e nota quanto la
@@ -548,9 +553,9 @@ cronologico.
   Is Beautiful* (Blue Note BST 84342) e dal 45 giri Blue Note 1960,
   registrazione del 30 gennaio 1970 al Van Gelder Studio di Englewood
   Cliffs, con Blue Mitchell alla tromba, Claude Bartee al sax tenore,
-  Emmanuel Riggins all'organo, Neal Creque, Jimmy Lewis al basso
-  elettrico, Idris Muhammad alla batteria, Candido e Richie «Pablo»
-  Landrum alle percussioni. [#green]_
+  Emmanuel Riggins all'organo, Jimmy Lewis al basso elettrico, Idris
+  Muhammad alla batteria, Candido Camero alle conga e Richie «Pablo»
+  Landrum ai bonghi. [#green]_
 
   .. _ascolto-funky-now:
 
@@ -563,8 +568,9 @@ cronologico.
      Copertina dell'LP *Green Is Beautiful* (Blue Note, 1970), mostrata nel video del canale Grant Green (Topic).
 
   Segui la figura del basso elettrico e ascolta come batteria e
-  percussioni si dividono gli accenti. Quando entra Green, nota quante
-  volte ripete la stessa frase e come la varia di poco.
+  percussioni si dividono gli accenti. Scegli una figura ripetuta
+  dalla chitarra e segui che cosa resta riconoscibile quando Green
+  sposta l'accento o cambia il finale della frase.
 
 - **George Benson** — *White Rabbit* (Grace Slick), dall'LP *White
   Rabbit* (CTI 6015), registrazione del novembre 1971 al Van Gelder
@@ -576,23 +582,23 @@ cronologico.
 
   .. _ascolto-white-rabbit:
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=74MI_tnuzWw>`__
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=2079MZL_t1Q>`__
 
   .. figure:: immagini/capitolo-06/benson-white-rabbit.jpg
      :width: 200px
      :alt: Copertina della ristampa in CD di White Rabbit di George Benson
 
-     Copertina della ristampa in CD di *White Rabbit*, mostrata nel video del canale George Benson (Topic).
+     Copertina della ristampa in CD di *White Rabbit*, ripresa da un'anteprima del canale George Benson (Topic).
 
-  Ascolta l'introduzione con la chitarra acustica e i fiati. Poi segui come l'arrangiamento lascia
-  spazio a Benson e come i fiati tornano a chiudere le sue frasi.
-  Confronta il suono pulito della sua chitarra con quello di Coryell
-  e McLaughlin.
+  Parti dall'attacco della chitarra acustica nell'introduzione,
+  poi segui l'elettrica di Benson quando diventa la voce principale.
+  Ascolta come cambiano gli interventi dei fiati quando il gruppo
+  presenta il tema e quando lascia spazio all'assolo.
 
 - **The Mahavishnu Orchestra with John McLaughlin** — *Birds of Fire*
   (McLaughlin), dall'LP *Birds of Fire* (Columbia KC 31996),
-  registrazione dell'agosto 1972 fra i Trident Studios di Londra e gli
-  studi CBS di New York, con Jan Hammer alle tastiere, Jerry Goodman
+  registrazione dell'agosto 1972, dalle sedute dell'album ai Trident
+  Studios di Londra e agli studi CBS di New York, con Jan Hammer alle tastiere, Jerry Goodman
   al violino, Rick Laird al basso elettrico e Billy Cobham alla
   batteria. [#mahavishnu]_
 
@@ -601,9 +607,10 @@ cronologico.
   `Ascolta su YouTube <https://www.youtube.com/watch?v=AulNvAR0u5c>`__
 
   Ascolta l'inizio, con un colpo di gong e un arpeggio di chitarra,
-  poi l'entrata del gruppo su una figura ripetuta in un metro irregolare.
-  Prova a contare i colpi della figura prima di seguire l'assolo di
-  chitarra.
+  poi segui le entrate successive: tastiere, violino e basso,
+  batteria. Cerca il punto
+  in cui l'arpeggio ricomincia uguale. Mantieni quel riferimento
+  quando la batteria cambia gli accenti.
 
 - **The New Tony Williams Lifetime** — *Fred* (Allan Holdsworth),
   dall'LP *Believe It* (Columbia PC 33836), registrazione del luglio
@@ -621,10 +628,10 @@ cronologico.
 
      Copertina della raccolta *Lifetime: The Collection* (Columbia, 1992), mostrata nel video del canale Tony Williams (Topic).
 
-  Segui il tema e nota come chitarra e tastiere se lo dividono. Nell'assolo
-  di Holdsworth cerca gli attacchi del plettro: sono molti meno delle
-  note che senti. Nota anche gli accordi della chitarra sotto
-  l'assolo delle tastiere.
+  Confronta il profilo del tema con quello dell'assolo. Cerca
+  una frase in cui le note scorrono quasi senza stacco. Quando
+  il solista cambia, segui gli accordi della chitarra sotto le
+  tastiere e ascolta quanto spazio lasciano al basso.
 
 - **Pat Metheny Group** — *Are You Going with Me?* (Metheny e Mays),
   dall'LP *Offramp* (ECM 1216), registrazione dell'ottobre 1981 negli
@@ -642,10 +649,10 @@ cronologico.
 
      Copertina dell'LP *Offramp* (ECM, 1982), mostrata nel video del canale Pat Metheny Group (Topic).
 
-  Ascolta la figura ritmica ripetuta di batteria e percussioni e la
-  sequenza di accordi che torna uguale per tutto il brano. Quando
-  entra l'assolo con la chitarra sintetizzatore, nota come cresce
-  poco per volta, nel registro e nella dinamica.
+  Tieni come riferimento la figura ripetuta dell'accompagnamento.
+  Distingui la prima voce solista, dal timbro di armonica, da
+  quella più sostenuta della chitarra sintetizzatore. Segui questo
+  secondo assolo mentre sale di registro e cresce d'intensità.
 
 - **Miles Davis** — *Decoy* (Robert Irving III), dall'LP *Decoy*
   (Columbia FC 38991), registrazione del 10 settembre 1983 al Record
@@ -656,50 +663,51 @@ cronologico.
 
   .. _ascolto-decoy:
 
-  `Ascolta su YouTube <https://www.youtube.com/watch?v=CiC3hvzWJeM>`__
+  `Ascolta la versione dell'album su YouTube <https://www.youtube.com/watch?v=DcewuivRsRM>`__
 
   .. figure:: immagini/capitolo-06/davis-decoy.jpg
      :width: 200px
      :alt: Miles Davis con berretto e occhiali scuri, in un fotogramma in bianco e nero
 
-     Fotogramma del video ufficiale di *Decoy*, dal canale ufficiale di Miles Davis.
+     Fotogramma del `video ufficiale di Decoy <https://www.youtube.com/watch?v=CiC3hvzWJeM>`__, pubblicato da Miles Davis / Columbia–Legacy.
 
-  Segui la figura del basso elettrico e la batteria elettronica
-  sotto la batteria di Foster. Quando suona Scofield, ascolta le
-  note piegate e le frasi che si allontanano dall'accordo per poi
-  tornarci.
+  Isola la figura del basso elettrico. Cerca i colpi regolari
+  della batteria programmata sotto gli accenti di Foster e Cinelu.
+  Quando spunta la chitarra, prova a tenere in mente il riff del
+  basso mentre Scofield piega le note e si allontana da quel
+  riferimento.
 
 Verso il capitolo successivo
 ----------------------------
 
-Fra la metà degli anni Sessanta e i primi anni Ottanta la chitarra
-elettrica del jazz si fa sentire in modi nuovi. Può tenere un accordo
-come un organo, ripetere una figura *funk*, suonare all'unisono con
-violino e tastiere o comandare un sintetizzatore. Negli stessi anni
-molti chitarristi continuano a suonare *standard* e bebop, spesso con
-gli stessi strumenti. Il capitolo successivo seguirà le strade
-acustiche, il ritorno della tradizione e le scuole degli anni Ottanta
-e Novanta.
+Dall'organo di Larry Young al sintetizzatore di Metheny, cambiano
+i timbri ma torna una scelta: raddoppiare una parte, lasciare che
+si senta da sola oppure sovrapporle una linea. Negli stessi anni
+questa scelta si pone anche in piccoli gruppi acustici e nella
+chitarra solista. I capitoli seguenti riprenderanno queste
+sovrapposizioni dall'improvvisazione libera alle nuove letture
+degli standard.
 
 Parole del capitolo
 -------------------
 
 Basso elettrico
-   Uno strumento a quattro corde accordato come il contrabbasso, ma
-   suonato in orizzontale e amplificato come una chitarra elettrica.
+   Basso amplificato, in genere con tasti. L'accordatura più comune
+   del modello a quattro corde coincide con quella del contrabbasso.
 
 Chitarra sintetizzatore
-   Un sistema che legge la nota di ogni corda e la trasmette a un
-   sintetizzatore. La Roland GR-300 è del 1980.
+   Un sistema in cui la chitarra controlla un sintetizzatore. Nella
+   Roland GR-300 i segnali delle corde arrivano separati al circuito
+   che produce il nuovo timbro.
 
 Echoplex
    Un'unità d'eco a nastro: registra il suono e lo fa riascoltare con
    un piccolo ritardo.
 
 *Funk*
-   La musica nata dal *soul* di James Brown e di altri, in cui ogni
-   strumento suona una figura breve e la ripete, incastrandola con
-   quelle degli altri.
+   Musica in cui figure brevi, ripetizioni e accenti distribuiti
+   fra gli strumenti costruiscono il *groove*. I gruppi di James
+   Brown hanno avuto un ruolo centrale nel suo sviluppo.
 
 *Fusion*
    Un'etichetta usata dagli anni Settanta per la musica che unisce
@@ -707,19 +715,25 @@ Echoplex
    molto diversi fra loro.
 
 *Fuzz*
-   Un effetto che satura il segnale e lo deforma, aggiungendo armonici
-   e allungando la nota.
+   Una distorsione che taglia i picchi del segnale, cambia il
+   contenuto armonico e può far percepire più a lungo la nota.
+
+*Jazz-funk*
+   Un incontro fra linguaggio jazz e *groove* del *funk*. La
+   ripetizione del basso e delle figure ritmiche dà spazio
+   a variazioni e assoli.
 
 *Jazz-rock*
-   Il jazz che, dalla fine degli anni Sessanta, usa il volume, gli
-   strumenti elettrici e i ritmi del rock.
+   Un incontro fra improvvisazione jazz e pratiche del rock,
+   come il *backbeat*, l'uso del riff e l'amplificazione elettrica.
 
 *Legato*
-   Un modo di suonare in cui le note seguono la prima senza un nuovo
-   colpo di plettro, battendo o lasciando le corde con la mano sinistra.
+   Un modo di collegare le note. Sulla chitarra si può cambiare nota
+   con la mano sinistra mentre la corda vibra, senza ripetere
+   l'attacco del plettro.
 
 *Solid body*
-   Una chitarra elettrica con il corpo pieno, senza camera acustica.
+   Una chitarra elettrica il cui corpo è prevalentemente pieno.
 
 *Wah-wah*
    Un filtro controllato con il piede, che fa aprire e chiudere il suono
@@ -734,34 +748,36 @@ Fonti
 - Per i chitarristi scomparsi, i necrologi di NPR per `Larry Coryell <https://www.npr.org/sections/therecord/2017/02/20/516245069/guitarist-larry-coryell-godfather-of-fusion-dies-at-73>`__ e `Allan Holdsworth <https://www.npr.org/sections/therecord/2017/04/17/524332013/allan-holdsworth-revered-fusion-guitarist-dies-at-70>`__, e quello di WRTI per `Monnette Sudler <https://www.wrti.org/arts-desk/2022-08-22/monnette-sudler-trailblazing-guitarist-and-philadelphia-jazz-luminary-has-died-at-70>`__.
 
 .. [#coryell] NPR, `Guitarist Larry Coryell, «Godfather Of Fusion», Dies At 73 <https://www.npr.org/sections/therecord/2017/02/20/516245069/guitarist-larry-coryell-godfather-of-fusion-dies-at-73>`__, e Vintage Guitar, `Larry Coryell, 1943–2017 <https://vintageguitar.com/32011/larry-coryell-1943-2017>`__. Le fonti indicano il settembre 1965 per l'arrivo a New York.
-.. [#spellbinder] Data, luogo, organico e numeri di catalogo nella `discografia di Gábor Szabó <https://www.jazzdisco.org/gabor-szabo/discography/>`__. *Gypsy Queen* esce anche sul singolo Impulse! 45-248.
-.. [#duster] Date, studio e organico nella `discografia di Gary Burton <https://www.jazzdisco.org/gary-burton/discography/>`__. *General Mojo's Well Laid Plan* è del 20 aprile, *Ballet* del 18.
+.. [#spellbinder] Data, luogo, organico e numeri di catalogo nella `discografia di Gábor Szabó <https://www.jazzdisco.org/gabor-szabo/discography/>`__. I crediti per il brano sono anche nella `scheda di Universal Music Italia <https://www.universalmusic.it/musica-jazz/album/spellbinder_31686623579/>`__.
+.. [#duster] Date, studio e organico nella `discografia di Gary Burton <https://www.jazzdisco.org/gary-burton/discography/>`__. *General Mojo's Well Laid Plan* è del 20 aprile 1967.
 .. [#burton] National Endowment for the Arts, `Gary Burton <https://www.arts.gov/honors/jazz/gary-burton>`__.
-.. [#effetti] Reverb, `When Did Guitarists First Use Fuzz, Wah, and Other Transistor-Based Effects? <https://reverb.com/news/when-did-guitarists-first-use-fuzz-wah-and-other-transistor-based-effects>`__. Per la data del wah-wah le fonti oscillano fra il 1966 e il febbraio 1967.
+.. [#effetti] Reverb, `When Did Guitarists First Use Fuzz, Wah, and Other Transistor-Based Effects? <https://reverb.com/news/when-did-guitarists-first-use-fuzz-wah-and-other-transistor-based-effects>`__. Per l'Echoplex e l'EP-3, Premier Guitar, `Echoes of the Past and Future <https://www.premierguitar.com/gear/echoes-of-the-past-and-future>`__.
+.. [#fender] Per la storia del Twin Reverb, `Fender <https://www.fender.com/articles/behind-the-scenes/pristine-cleans-aggressive-overdrive-the-fender-twin-story>`__. Per il blocco centrale della ES-335, `Gibson <https://www.gibson.com/it-eu/blogs/gibson-gazette/video-how-to-buy-your-first-gibson-electric-guitar>`__.
 .. [#mclaughlin] Per l'arrivo a New York e l'invito di Tony Williams, l'intervista raccolta in `John McLaughlin's Jazz Odyssey <https://users.cs.cf.ac.uk/Dave/mclaughlin/art/odyssey.html>`__ e Red Bull Music Academy, `Interview: Guitar Great John McLaughlin <https://daily.redbullmusicacademy.com/2015/02/john-mclaughlin-interview>`__. Le fonti indicano gennaio o febbraio 1969.
-.. [#silentway] Date, studi, organici e numeri di catalogo di *In a Silent Way*, *Bitches Brew* e *Jack Johnson* nella `discografia di Miles Davis <https://www.jazzdisco.org/miles-davis/discography/>`__. Per il lavoro di montaggio di Macero, New Music USA, `The Forgotten Man: Teo Macero and Bitches Brew <https://newmusicusa.org/nmbx/the-forgotten-man-teo-macero-and-bitches-brew/>`__.
+.. [#silentway] Date, studi e organici nella `discografia di Miles Davis <https://www.jazzdisco.org/miles-davis/discography/>`__. Per la forma di *In a Silent Way*, Peter Losin, `In A Silent Way and Associated Recordings <https://www.plosin.com/milesAhead/MilesPlugsIn/miles-plugs-in-chapter-2.pdf>`__. Per il lavoro in studio su *Bitches Brew*, `Library of Congress <https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Bitches-Brew_Kaplan.pdf>`__. Per *Right Off* vedi la `scheda della seduta <https://www.plosin.com/MilesAhead/Sessions.aspx?s=700407>`__. Le sedute con Joe Beck, Bucky Pizzarelli e George Benson (dicembre 1967–febbraio 1968) sono nella stessa discografia di jazzdisco.org.
 .. [#lifetime] Date, studi, organici e numeri di catalogo di *Emergency!* e *Believe It* nella `discografia di Tony Williams <https://www.jazzdisco.org/tony-williams/discography/>`__.
 .. [#mahavishnu] Per il primo disco, data e luogo di *The Inner Mounting Flame* sono riportati da All About Jazz, `The Inner Mounting Flame <https://www.allaboutjazz.com/the-inner-mounting-flame-mahavishnu-orchestra-sony-legacy-music-review-by-walter-kolosky.php>`__. Per *Birds of Fire*, studi, mese e tecnici del suono nella `scheda della ristampa Speakers Corner <https://lightintheattic.net/releases/5902-birds-of-fire>`__ e numero di catalogo nella `scheda della Cornell University Library <https://archives.library.cornell.edu/repositories/2/archival_objects/665917>`__. La data di uscita varia nelle fonti fra gennaio e marzo 1973.
-.. [#green] Per la pausa e il ritorno alla Blue Note, la `biografia di Grant Green <https://www.bluenote.com/artist/grant-green/>`__ dell'etichetta e All About Jazz, `When Grant Green Got Funky <https://www.allaboutjazz.com/news/when-grant-green-got-funky>`__. Data, organico, matrice e 45 giri nella `discografia di Grant Green <https://www.jazzdisco.org/grant-green/discography/>`__.
-.. [#benson] Data, studio e organico di *White Rabbit* nella `discografia Van Gelder Studio 1971 <https://www.jazzdisco.org/van-gelder-studio/discography-1971/>`__. Per *Breezin'* e il Grammy, il `profilo di Benson <https://www.arts.gov/honors/jazz/george-benson>`__ del National Endowment for the Arts.
+.. [#metro] John McLaughlin, *John McLaughlin and the Mahavishnu Orchestra*, Warner-Tamerlane Publishing e Chinmoy Music, 1976, p. 58. La pagina con l'indicazione 18/8 e l'ordine degli ingressi è riprodotta come figura 33 nella tesi di laurea magistrale di Buğra Paracık (Yıldız Teknik Üniversitesi, Istanbul, 2021), `consultabile in PDF <https://bizimcaz.com/thesis_content/680800.pdf#page=37>`__.
+.. [#rtf] Il `catalogo di Chick Corea <https://www.jazzdisco.org/chick-corea/catalog/>`__ documenta l'organico di *Hymn of the Seventh Galaxy*. Per *Romantic Warrior*, vedi la `discografia ufficiale di Chick Corea <https://chickcorea.com/discography/romantic-warrior/>`__.
+.. [#shakti] Formazione, repertorio e registrazioni nella `discografia ufficiale di Shakti <https://www.shakti50.com/band/discography/>`__.
+.. [#funk] Smithsonian Institution, `James Brown: Godfather of Soul <https://www.si.edu/spotlight/james-brown>`__.
+.. [#green] Per il ritorno all'etichetta, la `biografia Blue Note <https://www.bluenote.com/artist/grant-green/>`__. Il `catalogo Van Gelder Studio del 1970 <https://www.jazzdisco.org/van-gelder-studio/catalog-1970/>`__ distingue l'organo di Emmanuel Riggins in *Ain't It Funky Now* da quello di Neal Creque in *Windjammer*. Il 45 giri in due parti è nel `catalogo dei singoli Blue Note <https://www.jazzdisco.org/blue-note-records/catalog-45-rpm-1900-series/>`__.
+.. [#benson] Data, studio e organico di *White Rabbit* nella `discografia Van Gelder Studio 1971 <https://www.jazzdisco.org/van-gelder-studio/discography-1971/>`__. Per *Breezin'* e il Grammy, il `profilo di Benson <https://www.arts.gov/honors/jazz/george-benson>`__ del National Endowment for the Arts e la `scheda del Grammy <https://www.grammy.com/songs/this-masquerade/>`__ della Recording Academy.
 .. [#holdsworth] NPR, `Allan Holdsworth, Revered Fusion Guitarist, Dies At 70 <https://www.npr.org/sections/therecord/2017/04/17/524332013/allan-holdsworth-revered-fusion-guitarist-dies-at-70>`__. Le fonti indicano il 15 o il 16 aprile 2017 come data della morte.
-.. [#ecm] Per la fondazione dell'etichetta e il catalogo, il sito di `ECM Records <https://ecmrecords.com/artists/terje-rypdal/>`__ e la sua pagina su Terje Rypdal. Il disco *Terje Rypdal* (ECM 1016) è inciso nell'agosto 1971.
-.. [#abercrombie] Date, studio e organico di *Timeless* (ECM 1047) nella `discografia di John Abercrombie <https://www.jazzdisco.org/john-abercrombie/discography/>`__.
-.. [#metheny] National Endowment for the Arts, `Pat Metheny <https://www.arts.gov/honors/jazz/pat-metheny>`__, per gli anni con Burton (1974–1977) e *Bright Size Life*.
-.. [#offramp] Data, studio, organico e numero di catalogo nella `discografia di Pat Metheny <https://www.jazzdisco.org/pat-metheny/discography/>`__, con le note sull'uso della Roland GR-300 e sul Grammy.
+.. [#ecm] Per l'etichetta, `storia della ECM <https://ecmrecords.com/story/>`__. Per Rypdal, `profilo di Terje Rypdal <https://ecmrecords.com/artists/terje-rypdal/>`__. Il disco *Terje Rypdal* (ECM 1016) è inciso nell'agosto 1971.
+.. [#abercrombie] ECM, `Timeless <https://ecmrecords.com/product/timeless-john-abercrombie-jan-hammer-jack-dejohnette/>`__, e la `discografia di John Abercrombie <https://www.jazzdisco.org/john-abercrombie/discography/>`__.
+.. [#metheny] Per gli anni con Gary Burton, `National Endowment for the Arts <https://www.arts.gov/honors/jazz/pat-metheny>`__. Per luogo, data e organico dell'incisione, ECM, `Bright Size Life <https://ecmrecords.com/product/bright-size-life-pat-metheny/>`__.
+.. [#offramp] Data, studio e organico in `Offramp <https://ecmrecords.com/product/offramp-pat-metheny-group/>`__ (ECM). Per il pickup e il funzionamento, Joseph A. Paradiso, `Electronic Music Interfaces <https://paradiso.media.mit.edu/SpectrumWeb/SpectrumX.html>`__ (MIT Media Lab), e `Roland <https://support.roland.com/hc/en-us/articles/360039344772-SY-1000-Can-I-produce-sounds-like-those-played-by-Pat-Metheny-or-Robert-Fripp>`__. Per il premio, `Recording Academy <https://www.grammy.com/songs/offramp/>`__.
 .. [#scofield] Per la formazione e gli anni con Davis, il `profilo di John Scofield <https://steinhardt.nyu.edu/people/john-scofield>`__ della New York University e il `profilo del Berklee College of Music <https://college.berklee.edu/node/2368056>`__. Altre fonti datano la sua presenza nel gruppo dal novembre 1982 al 1985. Sedute e organici nella `discografia di Miles Davis <https://www.jazzdisco.org/miles-davis/discography/>`__.
-.. [#decoy] Data, studio, organico e numero di catalogo nella `discografia di Miles Davis <https://www.jazzdisco.org/miles-davis/discography/>`__.
-.. [#sudler] WRTI, `Monnette Sudler, trailblazing guitarist and Philadelphia jazz luminary, has died at 70 <https://www.wrti.org/arts-desk/2022-08-22/monnette-sudler-trailblazing-guitarist-and-philadelphia-jazz-luminary-has-died-at-70>`__, e WHYY, `Trailblazing jazz guitarist Monnette Sudler has died at 70 <https://whyy.org/articles/philly-jazz-guitarist-died/>`__.
-.. [#watanabe] Il `profilo di Kazumi Watanabe <https://columbia.jp/j-digs/artists/kazumiwatanabe.html>`__ di Nippon Columbia e la `biografia sul sito del musicista <https://kazumiwatanabe.net/bio/>`__.
+.. [#decoy] Per le diverse sessioni dell'album e l'organico della traccia, `Miles Ahead <https://www.plosin.com/milesahead/Disco.aspx?id=Decoy-GOD>`__ e `discografia di Miles Davis <https://www.jazzdisco.org/miles-davis/discography/>`__.
+.. [#sudler] Per il gruppo, il passaggio dal *funk* allo *swing* in *Time for a Change* e gli anni di New York, Nate Chinen, `WRTI <https://www.wrti.org/arts-desk/2022-08-22/monnette-sudler-trailblazing-guitarist-and-philadelphia-jazz-luminary-has-died-at-70>`__, e `WHYY <https://whyy.org/articles/philly-jazz-guitarist-monnette-sudler-died/>`__. Per *New Horizons*, Clifford Allen, `All About Jazz <https://www.allaboutjazz.com/sounds-of-liberation-new-horizons-by-clifford-allen>`__. La scheda del `disco SteepleChase <https://vinylroomshop.com/produkt/monnette-sudler-quartet-quintet-time-for-a-change/>`__ data la seduta al 7 novembre 1976; per l'uscita le fonti indicano il 1976 o il 1977.
+.. [#watanabe] Per i Kylyn e la tournée della Yellow Magic Orchestra, la `biografia sul sito del musicista <https://kazumiwatanabe.net/bio/>`__ e il `profilo di Kazumi Watanabe <https://columbia.jp/j-digs/artists/kazumiwatanabe.html>`__ di Nippon Columbia. Studio, date, autori e organico brano per brano di *To Chi Ka* nei crediti della prima edizione (Better Days YX-7265-ND) riportati da `Discogs <https://www.discogs.com/release/4105360>`__.
 
 .. note::
 
-   Il capitolo segue soprattutto i gruppi di Miles Davis e Tony
-   Williams, la Mahavishnu Orchestra, il *jazz-funk* della Blue Note e
-   le prime incisioni ECM. Il quadro potrebbe estendersi ai Return to
-   Forever di Chick Corea con Bill Connors e Al Di Meola, ai Weather
-   Report, agli Eleventh House di Coryell, ai dischi di Philip
-   Catherine, John Abercrombie e Ralph Towner, e ai chitarristi di
-   studio come Lee Ritenour e Larry Carlton. Restano fuori anche il
-   *jazz-funk* di Melvin Sparks e Ivan «Boogaloo Joe» Jones e la scena
-   *fusion* brasiliana.
+   Le incisioni scelte mettono a confronto il trio con organo,
+   l'ensemble elettrico, il gruppo *funk* e l'arrangiamento di
+   studio. Altre formazioni, fra cui Weather Report e gli
+   Eleventh House di Coryell, e il lavoro di chitarristi di
+   studio come Larry Carlton e Lee Ritenour, amplierebbero il
+   quadro dei circuiti della *fusion*.
