@@ -10,6 +10,12 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+12 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuovo capitolo: *Fuori dalle forme: free jazz e improvvisazione libera* (dalla metà degli anni Sessanta alla fine degli anni Ottanta). Sonny Sharrock da *Tauhid* a *Black Woman*; AMM e la chitarra in orizzontale di Keith Rowe; Derek Bailey, lo Spontaneous Music Ensemble, l'etichetta Incus e l'improvvisazione non idiomatica; Fred Frith e la chitarra preparata; Masayuki Takayanagi a Tokyo; Ornette Coleman, l'armolodia e le due chitarre di Prime Time; James Blood Ulmer; i Last Exit. Dieci ascolti guidati su YouTube e un glossario.
+- Immagini del capitolo: sei da Wikimedia Commons (Keith Rowe, Derek Bailey, Fred Frith, Ornette Coleman, James Blood Ulmer, Peter Brötzmann) e le anteprime dei video degli ascolti.
+
 10 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
