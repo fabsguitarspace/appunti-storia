@@ -6,60 +6,46 @@ Fuori dalle forme: free jazz e improvvisazione libera
 *Dalla metà degli anni Sessanta alla fine degli anni Ottanta*
 
 Nel :ref:`capitolo sull'elettricità espansa <capitolo-elettricita>`
-la chitarra trovava nuovi ruoli dentro il riff, il *groove* e il
-volume del rock. Negli stessi anni altri chitarristi fanno una
-scelta diversa: rinunciano al giro armonico, alla pulsazione
-regolare e spesso anche al tema. Non cercano un accompagnamento
-nuovo per la stessa forma. Si chiedono che cosa resta della
-chitarra quando la forma non c'è più.
+la chitarra assumeva nuovi ruoli dentro il riff, il *groove* e il
+volume del rock. Negli stessi anni, altri gruppi le chiedono di
+intervenire con una linea, un suono tenuto o un accento senza
+sapere in anticipo come risponderanno gli altri musicisti. La
+forma può nascere da quelle risposte e cambiare a ogni esecuzione.
 
-Le risposte sono molto diverse. Negli Stati Uniti la chitarra
-entra tardi nei gruppi del *free jazz*, che si erano formati
-intorno ai sassofoni, al pianoforte e alla batteria. Quando arriva,
-con Sonny Sharrock, porta con sé il volume e la distorsione
-dell'amplificatore. A Londra, nella seconda metà degli anni
-Sessanta, alcuni musicisti si allontanano anche dal jazz:
-l'improvvisazione libera non vuole un linguaggio di riferimento.
-Keith Rowe appoggia la chitarra su un tavolo, Derek Bailey la
-suona da solo per interi dischi, Fred Frith la prepara con oggetti.
-A Tokyo Masayuki Takayanagi arriva a scelte simili per una strada
-indipendente. Nella seconda metà degli anni Settanta Ornette Coleman
-porta l'improvvisazione collettiva in un gruppo elettrico con due
-chitarre, e James Blood Ulmer ne ricava un linguaggio personale fra
-blues, *funk* e armolodia.
-
-Negli ascolti di questo capitolo lascia da parte, per una volta,
-la domanda «in che tonalità siamo?». Segui invece tre cose: chi
-cambia per primo la densità del suono, come la chitarra produce
-le note (plettro, dita, oggetti, larsen) e dove finisce un gesto
-musicale e ne comincia un altro.
+Negli Stati Uniti Sonny Sharrock porta il suono della chitarra
+amplificata accanto alla voce e al sassofono. A Londra Keith Rowe,
+Derek Bailey e Fred Frith cercano modi diversi di produrre il
+suono e di costruire un dialogo. A Tokyo Masayuki Takayanagi parte
+dall'esperienza dei club jazz e sviluppa un lavoro sulla densità.
+Più avanti le due chitarre del gruppo elettrico di Ornette
+Coleman mostrano quanto spazio possa aprire anche un tema che
+torna di continuo.
 
 Che cosa vuol dire «free»
 -------------------------
 
-Nel dicembre 1960 Ornette Coleman registra per l'Atlantic *Free
-Jazz*, un'improvvisazione collettiva di un doppio quartetto senza
-pianoforte. Il titolo del disco dà il nome a una corrente, ma non
-a un metodo unico. Nel corso degli anni Sessanta il *free jazz*
-indica pratiche diverse. Alcuni gruppi tengono il tema e lasciano
-libera l'armonia dell'assolo. Altri abbandonano anche il tempo
-regolare e costruiscono il brano su onde di intensità, figure
-ripetute o lunghe improvvisazioni collettive. [#freejazz]_
+Nel dicembre 1960 Ornette Coleman registra per Atlantic *Free Jazz: A
+Collective Improvisation*, pubblicato nel 1961. Due quartetti, ciascuno
+con due fiati, contrabbasso e batteria, improvvisano insieme. Brevi
+interventi d'insieme preparati in anticipo scandiscono il percorso e
+annunciano alcuni passaggi fra i solisti. Il disco dà un nome a
+pratiche che prendono direzioni diverse: si può lasciare aperta
+l'armonia di un assolo, distribuire l'iniziativa fra più voci, oppure
+affidare il tempo agli incontri fra gli strumenti. [#freejazz]_
 
-In questi gruppi la chitarra è rara. Il pianoforte poteva
-suonare grappoli di note con la forza dei fiati. La chitarra
-elettrica di quegli anni era associata ad altro: ai piccoli gruppi
-con organo del :ref:`capitolo sulle modernità plurali
-<capitolo-modernita>`, al blues di città, al rock. Per entrare
-in un'improvvisazione collettiva, il chitarrista doveva trovare
-un suono che reggesse il volume di un sassofono senza ridursi
-all'accompagnamento per accordi.
+La chitarra compare di rado nelle formazioni più note del *free jazz*
+americano degli anni Sessanta. Nel gruppo di Pharoah Sanders,
+l'attacco di Sharrock, la saturazione e il sustain le danno un posto
+distinto accanto ai fiati. Nella scena londinese dell'improvvisazione
+libera anche i ruoli di solista e accompagnatore possono restare
+aperti. In AMM il suono tende a fondersi, mentre nello Spontaneous
+Music Ensemble si sentono spesso singoli attacchi, separati dal
+silenzio.
 
-Questo capitolo segue chi ha cercato quel suono. Le date sono
-orientative e si sovrappongono a quelle del capitolo precedente:
-Sharrock incide *Black Woman* nello stesso anno di *Emergency!*
-di Tony Williams, e Bailey fonda la sua etichetta nel 1970, l'anno
-in cui esce *Bitches Brew* di Miles Davis.
+I confini sono porosi. Lo stesso Dave Holland suona con Bailey
+in *Karyōbin* e con Miles Davis in *In a Silent Way*. Per orientarti
+negli ascolti, cerca che cosa dà continuità al brano: un tema,
+una pulsazione, una risonanza o la risposta di un altro musicista.
 
 Sonny Sharrock: una chitarra al posto del sassofono
 ---------------------------------------------------
@@ -71,7 +57,7 @@ il sax tenore, ma l'asma glielo impedisce. Sceglie la chitarra,
 e con la chitarra cerca la stessa intensità del sassofono.
 [#sharrock]_
 
-Il primo disco in cui suona è *Tauhid* di Pharoah Sanders,
+Una delle prime incisioni di Sharrock è *Tauhid* di Pharoah Sanders,
 registrato il 15 novembre 1966 nello studio di Rudy Van Gelder a
 Englewood Cliffs e pubblicato dalla Impulse! nell'ottobre 1967.
 Accanto a Sanders ci sono Dave Burrell al pianoforte, Henry Grimes
@@ -82,16 +68,16 @@ sassofono per accordi: colora il suono d'insieme e a tratti lo
 attraversa con raffiche di note e accordi strappati. [#tauhid]_
 
 Alla fine degli anni Sessanta Sharrock lavora anche in contesti
-molto diversi. Incide nove dischi con il flautista Herbie Mann,
-fra il 1968 e il 1973, e compare senza essere accreditato in
-*A Tribute to Jack Johnson* di Miles Davis (1970). Mann produce il
+molto diversi. Incide con il flautista Herbie Mann e partecipa
+alle sedute da cui nasce *A Tribute to Jack Johnson* di Miles Davis,
+pubblicato nel 1971. Mann produce il
 suo primo disco da leader, :ref:`Black Woman <ascolto-black-woman>`,
 registrato a New York nel maggio 1969 e pubblicato dall'etichetta
 Vortex. Con lui suonano Dave Burrell, il contrabbassista Norris
 Jones (più tardi noto come Sirone), il batterista Milford Graves e
-la cantante **Linda Sharrock**, sua moglie. La voce di Linda non
-canta un testo: grida, sussurra e tiene note lunghe insieme alla
-chitarra. Nel disco c'è anche un brano tradizionale, *Bialero*, e
+la cantante **Linda Sharrock**. Nel brano che dà il titolo al
+disco, Linda usa grida, respiri e note lunghe come materiale musicale.
+Le sue entrate e i suoi silenzi danno forma al dialogo con la chitarra. Nel disco c'è anche un brano tradizionale, *Bialero*, e
 Sharrock suona la chitarra acustica oltre a quella elettrica.
 [#sharrock]_ [#blackwoman]_
 
@@ -113,16 +99,13 @@ rumore e quello in cui il rumore torna melodia.
 Londra: la chitarra sul tavolo
 ------------------------------
 
-A Londra l'improvvisazione libera nasce in un ambiente piccolo,
-fatto di laboratori, club e gruppi senza leader. Uno dei primi è
-**AMM**. Nel 1965 il chitarrista Keith Rowe, il sassofonista Lou
-Gare e il batterista Eddie Prévost cominciano a incontrarsi per
-sessioni sperimentali del fine settimana al Royal College of Art.
-Nel 1966 si unisce a loro il compositore Cornelius Cardew, al
-pianoforte e al violoncello. Nessuna esibizione è preparata:
-ogni concerto nasce sul momento. Il gruppo evita melodia, armonia
-e ritmo convenzionali e cerca un suono d'insieme in cui non si
-capisce sempre quale strumento stia suonando. [#amm]_
+A Londra l'improvvisazione libera cresce attraverso club e gruppi
+che si incontrano con regolarità. **AMM** si forma nel 1965 attorno
+a Keith Rowe, Lou Gare ed Eddie Prévost. Nelle sedute del primo
+disco compaiono anche Lawrence Sheaff e il compositore Cornelius
+Cardew. L'identità dei singoli strumenti può diventare incerta
+quando le risonanze si sovrappongono a lungo. Il gruppo decide
+come proseguire ascoltando quell'impasto. [#amm]_
 
 **Keith Rowe**, nato a Plymouth nel 1940, viene dal jazz: ha
 ascoltato Wes Montgomery, Charlie Christian e Barney Kessel e ha
@@ -134,14 +117,13 @@ chitarra in orizzontale su un tavolo. Così la mano non cerca più
 le posizioni sul manico: le corde diventano una superficie da
 toccare, sfregare e far vibrare con oggetti. [#rowe]_
 
-Nei decenni Rowe usa aghi, piccoli motori elettrici, archetti di
-violino, sbarre di ferro, molle, gomme da cancellare, ventilatori
-a mano, pinzette e materiale da ufficio. Fa passare nei pickup
-anche la radio a onde corte. Il primo disco del gruppo,
-*AMMMusic*, è registrato l'8 e il 27 giugno 1966 nello studio
-Sound Techniques di Londra e pubblicato dalla Elektra inglese nel
-1967. Alla fine di uno dei brani si sente proprio un annuncio
-radiofonico. [#amm]_ [#rowe]_
+Rowe usa, fra l'altro, archetti, molle, oggetti metallici e una
+piccola radio. Il pickup può captarne il segnale e far entrare una
+voce o un frammento di musica nel suono amplificato. Il primo
+disco di AMM, *AMMMusic*, viene inciso nel giugno 1966 a Londra.
+In :ref:`After Rapidly Circling the Plaza <ascolto-amm>` cerca di
+seguire due strati del suono senza attribuirli subito a uno
+strumento. [#amm]_ [#rowe]_
 
 .. figure:: immagini/capitolo-07/rowe-2008.jpg
    :width: 40%
@@ -152,16 +134,20 @@ radiofonico. [#amm]_ [#rowe]_
    <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Rowe_Solo.jpg>`__.
 
-Nello stesso anno, nel gennaio 1966, lo **Spontaneous Music
-Ensemble** del batterista John Stevens e del sassofonista Trevor
-Watts comincia una residenza di sei sere alla settimana al Little
-Theatre Club di Londra. Il gruppo, fondato nel 1965, non ha un
-leader che decide la forma. Con gli anni sviluppa
-un'improvvisazione a basso volume, fatta di suoni brevi e di
-ascolto reciproco. Al Little Theatre Club arriva nel 1966 anche un
-chitarrista di Sheffield che fino a quel momento aveva lavorato
-negli studi e nelle orchestre da ballo: Derek Bailey.
-[#sme]_ [#bailey]_
+Nel gennaio 1966 lo **Spontaneous Music Ensemble** comincia una
+residenza al Little Theatre Club. John Stevens e Trevor Watts
+sono al centro di una formazione variabile. In *Karyōbin* i suoni
+brevi e il volume contenuto rendono udibile la distanza fra due
+interventi. La chitarra può suggerire una direzione con un solo
+attacco. [#sme]_
+
+La scena londinese comprende anche il **Feminist Improvising Group**,
+che dalla fine degli anni Settanta riunisce musiciste come Maggie
+Nicols, Lindsay Cooper e Irène Schweizer. Programmi, fotografie
+e testimonianze del gruppo sono conservati nel fondo Cooper.
+Questi documenti permettono di seguire un altro circuito
+dell'improvvisazione londinese, accanto a quelli di AMM e dello
+Spontaneous Music Ensemble. [#fig]_
 
 Derek Bailey e l'improvvisazione non idiomatica
 -----------------------------------------------
@@ -174,21 +160,18 @@ contrabbassista Gavin Bryars il trio Joseph Holbrooke. Il gruppo
 comincia suonando jazz e si sposta, prova dopo prova, verso una
 musica sempre più libera. [#bailey]_
 
-Nel 1968, con lo Spontaneous Music Ensemble, Bailey incide
-:ref:`Karyōbin <ascolto-karyobin>` per la Island. Nel gruppo ci
-sono John Stevens alla batteria, Evan Parker al sassofono, Kenny
-Wheeler alla tromba e Dave Holland al contrabbasso: lo stesso
-Holland che l'anno dopo suona in *In a Silent Way* di Miles Davis,
-nel capitolo precedente. [#sme]_ [#bailey]_
+Il 18 febbraio 1968 Bailey incide a Londra
+:ref:`Karyōbin <ascolto-karyobin>` con lo Spontaneous Music
+Ensemble. L'LP esce per Island. Nei passaggi più radi i fiati
+possono rispondere a un attacco della chitarra senza coprirne la
+coda. [#sme]_
 
-Nel 1970 Bailey fonda con Tony Oxley, Evan Parker e Michael
-Walters la **Incus**, la prima etichetta indipendente del Regno
-Unito di proprietà dei musicisti. Il primo disco del catalogo
-(numerato zero) è un 7 pollici di AMM dal vivo; il numero 1, *The
-Topography of the Lungs*, riunisce Bailey, Parker e il batterista
-olandese Han Bennink. Un'etichetta propria permette di pubblicare
-musica che le case discografiche non avrebbero mai registrato e di
-deciderne tempi e forma. [#incus]_
+Nel 1970 Bailey partecipa alla fondazione della **Incus** insieme
+a Evan Parker, Tony Oxley e Michael Walters. *The Topography of
+the Lungs*, con Bailey, Parker e Han Bennink, è il numero 1 del
+catalogo. L'etichetta gestita da musicisti offre un modo per
+pubblicare e far circolare sedute che avevano poco spazio nei
+cataloghi commerciali. [#incus]_
 
 .. figure:: immagini/capitolo-07/bailey.jpg
    :width: 40%
@@ -197,30 +180,21 @@ deciderne tempi e forma. [#incus]_
    Derek Bailey mentre suona. Foto di Graham Burnett, `CC BY-SA 3.0
    <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Bailey1.jpg>`__.
-   Wikipedia indica il Vortex Club di Londra nel 1991; la pagina di
-   Commons riporta come data quella del caricamento.
 
-Bailey rifiuta etichette come «jazz» e «free jazz» e definisce la
-sua musica **non idiomatica**: un'improvvisazione che non si
-appoggia al vocabolario di uno stile. Nel suo modo di suonare
-questo si sente come continuo cambiamento di registro e di
-attacco. Note isolate molto lontane fra loro, armonici, corde
-toccate oltre il ponticello, intervalli larghi al posto delle
-scale. Nel 1974 pubblica per la Incus il disco in solo
-:ref:`Lot 74 <ascolto-lot-74>`. [#bailey]_ [#incus]_
+Bailey usa l'espressione **improvvisazione non idiomatica** per
+indicare una pratica che cerca di sottrarsi alle convenzioni di
+un genere. È una direzione di lavoro. Anche un improvvisatore
+che cambia spesso registro e attacco può essere riconoscibile
+quanto un sassofonista di bebop. In :ref:`Lot 74 <ascolto-lot-74>`
+la distanza fra due note isolate, il loro timbro e il silenzio
+che le separa contano quanto l'intervallo. [#bailey]_ [#incus]_
 
-Nel 1976 Bailey dà vita a **Company**, un progetto senza
-formazione fissa: ogni volta riunisce improvvisatori di
-provenienze diverse, che spesso non hanno mai suonato insieme. Le
-settimane di Company continuano fino al 1994. Nel 1980 Bailey
-pubblica il libro *Improvisation: Its Nature and Practice*, che
-raccoglie interviste e riflessioni sull'improvvisazione in molte
-musiche, dal flamenco all'organo di chiesa. Nella seconda
-edizione osserva che la libera improvvisazione è ormai diventata
-anch'essa un genere riconoscibile, e quindi non più «non
-idiomatica» nel suo senso. Nel 1992 il libro diventa una serie
-televisiva in quattro puntate per Channel 4, *On the Edge*.
-Bailey muore a Londra il 25 dicembre 2005. [#bailey]_
+Dal 1976, con **Company**, Bailey invita a suonare insieme
+improvvisatori di esperienze diverse, in organici che cambiano.
+Il libro *Improvisation: Its Nature and Practice in Music* (1980)
+allarga il discorso ad altre tradizioni, dal flamenco all'organo
+di chiesa. Ne riprende il tema la serie televisiva *On the Edge*,
+trasmessa da Channel 4 nel 1992. [#bailey]_
 
 Fred Frith: la chitarra preparata
 ---------------------------------
@@ -257,10 +231,9 @@ Bill Laswell e il batterista Fred Maher, un trio rock in cui
 l'improvvisazione libera incontra la potenza di un gruppo
 elettrico. Dal 1982 al 1986 suona in duo e poi in trio negli
 Skeleton Crew con il violoncellista Tom Cora; dal 1984 si unisce
-a loro l'arpista e tastierista Zeena Parkins. Nel 1997 Frith si
-trasferisce negli Stati Uniti per insegnare composizione e
-improvvisazione al Mills College, in California, dove resta fino
-al 2018. [#frith]_
+a loro **Zeena Parkins**, all'arpa elettrica e alle tastiere.
+Nello stesso gruppo convivono corde pizzicate, suoni registrati
+e parti ritmiche eseguite dagli stessi strumentisti. [#frith]_
 
 Tokyo: Masayuki Takayanagi
 --------------------------
@@ -283,14 +256,14 @@ contrabbasso e al violoncello e Hiroshi Yamazaki alle percussioni.
 [#takayanagi]_ [#april]_
 
 Le sedute del 1975 da cui nasce :ref:`April Is the Cruellest Month
-<ascolto-april>` dovevano uscire per la ESP-Disk, l'etichetta
-newyorkese del *free jazz*, che però chiude lo stesso anno. Il disco
-esce solo nel 1991 in Giappone, su CD, poco prima della morte di
-Takayanagi; la prima edizione fuori dal Giappone è del 2019.
-Nelle esibizioni in solo che chiama *Action Direct*, Takayanagi
-arriva per conto suo alla chitarra suonata in orizzontale, come
-Rowe, e la usa per improvvisazioni fatte di puro rumore.
-[#april]_
+<ascolto-april>` erano destinate alla ESP-Disk. Il progetto
+rimane inedito fino al CD giapponese del 1991. Blank Forms lo
+ripubblica nel 2019. Takayanagi distingue fra *mass projection*,
+che concentra molti suoni in poco spazio, e *gradual projection*,
+dove ogni ingresso può cambiare lentamente il suono d'insieme.
+Più avanti, nelle esibizioni in solo *Action Direct*, lavora
+anche con la chitarra in orizzontale. È un terreno di confronto
+con Rowe, a partire da storie e circuiti diversi. [#april]_
 
 .. figure:: immagini/capitolo-07/april.jpg
    :width: 200px
@@ -300,28 +273,24 @@ Rowe, e la usa per improvvisazioni fatte di puro rumore.
    Takayanagi New Direction Unit, mostrata nel video del canale
    calt289.
 
-La storia di questo disco mostra quanto i circuiti dell'improvvisazione
-siano fragili. Una registrazione pensata per un'etichetta americana
-resta ferma per sedici anni, esce in un altro formato e trova il
-pubblico internazionale quasi mezzo secolo dopo la seduta. Altri
-dischi e altri musicisti di quegli anni non hanno avuto neppure
-questa possibilità.
+Per la New Direction Unit, la distanza fra seduta e pubblicazione
+è di sedici anni. In Europa e negli Stati Uniti il disco circola
+in modo più ampio molto dopo il periodo in cui il gruppo ha
+elaborato la sua musica.
 
 Ornette Coleman e le due chitarre di Prime Time
 -----------------------------------------------
 
-Quindici anni dopo *Free Jazz*, Ornette Coleman cambia ancora una
-volta la formazione dei suoi gruppi. Le due variazioni di
-:ref:`Theme from a Symphony <ascolto-theme-symphony>`, pubblicate nel
-1977 dalla Horizon nell'LP *Dancing in Your Head*, sono le prime
-incisioni del suo gruppo elettrico, che prenderà il nome di
-**Prime Time**. Il tema viene da *Skies of America*, la sinfonia di
-Coleman. Nel gruppo ci sono due chitarre elettriche, quelle di
-**Bern Nix** e **Charlie Ellerbee**, il basso elettrico di
-Jamaaladeen Tacuma e la batteria di Shannon Jackson, cioè Ronald
-Shannon Jackson. Il disco contiene anche *Midnight Sunrise*,
-registrato nel 1973 con i Master Musicians of Jajouka.
-[#dancing]_
+A metà degli anni Settanta Ornette Coleman porta l'improvvisazione
+collettiva in una formazione elettrica. Le due variazioni di
+:ref:`Theme from a Symphony <ascolto-theme-symphony>`, pubblicate
+nel 1977 in *Dancing in Your Head*, documentano il gruppo che
+prenderà il nome di **Prime Time**. Il tema riprende materiale
+di *Skies of America*. **Bern Nix** e **Charlie Ellerbee** sono
+alle chitarre, **Jamaaladeen Tacuma**, accreditato come Rudy
+MacDaniel, al basso elettrico, e Ronald Shannon Jackson alla
+batteria. L'album comprende anche *Midnight Sunrise*, inciso in
+Marocco nel 1973 con i Master Musicians of Jajouka. [#dancing]_
 
 .. figure:: immagini/capitolo-07/coleman-1978.jpg
    :width: 40%
@@ -331,21 +300,17 @@ registrato nel 1973 con i Master Musicians of Jajouka.
    <https://creativecommons.org/licenses/by-sa/4.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Ornette_Coleman_1978.jpg>`__.
 
-Coleman chiama il suo metodo **armolodia** (*harmolodics*).
-Nella sua idea armonia, melodia, velocità, ritmo, tempo e frase
-hanno tutti lo stesso valore, e nessuno di questi elementi dipende
-da un centro tonale. In pratica ogni musicista del gruppo può
-suonare la stessa idea melodica partendo da note diverse e
-sviluppandola a modo suo, mentre il ritmo resta forte e spesso
-vicino al *funk*. [#harmolodics]_
+Coleman chiama **armolodia** (*harmolodics*) il proprio approccio
+alla composizione e all'improvvisazione. Dà rilievo alla melodia
+di ciascuna parte e alla relazione che si forma mentre le parti
+suonano insieme. In questa incisione il tema ricorrente e la
+pulsazione di basso e batteria permettono di sentire la libertà
+di ogni linea. [#harmolodics]_
 
-Per le chitarre questo significa un ruolo nuovo. Non ci sono
-accordi da accompagnare né un giro da rispettare: le due chitarre
-suonano linee che si incrociano con il sassofono e con il basso,
-riprendono frammenti del tema e li deformano. Ascoltando *Theme
-from a Symphony*, prova a seguire per un minuto una sola delle
-due chitarre: noterai che il suo percorso ha una logica propria,
-anche se non coincide con quello degli altri.
+Le chitarre possono riprendere il tema, imitarne soltanto
+l'attacco o continuare con un'altra figura. Ascolta un breve
+passaggio due volte, seguendo una chitarra per volta. Quando
+il tema rientra, cerca che cosa rimane della figura precedente.
 
 James Blood Ulmer: armolodia e blues
 ------------------------------------
@@ -355,8 +320,7 @@ l'8 febbraio 1940. Si forma nei gruppi di *soul jazz*, prima a
 Pittsburgh, dal 1959 al 1964, poi nella zona di Columbus, in Ohio,
 fino al 1967. Nel 1964 incide con l'organista Hank Marr. Nel 1971
 si trasferisce a New York e nei primi anni Settanta entra nel
-gruppo di Ornette Coleman: è il primo chitarrista elettrico a
-incidere e girare a lungo con lui. [#ulmer]_
+gruppo di Ornette Coleman. [#ulmer]_
 
 Dal lavoro con Coleman Ulmer ricava un modo di suonare suo. Applica
 l'armolodia alla chitarra, ma tiene ben presenti il blues e i
@@ -366,7 +330,9 @@ in America?* per la Rough Trade. Nel 1983 la Columbia pubblica
 *Odyssey*, registrato fra marzo e maggio negli studi Power Station
 di New York con il violinista Charles Burnham e il batterista
 Warren Benbow. Il trio, senza basso, prende poi il nome di Odyssey
-The Band. In :ref:`Are You Glad to Be in America?
+The Band. *Are You Glad to Be in America?* era già apparsa nell'album
+omonimo del 1980. In questa scheda si ascolta la versione di *Odyssey*.
+In :ref:`Are You Glad to Be in America?
 <ascolto-glad>` la chitarra fa insieme da basso, da accompagnamento
 e da voce solista. [#ulmer]_ [#odyssey]_
 
@@ -381,8 +347,7 @@ e da voce solista. [#ulmer]_ [#odyssey]_
 
 Ulmer è anche un cantante. Nella sua voce e nei suoi brani più
 brevi l'armolodia si incontra con la canzone, come in *Are You Glad
-to Be in America?*, che dura meno di quattro minuti. Ulmer muore a
-New York il 3 giugno 2026. [#ulmer]_
+to Be in America?*, che dura meno di quattro minuti. [#ulmer]_
 
 Strumenti e suono
 -----------------
@@ -402,8 +367,9 @@ dell'amplificatore.
   cambia il timbro e l'intonazione e trasforma una corda in più
   suoni.
 - **L'amplificatore come strumento.** Sharrock usa la saturazione
-  e il *larsen*, cioè il fischio che nasce quando il suono
-  dell'amplificatore torna nei pickup. Rowe fa passare nei pickup
+  e il *larsen*. Il suono dell'altoparlante rimette in vibrazione
+  corde o altre parti dello strumento, e il segnale viene di nuovo
+  amplificato. Rowe fa passare nei pickup
   la radio. Il suono non viene più solo dalle corde, ma dall'intera
   catena di chitarra, cavi e amplificatore.
 - **L'ascolto reciproco.** Nei gruppi senza leader, come lo
@@ -420,6 +386,13 @@ tradizionale.
 Gli anni Ottanta: Last Exit
 ---------------------------
 
+A Wuppertal, nella scena tedesca di Peter Brötzmann, si forma
+anche **Hans Reichel**. Nel 1973 incide il disco di chitarra sola
+*Wichlinghauser Blues* per la Free Music Production. Come Incus
+a Londra, la FMP fa circolare incisioni per chitarra sola.
+La ristampa di *Wichlinghauser Blues* permette di affiancare
+l'ascolto di Reichel a quello di Bailey in *Lot 74*. [#fmp]_
+
 Negli anni Ottanta l'improvvisazione libera incontra di nuovo il
 rock e il *funk* elettrico. Nel 1986 nasce un quartetto di
 musicisti già noti: Sonny Sharrock alla chitarra, Peter Brötzmann
@@ -427,7 +400,8 @@ ai sassofoni, Ronald Shannon Jackson alla batteria e Bill Laswell,
 il bassista dei Massacre con Frith, al basso. Il
 gruppo si chiama **Last Exit**. Sharrock e Shannon Jackson vengono
 dal *free jazz* americano, Brötzmann dalla scena tedesca. Il primo
-disco, *Last Exit*, è un concerto registrato a Parigi nel 1986.
+disco, *Last Exit*, documenta il concerto del 16 febbraio 1986
+al New Morning di Parigi.
 [#lastexit]_
 
 .. figure:: immagini/capitolo-07/brotzmann-1979.jpg
@@ -446,22 +420,11 @@ brani sono brevi, spesso fra i due e i cinque minuti, e firmati da
 tutti e quattro. Brötzmann suona qui il sax basso, Laswell un basso
 Fender a sei corde. [#ironpath]_
 
-Il gruppo resta attivo fino alla morte di Sharrock, il 25 maggio
-1994. Nel 1991 Sharrock aveva pubblicato *Ask the Ages*, con
-Pharoah Sanders ed Elvin Jones: quasi un ritorno al sassofono di
-*Tauhid*, venticinque anni dopo. [#sharrock]_ [#lastexit]_
-
-Le musiciste
-------------
-
-Nei circuiti dell'improvvisazione libera di questo periodo le
-donne ci sono, ma raramente alla chitarra. Linda Sharrock con la
-voce in *Black Woman* e Zeena Parkins con l'arpa e le tastiere
-negli Skeleton Crew sono due presenze importanti negli ascolti di
-questo capitolo. Fra le chitarriste attive nel *free jazz* e
-nell'improvvisazione libera prima del 1990 le fonti consultate
-non hanno restituito incisioni documentate. Le ritroverai, più
-numerose, nei capitoli sulle generazioni successive.
+Nel 1991 Sharrock torna a incidere con Pharoah Sanders in *Ask
+the Ages*. Al contrabbasso c'è Charnett Moffett, alla batteria
+Elvin Jones. Il brano *Many Mansions* e l'apertura melodica di
+*Promises Kept* danno due prospettive sul suono di Sharrock
+venticinque anni dopo *Tauhid*. [#sharrock]_
 
 Ascolti guidati
 ---------------
@@ -480,8 +443,9 @@ cronologico.
   giro di trenta secondi in ciascuno: registro, attacco, durata.
 - In :ref:`Theme from a Symphony <ascolto-theme-symphony>` e in
   :ref:`Are You Glad to Be in America? <ascolto-glad>` la pulsazione
-  è forte e regolare. Segui come la chitarra si muove libera sopra
-  un ritmo che invece non cambia.
+  dà un riferimento riconoscibile. In Coleman cerca il tema che
+  torna mentre le chitarre cambiano linea. In Ulmer segui il grave
+  della chitarra quando entra la voce.
 
 - **AMM** — *After Rapidly Circling the Plaza*, dall'LP *AMMMusic*
   (Elektra UK 256), registrazione dell'8 e del 27 giugno 1966 allo
@@ -494,17 +458,17 @@ cronologico.
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=e40Jz-jKcQc>`__
 
-  .. figure:: immagini/capitolo-07/amm.jpg
+  .. image:: immagini/capitolo-07/amm.jpg
      :width: 200px
      :alt: Copertina dell'LP AMMMusic, con il disegno di un camion giallo
 
-     Copertina dell'LP *AMMMusic* (Elektra, 1967), mostrata nel
-     video del canale The Magnetic Fields.
+  Copertina dell'LP *AMMMusic* (Elektra, 1967), mostrata nel
+  video del canale The Magnetic Fields.
 
-  Non cercare la chitarra come strumento solista: ascolta il suono
-  d'insieme. Ogni volta che senti un suono nuovo, prova a indovinare
-  da quale strumento viene, e nota quante volte non riesci a
-  capirlo.
+  Segui per qualche secondo un suono tenuto. Riascolta lo stesso
+  tratto partendo dagli attacchi più brevi. Nota se un attacco si
+  confonde con il suono che era già presente o se lo rende più
+  facile da riconoscere.
 
 - **Pharoah Sanders** — *Upper Egypt and Lower Egypt* (Sanders),
   dall'LP *Tauhid* (Impulse! AS-9138), registrazione del 15 novembre
@@ -517,38 +481,39 @@ cronologico.
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=oBot2UwLET8>`__
 
-  .. figure:: immagini/capitolo-07/tauhid.jpg
+  .. image:: immagini/capitolo-07/tauhid.jpg
      :width: 200px
      :alt: Copertina dell'LP Tauhid, con Pharoah Sanders e il sassofono
 
-     Copertina dell'LP *Tauhid* (Impulse!, 1967), mostrata nel video
-     del canale Pharoah Sanders (Topic).
+  Copertina dell'LP *Tauhid* (Impulse!, 1967), mostrata nel video
+  del canale Pharoah Sanders (Topic).
 
-  Il brano dura più di un quarto d'ora. Nella prima parte segui
-  il contrabbasso e le percussioni; poi cerca il momento in cui
-  entra la chitarra di Sharrock e ascolta se si unisce al suono
-  d'insieme o lo spezza.
+  Confronta la trama iniziale con l'arrivo della figura ripetuta
+  del contrabbasso. Segui la pulsazione e cerca gli attacchi ruvidi
+  della chitarra. Nota quante cose possono cambiare sopra una
+  figura che torna.
 
 - **Spontaneous Music Ensemble** — *Karyōbin*, dall'LP omonimo
-  (Island), registrazione del 1968, con Derek Bailey alla
-  chitarra, Evan Parker al sassofono, Kenny Wheeler alla tromba,
-  Dave Holland al contrabbasso e John Stevens
-  alla batteria. [#sme]_
+  (Island ILPS 9079), registrazione del 18 febbraio 1968 a Londra
+  con Derek Bailey alla chitarra, Evan Parker al sax soprano,
+  Kenny Wheeler alla tromba e al flicorno, Dave Holland al
+  contrabbasso e John Stevens alle percussioni. [#sme]_
 
   .. _ascolto-karyobin:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=jE3WcMg_uEQ>`__
 
-  .. figure:: immagini/capitolo-07/karyobin.jpg
+  .. image:: immagini/capitolo-07/karyobin.jpg
      :width: 200px
      :alt: Copertina dell'LP Karyōbin dello Spontaneous Music Ensemble
 
-     Copertina dell'LP *Karyōbin* (Island, 1968), mostrata nel video
-     del canale Andrés Quezada.
+  Copertina dell'LP *Karyōbin* (Island, 1968), mostrata nel video
+  del canale Andrés Quezada.
 
-  Ascolta i primi minuti a volume basso. Nota quando suonano tutti
-  insieme e quando un musicista resta solo; poi segui Bailey e
-  ascolta se risponde agli altri o propone un suono nuovo.
+  Scegli un tratto di trenta secondi. Individua un attacco
+  isolato di Bailey e ascolta quanto tempo passa prima della
+  risposta di un altro musicista. Confronta quel vuoto con la
+  risonanza di AMM.
 
 - **Sonny Sharrock** — *Black Woman* (Sharrock), dall'LP *Black
   Woman* (Vortex 2014), registrazione del maggio 1969 a New York,
@@ -560,29 +525,28 @@ cronologico.
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=VUyyQ7hQ7_U>`__
 
-  Segui insieme la voce di Linda Sharrock e la chitarra. Nota
-  quando seguono la stessa linea e quando si separano. Ascolta poi
-  la batteria di Graves: tiene un tempo o cambia continuamente
-  densità?
+  Segui il momento in cui la voce di Linda Sharrock entra sopra
+  la chitarra. Cerca un punto in cui i due suoni si prolungano
+  insieme e uno in cui si separano. Riascolta il passaggio
+  seguendo soltanto la batteria.
 
 - **Derek Bailey** — *Lot 74 – Solo Improvisations* (Incus 12),
-  chitarra sola, registrato nel 1974; secondo la descrizione del
-  video nella primavera di quell'anno. [#incus]_
+  album di improvvisazioni per chitarra sola pubblicato nel 1974. [#incus]_
 
   .. _ascolto-lot-74:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=qgfIzoWEKuw>`__
 
-  .. figure:: immagini/capitolo-07/lot74.jpg
+  .. image:: immagini/capitolo-07/lot74.jpg
      :width: 200px
      :alt: Copertina color crema dell'LP Lot 74, con il nome di Derek Bailey
 
-     Copertina dell'LP *Lot 74* (Incus, 1974), mostrata nel video del
-     canale nekotaro netakiri.
+  Copertina dell'LP *Lot 74* (Incus, 1974), mostrata nel video del
+  canale nekotaro netakiri.
 
-  Ascolta un minuto alla volta. Conta quante volte Bailey cambia
-  corda, registro o modo di attacco. Nota anche i silenzi: quanto
-  durano e che cosa succede subito dopo.
+  Prendi un tratto di trenta secondi. Segui il passaggio da un
+  rumore secco a una nota che risuona, poi ascolta quanto spazio
+  passa prima dell'attacco successivo.
 
 - **Fred Frith** — *No Birds* (Frith), dall'LP *Guitar Solos*
   (Caroline, 1974), registrato in quattro giorni ai Kaleidophon
@@ -593,16 +557,16 @@ cronologico.
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=AYn1RjOFj7o>`__
 
-  .. figure:: immagini/capitolo-07/frith.jpg
+  .. image:: immagini/capitolo-07/frith.jpg
      :width: 200px
      :alt: Un uomo con la chitarra in piedi in un prato, davanti a un pannello bianco
 
-     Immagine del video del canale vercoquin, con la copertina
-     dell'LP *Guitar Solos* (Caroline, 1974).
+  Immagine del video del canale vercoquin, con la copertina
+  dell'LP *Guitar Solos* (Caroline, 1974).
 
-  Cerca la figura che si ripete e, sopra o sotto, i suoni che non
-  sembrano venire da una chitarra. Ti sembrano prodotti dalle mani,
-  dagli oggetti o dall'amplificatore?
+  Cerca la figura ripetuta e tienila in mente quando cambia il
+  suono intorno. Separa il suono dell'attacco da quello che rimane
+  in vibrazione e confrontane la durata con gli attacchi di Bailey.
 
 - **Masayuki Takayanagi New Direction Unit** — *April Is the
   Cruellest Month*, registrato a Tokyo nel 1975 e pubblicato in
@@ -614,30 +578,30 @@ cronologico.
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=6sclfFfgMpI>`__
 
-  Segui il volume generale: quando cresce, chi lo spinge? La
-  chitarra di Takayanagi guida l'intensità del gruppo o la
-  accompagna? Confronta il suo suono saturo con quello di Sharrock.
+  Scegli un passaggio in cui aumenta il numero degli attacchi.
+  Segui prima la chitarra e poi le percussioni. Nota se il gruppo
+  diventa più denso anche quando il volume cambia poco.
 
 - **Ornette Coleman** — *Theme from a Symphony (Variation One)*
   (Coleman), dall'LP *Dancing in Your Head* (Horizon, 1977),
-  registrato fra il 1973 e il 1975, con Bern Nix e Charlie Ellerbee alle
-  chitarre elettriche, Jamaaladeen Tacuma al basso elettrico e
+  inciso a Parigi, con Bern Nix e Charlie Ellerbee alle chitarre
+  elettriche, Jamaaladeen Tacuma al basso elettrico e Ronald
   Shannon Jackson alla batteria. [#dancing]_
 
   .. _ascolto-theme-symphony:
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=QpUY8hiU6vA>`__
 
-  .. figure:: immagini/capitolo-07/dancing.jpg
+  .. image:: immagini/capitolo-07/dancing.jpg
      :width: 200px
      :alt: Copertina rossa di Dancing in Your Head, con una maschera colorata
 
-     Copertina dell'LP *Dancing in Your Head* (Horizon, 1977),
-     mostrata nel video del canale Ornette Coleman (Topic).
+  Copertina dell'LP *Dancing in Your Head* (Horizon, 1977),
+  mostrata nel video del canale Ornette Coleman (Topic).
 
-  Il tema torna molte volte. Ogni volta che lo riconosci, ascolta
-  che cosa fanno le chitarre: lo suonano anche loro, lo variano o
-  lo lasciano al sassofono?
+  Segui una chitarra per un breve tratto. Quando torna il tema,
+  ascolta se quella chitarra lo raddoppia, ne riprende un accento
+  o continua la figura precedente.
 
 - **James Blood Ulmer** — *Are You Glad to Be in America?* (Ulmer),
   dall'LP *Odyssey* (Columbia, 1983), registrazione di marzo–maggio
@@ -648,16 +612,17 @@ cronologico.
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=kox-sFTDXX8>`__
 
-  .. figure:: immagini/capitolo-07/odyssey.jpg
+  .. image:: immagini/capitolo-07/odyssey.jpg
      :width: 200px
      :alt: Copertina dell'LP Odyssey con il volto sorridente di James Blood Ulmer
 
-     Copertina dell'LP *Odyssey* (Columbia, 1983), mostrata nel video
-     del canale James Blood Ulmer (Topic).
+  Copertina dell'LP *Odyssey* (Columbia, 1983), mostrata nel video
+  del canale James Blood Ulmer (Topic).
 
-  Non c'è il basso. Ascolta come la chitarra ne prende il posto
-  nelle note gravi e intanto suona accordi e risposte alla voce.
-  Nota dove il violino raddoppia la chitarra.
+  Quando entra la voce, separa il registro grave della chitarra
+  dalle risposte del violino. Cerca un punto in cui chitarra e
+  violino rinforzano lo stesso accento e uno in cui si lasciano
+  spazio.
 
 - **Last Exit** — *Iron Path* (Brötzmann, Jackson, Laswell,
   Sharrock), dall'LP *Iron Path* (Venture VE 38), registrato al
@@ -670,16 +635,17 @@ cronologico.
 
   `Ascolta su YouTube <https://www.youtube.com/watch?v=S0m5etyuXYQ>`__
 
-  .. figure:: immagini/capitolo-07/iron-path.jpg
+  .. image:: immagini/capitolo-07/iron-path.jpg
      :width: 200px
      :alt: Copertina rossa e nera dell'LP Iron Path dei Last Exit
 
-     Copertina dell'LP *Iron Path* (Venture, 1988), mostrata nel
-     video del canale Last Exit (Topic).
+  Copertina dell'LP *Iron Path* (Venture, 1988), mostrata nel
+  video del canale Last Exit (Topic).
 
-  Il brano dura meno di quattro minuti. Confronta il suono di
-  Sharrock con quello di *Black Woman*, vent'anni prima: che cosa
-  è rimasto e che cosa ha portato il gruppo rock intorno a lui?
+  Segui basso e batteria fino a riconoscere la figura sotto la
+  chitarra. Confronta un attacco di Sharrock qui e in *Black
+  Woman*. Ascolta quanto dura la nota e che cosa succede nel
+  gruppo mentre risuona.
 
 Verso il capitolo successivo
 ----------------------------
@@ -698,9 +664,8 @@ Parole del capitolo
 -------------------
 
 Armolodia
-   Il metodo di composizione e improvvisazione di Ornette Coleman
-   (*harmolodics*). Armonia, melodia, ritmo e frase hanno lo
-   stesso valore e non dipendono da un centro tonale.
+   L'approccio di Ornette Coleman (*harmolodics*). Dà autonomia
+   alle voci e pone melodia, armonia e ritmo sullo stesso piano.
 
 Chitarra preparata
    Una chitarra in cui si inseriscono oggetti fra le corde o sopra
@@ -711,13 +676,14 @@ Chitarra in orizzontale (*tabletop guitar*)
    mani o con oggetti, come fanno Keith Rowe e Masayuki Takayanagi.
 
 *Free jazz*
-   Il jazz che rinuncia, in parte o del tutto, al giro armonico, al
-   tempo regolare o al tema. Il nome richiama il disco *Free Jazz*
-   di Ornette Coleman (1960).
+   Pratiche jazzistiche che lasciano aperte parti della struttura e
+   ampliano lo spazio della decisione collettiva. Il nome richiama
+   il disco di Ornette Coleman, inciso nel 1960 e pubblicato nel 1961.
 
 Improvvisazione libera
-   Un'improvvisazione senza forma, tema o stile stabiliti in
-   anticipo, nata soprattutto in Europa negli anni Sessanta.
+   Una pratica in cui i musicisti decidono come organizzare il suono
+   mentre suonano. Una figura o una forma può emergere e diventare
+   il riferimento comune.
 
 Improvvisazione non idiomatica
    L'espressione di Derek Bailey per un'improvvisazione che non si
@@ -736,48 +702,33 @@ Tecniche estese
 Fonti
 -----
 
-- Per i musicisti e le incisioni, le voci di Wikipedia in inglese su
-  `Sonny Sharrock <https://en.wikipedia.org/wiki/Sonny_Sharrock>`__,
-  `Derek Bailey <https://en.wikipedia.org/wiki/Derek_Bailey_(guitarist)>`__,
-  `Keith Rowe <https://en.wikipedia.org/wiki/Keith_Rowe>`__,
-  `Fred Frith <https://en.wikipedia.org/wiki/Fred_Frith>`__,
-  `Masayuki Takayanagi <https://en.wikipedia.org/wiki/Masayuki_Takayanagi>`__
-  e `James Blood Ulmer <https://en.wikipedia.org/wiki/James_Blood_Ulmer>`__,
-  con le fonti che citano.
-- Per *April Is the Cruellest Month*, la scheda dell'edizione del 2019
-  di `Blank Forms <https://www.blankforms.org/publications/masayuki-takayanagi-new-direction-unit-april-is-the-cruellest-month>`__.
-- Per i gruppi e le etichette, le voci su
-  `AMM <https://en.wikipedia.org/wiki/AMM_(band)>`__,
-  `Spontaneous Music Ensemble <https://en.wikipedia.org/wiki/Spontaneous_Music_Ensemble>`__,
-  `Incus Records <https://en.wikipedia.org/wiki/Incus_Records>`__ e
-  `Last Exit <https://en.wikipedia.org/wiki/Last_Exit_(free_jazz_band)>`__.
-
-.. [#freejazz] Per data, etichetta e organico, `Free Jazz: A Collective Improvisation <https://en.wikipedia.org/wiki/Free_Jazz:_A_Collective_Improvisation>`__ (Wikipedia).
-.. [#sharrock] Per nascita, morte, *doo-wop*, il rapporto con il sassofono, i dischi con Herbie Mann (1968–1973), *A Tribute to Jack Johnson*, Last Exit e *Ask the Ages*, `Sonny Sharrock <https://en.wikipedia.org/wiki/Sonny_Sharrock>`__ (Wikipedia). La voce indica *Tauhid* come primo disco in cui Sharrock suona.
-.. [#tauhid] Data, studio, organico, numero di catalogo e uscita in `Tauhid <https://en.wikipedia.org/wiki/Tauhid_(album)>`__ (Wikipedia). La pagina di Sharrock data il disco al 1966 nella discografia e al 1967 nel testo: la registrazione è del 1966, l'uscita del 1967.
-.. [#blackwoman] Data, studi (Apostolic Recording Studios e A&R Recording), etichetta, produttore e organico in `Black Woman <https://en.wikipedia.org/wiki/Black_Woman_(album)>`__ (Wikipedia). L'uscita è indicata nel dicembre 1969; altre classificazioni della stessa pagina la collocano nel 1970.
-.. [#amm] Per la formazione, l'ingresso di Cardew e il metodo del gruppo, `AMM <https://en.wikipedia.org/wiki/AMM_(band)>`__ (Wikipedia). Date, studio e numero di catalogo di *AMMMusic* sono nella tabella della discografia della stessa pagina; il testo indica il 1966 come anno di uscita, la tabella il 1967.
-.. [#rowe] `Keith Rowe <https://en.wikipedia.org/wiki/Keith_Rowe>`__ (Wikipedia), anche per gli oggetti usati e l'annuncio radiofonico in *AMMMusic*. La voce non indica l'anno in cui Rowe comincia a suonare la chitarra in orizzontale.
-.. [#sme] Per la fondazione, la residenza al Little Theatre Club dal gennaio 1966 e l'organico di *Karyōbin*, `Spontaneous Music Ensemble <https://en.wikipedia.org/wiki/Spontaneous_Music_Ensemble>`__ (Wikipedia). Le fonti consultate non indicano giorno e studio della registrazione di *Karyōbin*.
-.. [#bailey] `Derek Bailey <https://en.wikipedia.org/wiki/Derek_Bailey_(guitarist)>`__ (Wikipedia), per la biografia, Joseph Holbrooke, il Little Theatre Club, Company, il libro e la serie *On the Edge*.
-.. [#incus] `Incus Records <https://en.wikipedia.org/wiki/Incus_Records>`__ (Wikipedia), per la fondazione e il catalogo: *Lot 74* è Incus 12, ristampato su CD nel 2009. La primavera 1974 come periodo di registrazione è indicata solo nella descrizione del video.
-.. [#frith] `Fred Frith <https://en.wikipedia.org/wiki/Fred_Frith>`__ (Wikipedia), per la biografia, Henry Cow, *Guitar Solos*, Massacre, Skeleton Crew e il Mills College. L'etichetta Caroline è indicata nella descrizione del video e nelle schede delle ristampe.
+.. [#freejazz] Per data e organico, il `catalogo di Eric Dolphy <https://www.jazzdisco.org/eric-dolphy/catalog/>`__. Per i segnali d'insieme, Michael Cogswell, `Tomorrow Is the Question! The New Music of Ornette Coleman <https://digital.library.unt.edu/ark:/67531/metadc501207/>`__.
+.. [#sharrock] `Biografia di Sonny Sharrock <https://www.encyclopedia.com/education/news-wires-white-papers-and-books/sharrock-sonny>`__ e `discografia <https://www.jazzdisco.org/sonny-sharrock/discography/>`__.
+.. [#tauhid] `Catalogo Van Gelder Studio del 1966 <https://www.jazzdisco.org/van-gelder-studio/catalog-1966/>`__, per data, organico e pubblicazione.
+.. [#blackwoman] `Discografia Vortex <https://www.jazzdisco.org/atlantic-records/catalog-east-west-embryo-vortex-series/>`__, per seduta, musicisti e numero di catalogo.
+.. [#amm] `Matchless Recordings <https://matchlessrecordings.com/music/ammmusic>`__, scheda della ristampa e organico. Per l'anno dell'edizione Elektra, vedi la `scheda discografica AMMMusic <https://en.wikipedia.org/wiki/AMMMusic>`__.
+.. [#rowe] Lampo, `Keith Rowe <https://lampo.org/archive/keith-rowe-2005/>`__, per la chitarra orizzontale, i materiali e il rapporto con la pittura.
+.. [#sme] `Emanem, Karyobin <https://www.emanemdisc.com/E5046.html>`__, ristampa dai nastri originali, con data, musicisti e note del 1968. Per la residenza, `storia dello Spontaneous Music Ensemble <https://en.wikipedia.org/wiki/Spontaneous_Music_Ensemble>`__.
+.. [#fig] `University of the Arts London, fondo Lindsay Cooper <https://archives.arts.ac.uk/Calmview/Record.aspx?id=LMC%2F4%2F2&src=CalmView.Catalog>`__, documenti sul Feminist Improvising Group.
+.. [#bailey] John Fordham, `Derek Bailey <https://writing.upenn.edu/epc/mirrors/tomraworth.com/guardbail.html>`__, necrologio del *Guardian*.
+.. [#incus] `Catalogo Incus <https://www.valeorine.com/reference/incus>`__ e ristampa di `Lot 74 <https://honestjons.com/label/artist/Derek_Bailey/release/Lot_74>`__.
+.. [#frith] `Discografia di Fred Frith <https://www.fredfrith.com/discography>`__ e `No Birds <https://fredfrith.bandcamp.com/track/no-birds>`__. Per Skeleton Crew, `Zeena Parkins <https://zeenaparkins.com/Projects-Bands>`__.
 .. [#takayanagi] `Masayuki Takayanagi <https://en.wikipedia.org/wiki/Masayuki_Takayanagi>`__ (Wikipedia), per la nascita, la ES-175 e il trio New Direction al Nagisa. La stessa voce indica come data della morte sia il 23 maggio sia il 23 giugno 1991.
-.. [#april] Blank Forms, `April is the cruellest month <https://www.blankforms.org/publications/masayuki-takayanagi-new-direction-unit-april-is-the-cruellest-month>`__, per le sedute del 1975, l'organico, il progetto con la ESP-Disk, l'uscita giapponese del 1991, il periodo con Lennie Tristano e le esibizioni *Action Direct*. Wikipedia indica l'etichetta giapponese: Jinya Disc.
-.. [#dancing] `Dancing in Your Head <https://en.wikipedia.org/wiki/Dancing_in_Your_Head>`__ (Wikipedia), per etichetta, anno, organico di Prime Time, origine del tema e *Midnight Sunrise*. La pagina indica come periodo di registrazione dal gennaio 1973 al 28 dicembre 1975, senza il luogo delle sedute di *Theme from a Symphony*.
-.. [#harmolodics] `Harmolodics <https://en.wikipedia.org/wiki/Harmolodics>`__ (Wikipedia).
-.. [#ulmer] `James Blood Ulmer <https://en.wikipedia.org/wiki/James_Blood_Ulmer>`__ (Wikipedia), per la biografia, il lavoro con Coleman, la discografia e la data della morte.
-.. [#odyssey] `Odyssey <https://en.wikipedia.org/wiki/Odyssey_(James_Blood_Ulmer_album)>`__ (Wikipedia), per date, studio, organico e durata dei brani.
-.. [#lastexit] `Last Exit <https://en.wikipedia.org/wiki/Last_Exit_(free_jazz_band)>`__ (Wikipedia), per formazione, anni di attività e primo disco dal vivo.
-.. [#ironpath] `Iron Path <https://en.wikipedia.org/wiki/Iron_Path>`__ (Wikipedia), per studio, etichetta, numero di catalogo, autori, organico e durata dei brani. La pagina non indica la data della registrazione.
+.. [#april] Blank Forms, `April is the cruellest month <https://www.blankforms.org/publications/masayuki-takayanagi-new-direction-unit-april-is-the-cruellest-month>`__, per le sedute del 1975, l'organico, il progetto con la ESP-Disk, l'uscita giapponese del 1991, il periodo con Lennie Tristano e le esibizioni *Action Direct*. Per *mass projection* e *gradual projection*, `Blank Forms, Axis/Another Revolvable Thing <https://www.blankforms.org/publications/masayuki-takayanagi-new-direction-unit-axisanother-revolvable-thing>`__.
+.. [#dancing] Il `catalogo di Ornette Coleman <https://www.jazzdisco.org/ornette-coleman/catalog/>`__ separa la seduta in Marocco dalle variazioni incise a Parigi e data queste ultime al dicembre 1976. `James e Vickery <https://www.stuartgjames.com/uploads/1/7/4/5/17453311/2016vickeryjamesmsa.pdf>`__ riportano dicembre 1975 come ultimo estremo delle date di copertina.
+.. [#harmolodics] Stephen Rush, `Free Jazz, Harmolodics, and Ornette Coleman <https://api.pageplace.de/preview/DT0400.9781317303251_A28762745/preview-9781317303251_A28762745.pdf>`__.
+.. [#ulmer] `JazzProfiles, James Blood Ulmer <https://jazzprofiles.com/profile/james-blood-ulmer/>`__, per la biografia e la discografia.
+.. [#odyssey] `JazzProfiles <https://jazzprofiles.com/profile/james-blood-ulmer/>`__ e `ristampa ORG Music <https://orgmusiclabel.bandcamp.com/album/odyssey>`__.
+.. [#lastexit] `Catalogo di Last Exit <https://www.jazzdisco.org/last-exit/catalog/>`__, per il concerto al New Morning di Parigi e l'edizione Enemy.
+.. [#fmp] `Corbett vs. Dempsey, Wichlinghauser Blues <https://www.corbettvsdempsey.com/records/wichlinghauser-blues/>`__, ristampa di FMP 0150 (1973).
+.. [#ironpath] `Jazz Music Archives, Iron Path <https://www.jazzmusicarchives.com/album/last-exit/iron-path>`__, per studio e crediti dell'edizione Venture.
 
 .. note::
 
    Le incisioni scelte mettono a confronto il gruppo *free* con
    chitarra, l'improvvisazione collettiva senza leader, la chitarra
-   sola e il gruppo elettrico armolodico. Restano fuori, e
-   amplierebbero il quadro, la scena tedesca di Hans Reichel e
-   della FMP, i chitarristi americani dell'improvvisazione degli
+   sola e il gruppo elettrico armolodico. Amplierebbero il quadro
+   i chitarristi americani dell'improvvisazione degli
    anni Ottanta come Eugene Chadbourne, Elliott Sharp e Henry
    Kaiser, la Decoding Society di Ronald Shannon Jackson e
    l'incontro fra Ornette Coleman e Pat Metheny in *Song X*

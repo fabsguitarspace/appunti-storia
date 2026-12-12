@@ -15,6 +15,7 @@ Il volume è in costruzione.
 
 - Nuovo capitolo: *Fuori dalle forme: free jazz e improvvisazione libera* (dalla metà degli anni Sessanta alla fine degli anni Ottanta). Sonny Sharrock da *Tauhid* a *Black Woman*; AMM e la chitarra in orizzontale di Keith Rowe; Derek Bailey, lo Spontaneous Music Ensemble, l'etichetta Incus e l'improvvisazione non idiomatica; Fred Frith e la chitarra preparata; Masayuki Takayanagi a Tokyo; Ornette Coleman, l'armolodia e le due chitarre di Prime Time; James Blood Ulmer; i Last Exit. Dieci ascolti guidati su YouTube e un glossario.
 - Immagini del capitolo: sei da Wikimedia Commons (Keith Rowe, Derek Bailey, Fred Frith, Ornette Coleman, James Blood Ulmer, Peter Brötzmann) e le anteprime dei video degli ascolti.
+- Revisione di *Fuori dalle forme*. Precisati la struttura di *Free Jazz*, l'armolodia e i dati delle incisioni. Aggiornati i dieci ascolti guidati e le fonti, con riferimenti al Feminist Improvising Group e a Hans Reichel.
 
 10 dicembre 2026
 ~~~~~~~~~~~~~~~~
