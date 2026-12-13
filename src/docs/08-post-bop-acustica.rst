@@ -5,53 +5,57 @@ Post-bop, acustica e tradizioni rinnovate
 
 *Dalla fine degli anni Sessanta alla fine degli anni Novanta*
 
-Nel :ref:`capitolo sull'elettricità espansa <capitolo-elettricita>`
-la chitarra cresceva di volume e cambiava suono insieme al rock e al
-*funk*. Nel :ref:`capitolo precedente <capitolo-fuori-dalle-forme>`
-l'improvvisazione libera la toglieva dalle forme e dai ruoli
-consueti. Negli stessi decenni molti chitarristi prendono un'altra
-strada. Restano dentro gli standard, il blues e la forma del brano,
-oppure tornano alla chitarra acustica, al duo e alla chitarra sola. Il
-punto non è tornare indietro. I mezzi della tradizione servono a
-cercare un suono proprio.
+Negli stessi anni in cui la chitarra entrava nei gruppi di
+:ref:`jazz-rock e funk <capitolo-elettricita>` e si trasformava
+nell':ref:`improvvisazione libera <capitolo-fuori-dalle-forme>`,
+continuava a cambiare anche nei piccoli gruppi jazz e nelle
+formazioni acustiche. Un contrabbasso, un pianoforte o una seconda
+chitarra bastavano a ridistribuire i compiti. Jim Hall e Ron Carter
+si passano il sostegno ritmico e armonico. Joe Pass, da solo, fa
+sentire la forma alternando una linea, un basso e pochi accordi.
+Ralph Towner, pure da solo in studio, può far dialogare chitarra e
+pianoforte grazie alla sovraincisione.
 
-Queste strade non formano una scuola. Pat Martino porta le linee
-lunghe del bop dentro i brani di Coltrane. Joe Pass fa della chitarra
-sola un'orchestra in miniatura. Ralph Towner e John Abercrombie
-incidono per la ECM, dove il suono dello studio conta quanto la
-composizione. Egberto Gismonti arriva dal Brasile con chitarre a più
-di sei corde. Paco de Lucía porta il flamenco in un trio con due
-chitarristi che vengono dal jazz. Biréli Lagrène, a tredici anni,
-riprende la musica di Django Reinhardt. Emily Remler incide per
-un'etichetta che punta sul jazz *mainstream*. Bill Frisell attraversa
-tutte le musiche americane. Negli ascolti segui tre cose: quante voci
-regge la chitarra da sola, quanto spazio lascia agli altri strumenti
-e come la registrazione mette in primo piano il suono acustico.
+Il post-bop è una delle strade del capitolo. Si sente nel modo in
+cui il quartetto di John Abercrombie distribuisce lo spazio fra
+chitarra e pianoforte. Le altre passano per il jazz degli standard,
+la musica brasiliana, il flamenco, la tradizione manouche e la
+canzone americana. Anche la distinzione fra elettrico e acustico
+attraversa queste scene. Pass costruisce un intero arrangiamento
+con una chitarra elettrica, mentre il trio di Paco de Lucía, John
+McLaughlin e Al Di Meola mette in primo piano tre attacchi acustici
+diversi. Ascoltando questi dischi, prova a seguire chi tiene il
+tempo, chi rende riconoscibile la forma e che cosa resta udibile
+quando la chitarra lascia una pausa.
 
 Un mestiere che continua
 ------------------------
 
-Negli anni Settanta la *fusion* occupa le classifiche e i grandi
-palchi, ma il jazz dei piccoli gruppi non scompare. Continua nei
-club, nei festival e in alcune etichette che puntano su musicisti già
-affermati e sul repertorio degli standard. Nel 1973 Norman Granz,
-l'impresario dei concerti *Jazz at the Philharmonic*, fonda la
-**Pablo**. All'inizio l'etichetta pubblica soprattutto i musicisti
-che Granz segue come manager: Ella Fitzgerald, Oscar Peterson e Joe
-Pass. [#pablo]_
+Negli anni Settanta la crescita della *fusion* convive con il jazz
+dei piccoli gruppi. Club, festival e case discografiche sostengono
+repertori e formazioni diverse. Nel 1973 Norman Granz, organizzatore
+dei concerti *Jazz at the Philharmonic* e manager di Ella
+Fitzgerald, fonda la **Pablo**. Fra le prime uscite figurano
+Fitzgerald, Oscar Peterson e Joe Pass. La Pablo documenta sia la
+chitarra sola di Pass sia il suo accompagnamento in duo con una
+cantante. [#pablo]_
 
-Nello stesso anno, a Concord, in California, Carl Jefferson fonda la
-**Concord Jazz**. Jefferson era un concessionario di automobili e
-aveva già avviato un festival jazz in città. L'etichetta ne prende il
-nome. [#concord]_ Accanto a queste ci sono la Muse, che pubblica i
-dischi di Pat Martino degli anni Settanta, e la Milestone, che
-pubblica il duo di Jim Hall e Ron Carter.
+Nello stesso anno Carl Jefferson, che aveva già avviato un festival
+jazz a Concord, in California, fonda la **Concord Jazz**. Il
+festival dà visibilità a Emily Remler nel 1978 e l'etichetta
+pubblicherà i suoi primi dischi. La Muse incide Pat Martino e la
+Milestone pubblica Jim Hall con Ron Carter. Anche il jazz legato
+agli standard e al bop passa quindi per più circuiti. [#concord]_
 
-La **ECM**, fondata da Manfred Eicher nel 1969 e già incontrata nel
-capitolo sull'elettricità, segue un'altra strada. Eicher produce di
-persona molte sedute, che si svolgono spesso negli stessi studi, a
-Ludwigsburg e a Oslo, con gli stessi tecnici del suono. Il suono
-dello studio diventa un tratto riconoscibile dell'etichetta. [#ecm]_
+La **ECM**, fondata nel 1969 da Manfred Eicher a Monaco, mette in
+contatto musicisti che lavorano su entrambe le sponde
+dell'Atlantico. Lo studio Bauer di Ludwigsburg ospita le sedute di
+Ralph Towner. Al Talent Studio di Oslo il tecnico Jan Erik
+Kongshaug lavora sia con il quartetto di John Abercrombie sia con il
+duo brasiliano di Egberto Gismonti e Naná Vasconcelos. Nello stesso
+catalogo si trovano dunque modi molto diversi di usare la chitarra,
+con alcune sale e figure di produzione in comune. [#ecm]_ [#danca]_
+[#arcade]_
 
 Pat Martino: la linea lunga
 ---------------------------
@@ -66,10 +70,10 @@ e Jimmy Smith, l'ambiente che hai incontrato nel
 :ref:`capitolo sulle modernità plurali <capitolo-modernita>`. [#martino]_
 
 Alla fine degli anni Sessanta Martino incide da leader per la
-Prestige: *El Hombre* e *Strings!* escono nel 1967. Negli anni
-Settanta passa alla Muse. Il 7 ottobre 1974 registra *Consciousness*
+Prestige. *El Hombre* e *Strings!* risalgono a sedute del 1967.
+Negli anni Settanta passa alla Muse. Il 7 ottobre 1974 registra *Consciousness*
 a New York, nel Generation Sound Studio. Con lui ci sono Eddie Green
-al piano elettrico, Tyrone Brown al basso elettrico e Sherman
+al piano elettrico, Tyrone Brown al basso e Sherman
 Ferguson alla batteria. Il disco si apre con
 :ref:`Impressions <ascolto-impressions>` di John Coltrane: un brano
 modale costruito su due sole aree armoniche, che lascia al solista
@@ -83,20 +87,22 @@ il compito di costruire la tensione con la linea. [#consciousness]_
    <https://creativecommons.org/licenses/by/2.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Pat_Martino.jpg>`__.
 
-Il fraseggio di Martino è fatto di crome continue, spesso senza
-pause per molte battute. Le linee usano note cromatiche di passaggio
-e tornano in modo regolare sugli stessi punti d'arrivo. Martino ha
-spiegato il proprio modo di pensare la tastiera partendo dagli
-intervalli di terza maggiore e minore. Ha anche precisato che le
-regole sono venute dopo: si fidava soprattutto del proprio istinto
-melodico. [#martino]_
+In *Impressions* la forma torna a ogni chorus, con sedici battute
+nella prima area modale, otto un semitono sopra e otto di nuovo
+nella prima. Martino può prolungare una frase attraverso un
+confine armonico oppure interromperla nel mezzo di una sezione.
+Con così pochi cambi, la direzione della linea dipende molto
+dall'accento, dalle note di passaggio e dai punti d'arrivo. Nel
+parlare della propria tecnica Martino descrive anche le simmetrie
+della tastiera per terze maggiori e minori. L'incisione lascia
+sentire il risultato musicale di quelle scelte. [#martino]_
+[#consciousness]_
 
-Nel 1980 un'emorragia cerebrale rende necessaria un'operazione.
-Dopo l'intervento Martino non ricorda più la propria carriera né come
-si suona la chitarra. Deve imparare tutto di nuovo. Nel 1987 torna a incidere con un disco
-dal titolo eloquente, *The Return*, per la Muse. Nel 2004 i lettori
-di *Down Beat* lo votano chitarrista dell'anno. Smette di suonare in
-pubblico nel 2018 e muore il 1° novembre 2021. [#martino]_
+Nel 1980 Martino subisce un intervento al cervello che gli causa
+una grave perdita di memoria. Nella ripresa si serve anche delle
+proprie registrazioni. Torna a incidere con *The Return*, pubblicato
+dalla Muse nel 1987, e continua a suonare in pubblico fino al
+2018. [#martino]_
 
 .. tip::
 
@@ -111,10 +117,9 @@ Jim Hall e Ron Carter: il duo
 
 Nel :ref:`capitolo sulle modernità plurali <capitolo-modernita>`
 Jim Hall suonava nel trio di Jimmy Giuffre e nel quartetto di Sonny
-Rollins, sempre attento all'equilibrio del gruppo. Negli anni
-Settanta lo stesso equilibrio si sente in una formazione ancora più
-piccola: il duo con il contrabbassista **Ron Carter**, che aveva
-suonato nel quintetto di Miles Davis degli anni Sessanta.
+Rollins. Negli anni Settanta lo si ritrova in duo con il
+contrabbassista **Ron Carter**, che aveva suonato nel secondo
+quintetto di Miles Davis.
 
 Il 4 agosto 1972 Hall e Carter suonano al Playboy Club di New York.
 Dal concerto nasce il disco *Alone Together*, pubblicato nel 1973
@@ -123,13 +128,13 @@ standard come :ref:`Alone Together <ascolto-alone-together>`,
 *I'll Remember April*, *Autumn Leaves* e *Prelude to a Kiss*.
 [#hallcarter]_
 
-In un duo senza batteria nessuno tiene il tempo per gli altri.
-Il contrabbasso può camminare in semiminime, come in un quartetto,
-ma può anche fermarsi, rispondere a una frase o suonare una
-controlinea. La chitarra deve decidere in ogni momento se
-accompagnare con gli accordi, suonare una linea o lasciare spazio.
-Nel duo con Carter, Hall passa spesso da un ruolo all'altro nel giro
-di poche battute.
+In questo duo il contrabbasso può camminare in semiminime,
+accennare la fondamentale o rispondere alla chitarra con una
+propria linea. Hall può allora lasciare risuonare un accordo,
+tenere la pulsazione con attacchi brevi o passare alla melodia.
+Il tempo si sente sia negli attacchi sia nelle pause. Quando uno
+dei due lascia una frase in sospeso, l'altro può riprenderne il ritmo
+o riportare in primo piano la pulsazione.
 
 .. figure:: immagini/capitolo-08/hall-2010.jpg
    :width: 60%
@@ -174,11 +179,12 @@ tutti standard, per chitarra sola. [#pass]_ [#virtuoso]_
 Pass suona da solo una chitarra elettrica con la cassa. Nello
 stesso brano alterna, e a volte sovrappone, tre
 funzioni: la nota grave che fa da basso, gli accordi e la melodia.
-Chi ascolta ha l'impressione di sentire più strumenti. In
-:ref:`Cherokee <ascolto-cherokee>`, un brano che i musicisti del
-bebop usavano come banco di prova per la velocità, il tempo veloce
-rende questo lavoro ancora più evidente. *Virtuoso* diventa uno dei
-dischi più venduti del catalogo Pablo. [#virtuoso]_
+Le funzioni si distinguono anche quando si alternano in poche
+battute. In :ref:`Cherokee <ascolto-cherokee>`, brano di Ray Noble
+con un ponte che attraversa più tonalità, bastano pochi bassi o
+accordi per orientare l'ascolto. Quando Pass passa a una linea di
+note singole, prova a seguire la forma a partire da ciò che ha
+appena suonato. [#virtuoso]_
 
 .. figure:: immagini/capitolo-08/pass-fitzgerald-1974.jpg
    :width: 50%
@@ -191,11 +197,13 @@ dischi più venduti del catalogo Pablo. [#virtuoso]_
 
 Per la Pablo Pass suona anche in trio con Oscar Peterson e
 Niels-Henning Ørsted Pedersen: *The Trio* vince il Grammy nel 1975.
-Con Ella Fitzgerald incide sei dischi in duo, da *Take Love Easy*
-(1973) a *Easy Living* (1986). Accompagnare una voce da solo richiede
-le stesse capacità di *Virtuoso*: un basso che tiene la forma e
-accordi che lasciano spazio al canto. Pass si ammala nel 1992 e muore
-il 23 maggio 1994. [#pass]_
+Con Ella Fitzgerald incide sei dischi in duo, da *Take Love Easy*,
+inciso nel 1973, a *Easy Living*, inciso nel 1986. Nel duo Fitzgerald decide
+come articolare il testo, dove prendere fiato e quanto ritardare
+un attacco. La chitarra può tenere il tempo sotto il canto oppure
+rispondere nello spazio fra due versi. In *Virtuoso* Pass gestisce
+anche la voce melodica. Il confronto fa sentire quanto cambia
+l'accompagnamento quando la melodia è affidata a un'altra persona. [#pass]_
 
 .. tip::
 
@@ -237,18 +245,17 @@ repertorio degli Oregon. [#towner]_ [#oregon]_
 Nello stesso periodo Towner comincia a incidere per la ECM. Il 4 e
 il 5 aprile 1973 registra *Diary* allo studio Bauer di Ludwigsburg,
 in Germania. È il suo primo disco da solo. Suona la chitarra a dodici
-corde, la chitarra classica, il pianoforte e i gong. Nella maggior
-parte degli otto brani usa la sovraincisione e suona in duo con se
-stesso, chitarra e pianoforte. In :ref:`Icarus <ascolto-icarus>`
-torna la composizione dei tempi del Winter Consort. Il disco esce nel
-1974. [#towner]_ [#diary]_
+corde, la chitarra classica, il pianoforte e i gong. In più brani
+la sovraincisione gli permette di far convivere parti di chitarra
+e pianoforte. In :ref:`Icarus <ascolto-icarus>` riprende una
+composizione dei tempi del Winter Consort. La ECM data l'uscita
+del disco al 1974. [#towner]_ [#diary]_
 
 La **chitarra a dodici corde** ha sei coppie di corde. Nelle quattro
 coppie più gravi una corda è accordata un'ottava sopra l'altra, nelle
-due più acute le corde sono all'unisono. Ogni nota suona quindi più
-piena e più ricca di armonici, e un accordo arpeggiato risuona a
-lungo. Il suono è tipico del *folk*, ma Towner lo usa su accordi e
-linee che vengono dal jazz. [#towner]_
+due più acute le corde sono all'unisono. Le corde all'ottava fanno sentire un secondo registro a ogni
+attacco. Quando le note di un arpeggio si sovrappongono, la
+risonanza contribuisce alla trama del brano. [#towner]_
 
 Towner evita i volumi alti e preferisce piccoli gruppi di strumenti
 acustici, dove contano la dinamica e l'ascolto reciproco. A volte
@@ -272,13 +279,12 @@ Benson e Pat Martino. Dopo gli anni del *jazz-rock* con i Dreams e
 con Billy Cobham, cerca un gruppo più vicino al jazz. [#abercrombie]_
 
 Nel 1975 forma con Dave Holland al contrabbasso e Jack DeJohnette
-alla batteria il trio **Gateway**. I tre firmano i brani e
-improvvisano con grande libertà. Poi Abercrombie torna a una
-formazione più tradizionale: un quartetto con Richie Beirach al
-pianoforte, George Mraz al contrabbasso e Peter Donald alla
-batteria. Con loro incide per la ECM *Arcade* e
-*Abercrombie Quartet* (1979) e *M* (1981). Per Abercrombie è la
-prima occasione di scrivere con continuità per lo stesso gruppo.
+alla batteria il trio **Gateway**. Il repertorio comprende composizioni dei membri del trio. In parallelo
+Abercrombie lavora con il pianista Richie Beirach, il
+contrabbassista George Mraz e il batterista Peter Donald. La ECM
+pubblica *Arcade* nel 1979, *Abercrombie Quartet* nel 1980 e *M*
+nel 1981. Con la stessa formazione Abercrombie può tornare in studio
+con nuovo materiale e sviluppare il dialogo fra chitarra e piano.
 [#abercrombie]_
 
 .. figure:: immagini/capitolo-08/abercrombie-dejohnette-1976.jpg
@@ -291,22 +297,24 @@ prima occasione di scrivere con continuità per lo stesso gruppo.
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:John_Abercrombie_%26_Jack_De_Johnette_(422738417).jpg>`__.
 
 *Arcade* è inciso nel dicembre 1978 al Talent Studio di Oslo, con il
-tecnico del suono Jan Erik Kongshaug. Nel brano che dà il titolo al
-disco, :ref:`Arcade <ascolto-arcade>`, il quartetto ha la forma
-classica del post-bop: pianoforte, contrabbasso e batteria, con la
-chitarra come voce solista. Un recensore del *Globe and Mail* notava
-nel suono di Abercrombie un modo particolare di spegnersi e un
-fraseggio ritmicamente mobile. Nel disco Abercrombie suona anche il
-mandolino elettrico. [#arcade]_
+tecnico del suono Jan Erik Kongshaug. In :ref:`Arcade
+<ascolto-arcade>` la chitarra e il pianoforte possono entrambi
+accompagnare, articolare il tema o intervenire di risposta.
+Ascoltare Beirach durante l'assolo aiuta a capire se la frase di
+Abercrombie poggia su un accordo già presente oppure trova spazio
+fra due interventi del piano. [#arcade]_
 
-Con il nome **post-bop** si indica di solito il jazz che, dalla metà
-degli anni Sessanta, riprende la forma del bop ma con armonie più
-aperte, brani originali e un'interazione più libera fra solista e
-gruppo. Il quintetto di Miles Davis con Wayne Shorter, Herbie
-Hancock, Ron Carter e Tony Williams è il riferimento più citato.
-Gateway e il quartetto di *Arcade* mostrano due modi di applicarlo
-alla chitarra: in trio senza pianoforte, oppure accanto a un
-pianista.
+**Post-bop** è un termine retrospettivo. Indica qui il jazz dei
+piccoli gruppi che dalla metà degli anni Sessanta amplia le forme
+e l'armonia del bop, anche attraverso scrittura modale, sezioni
+dalla durata variabile e maggiore libertà nella sezione ritmica.
+Il secondo quintetto di Miles Davis è un riferimento per questo
+modo di suonare. Il trio Gateway e il quartetto di *Arcade*
+offrono due modi di ascoltarlo dalla chitarra. Con Holland e
+DeJohnette la chitarra assume la maggior parte degli interventi
+accordali. Con Beirach, l'armonia può risultare da ciò che
+chitarra e piano scelgono di suonare o di lasciare in sospeso.
+[#postbop]_
 
 Il Brasile e le corde in più
 ----------------------------
@@ -338,8 +346,9 @@ ascolta ha l'impressione di sentire più chitarristi. [#gismonti]_
 Nel novembre 1976 Gismonti incide al Talent Studio di Oslo il suo
 primo disco per la ECM, *Dança das Cabeças*, in duo con il
 percussionista **Naná Vasconcelos**. Gismonti suona la chitarra a
-otto corde, il pianoforte e i flauti di legno; Vasconcelos le
-percussioni, il berimbau, la voce e il proprio corpo. Le due facciate
+otto corde, il pianoforte e i flauti di legno e usa anche la voce.
+Vasconcelos suona le percussioni e il berimbau e usa il corpo e la
+voce come fonti sonore. Le due facciate
 dell'LP sono due lunghe suite senza interruzioni, in cui temi
 diversi si susseguono. Il disco esce nel marzo 1977 e vince in
 Germania il premio dei critici discografici come album dell'anno.
@@ -352,14 +361,29 @@ Cherry e Collin Walcott, il percussionista degli Oregon, il trio
 Codona, e più avanti suona con il Pat Metheny Group. Le reti della
 ECM collegano musicisti di paesi molto diversi. [#vasconcelos]_
 
-Nel 1978 Gismonti fonda una sua etichetta, la Carmo, che collabora
-con la ECM. Nel 1980 incide *Mágico* in trio con il contrabbassista
-Charlie Haden e il sassofonista Jan Garbarek. [#gismonti]_ In
-Brasile, intanto, **Toninho Horta**, nato a Belo Horizonte nel 1948,
-suona nei dischi di Milton Nascimento e del *Clube da Esquina*. Il
-suo primo disco da solo, *Terra dos Pássaros*, esce nel 1980. Più
-tardi lavorerà anche con Pat Metheny e con Philip Catherine.
+Nel giugno 1979 Gismonti torna al Talent Studio per *Mágico*, con
+Charlie Haden al contrabbasso e Jan Garbarek ai sassofoni. Il disco
+esce nel 1980. L'organico cambia il peso del registro grave:
+quando Gismonti suona la chitarra, può appoggiarsi a un
+contrabbasso. Nel duo con Vasconcelos parte di quel registro è
+affidata alle corde aggiunte. [#magico]_
+
+A Belo Horizonte **Toninho Horta** sviluppa un'altra strada. Nei
+dischi di Milton Nascimento e nell'ambiente del *Clube da Esquina*
+la chitarra partecipa alla scrittura della canzone. Nel suo *Terra
+dos Pássaros* (1980), prova a seguire in *Beijo Partido* la nota
+più acuta degli accordi sotto la parte cantata. È un modo di
+sentire insieme il movimento delle voci e il cambio di accordo.
 [#horta]_
+
+Negli anni Ottanta la musica brasiliana circola anche nei club
+della baia di San Francisco. La chitarrista **Joyce Cooling** e il
+tastierista Jay Wagner producono e arrangiano *Cameo*, dove
+alternano composizioni proprie e *Ve* del brasiliano Antonio
+Adolfo. In quel brano Cooling suona e canta con Helio Garcia al
+basso e Rubens Moura alla batteria. Il disco aggiunge alla
+circolazione internazionale del periodo una storia di collaborazioni
+locali, fra canzone brasiliana, jazz e musica da ballo. [#cooling]_
 
 Europa: Philip Catherine e il duo acustico
 ------------------------------------------
@@ -381,8 +405,10 @@ Mick Goodrick e con il teorico George Russell. [#catherine]_
 
 Nel 1976 Catherine forma un duo con **Larry Coryell**, il
 chitarrista del quartetto di Gary Burton che hai incontrato nel
-capitolo sull'elettricità. I due incidono e suonano in tournée con
-chitarre acustiche. Lo stesso anno Catherine sostituisce Jan
+capitolo sull'elettricità. In *Twin House* (1977), le due chitarre
+acustiche si dividono melodia e accompagnamento. Chi sostiene la
+pulsazione per alcune battute può assumere la parte solista alla
+frase successiva. Lo stesso anno Catherine sostituisce Jan
 Akkerman nel gruppo olandese Focus. Nel 1977 incide con Charles
 Mingus, che lo chiama «Young Django». Più avanti suona in trio con
 Chet Baker e accompagna Stéphane Grappelli. [#catherine]_
@@ -415,14 +441,15 @@ corde. Nel 1977 de Lucía suona in *Mediterranean Sundance*, nel
 disco *Elegant Gypsy* di **Al Di Meola**, che veniva da Return to
 Forever. [#delucia]_
 
-Nel 1979 de Lucía, John McLaughlin e Larry Coryell formano un trio
-di chitarre acustiche e suonano in tournée in Europa. Per de Lucía è
-un incontro difficile: non ha studiato armonia e deve seguire due
-improvvisatori che vengono dal jazz. Ha raccontato di aver imparato
-lui da loro, non il contrario. Il 5 dicembre 1980, al Warfield
-Theatre di San Francisco, il trio è formato da de Lucía, McLaughlin
-e Di Meola. Il concerto diventa il disco *Friday Night in San
-Francisco*, pubblicato dalla Columbia nel 1981. [#delucia]_ [#friday]_
+Nel 1979 de Lucía suona in trio con John McLaughlin e Larry
+Coryell. Per un chitarrista flamenco, l'incontro con improvvisatori
+abituati alle successioni armoniche del jazz comporta un
+apprendimento specifico, che de Lucía ricordò nelle interviste.
+Il 5 dicembre 1980 al Warfield Theatre di San Francisco il trio è
+formato da de Lucía, McLaughlin e Di Meola. Dalla serata viene
+gran parte di *Friday Night in San Francisco*, pubblicato dalla
+Columbia nel 1981. *Guardian Angel*, che chiude il disco, è inciso
+in studio. [#delucia]_ [#friday]_
 
 .. figure:: immagini/capitolo-08/de-lucia-1982.jpg
    :width: 50%
@@ -433,15 +460,16 @@ Francisco*, pubblicato dalla Columbia nel 1981. [#delucia]_ [#friday]_
    <https://creativecommons.org/licenses/by-sa/2.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Paco_de_lucia_2007.jpg>`__.
 
-Le tre chitarre sono diverse. Di Meola suona una chitarra acustica
-con corde di metallo, McLaughlin una chitarra con corde di nylon ma
-con il plettro, de Lucía la chitarra spagnola con le dita. In
-:ref:`Fantasia Suite <ascolto-fantasia-suite>`, composta da Di Meola,
-suonano tutti e tre, e il pubblico reagisce ad alta voce ai passaggi
-più veloci. *Friday Night
-in San Francisco* diventa uno dei dischi di chitarra acustica dal vivo
-più venduti e fa conoscere il flamenco a molti ascoltatori del jazz e
-del rock. Nel 1983 il trio incide in studio *Passion, Grace & Fire*.
+In *Frevo Rasgado*, un brano di Egberto Gismonti, suonano
+McLaughlin e de Lucía. Lo stesso disco mette quindi in relazione
+il flamenco e il jazz anche attraverso una composizione
+brasiliana. Di Meola suona con corde di metallo e plettro,
+McLaughlin con corde di nylon e plettro, de Lucía con corde di
+nylon e dita. In
+:ref:`Fantasia Suite <ascolto-fantasia-suite>` suonano tutti e tre.
+La disposizione stereo aiuta a distinguerli. Anche l'articolazione
+cambia quando un musicista riprende una frase dell'altro.
+Nel 1983 il trio incide in studio *Passion, Grace & Fire*.
 [#friday]_ [#delucia]_
 
 Nello stesso periodo de Lucía forma un sestetto con i fratelli Pepe
@@ -466,14 +494,19 @@ Alsazia, in una famiglia rom. Il padre e il nonno suonano la
 chitarra. Comincia a quattro o cinque anni, e a sette improvvisa già
 nello stile di Django Reinhardt, che il padre ammirava. [#lagrene]_
 
-Nel 1980, a tredici anni, incide il suo primo disco, *Routes to
-Django*, pubblicato dall'etichetta tedesca Jazzpoint. Con lui suonano
+Il 29 e 30 maggio 1980, a tredici anni, registra il suo primo
+disco al Krokodil di Kirchheim unter Teck, in Germania. L'LP
+Jazzpoint porta il titolo *Routes to Django: Live at the
+Krokodil*. Con lui suonano
 il contrabbassista Jan Jankeje, che produce il disco, e due chitarre
 ritmiche, Gaiti Lagrène e Tschirglo Loeffler. In
 :ref:`My Melancholy Baby <ascolto-melancholy-baby>` si aggiunge il
 violino di Schmido Kling. È la formazione del Quintette du Hot Club
 de France: chitarra solista, chitarre d'accompagnamento,
-contrabbasso e violino, senza batteria. [#routes]_
+contrabbasso e violino, senza batteria. La *pompe*, con accordi
+brevi e regolari delle chitarre ritmiche, rende percepibile il
+quarto anche quando il solista lo scavalca con la frase.
+[#routes]_
 
 .. figure:: immagini/capitolo-08/lagrene-2015.jpg
    :width: 60%
@@ -492,13 +525,12 @@ Negli anni Novanta il trio accompagna Grappelli in tournée.
 [#rosenberg]_ La tradizione si trasmette in famiglia e nelle comunità,
 a orecchio, come una lingua viva.
 
-Lagrène però non resta dentro quella tradizione. Negli anni Ottanta
-suona in tournée con Di Meola, de Lucía e McLaughlin, poi con Larry
-Coryell e Philip Catherine, e suona con il bassista Jaco Pastorius,
-passando anche alla chitarra elettrica e alla *fusion*. Torna alla
-musica di Django nei primi anni Duemila, con il Gipsy Project. Il suo percorso mostra che una
-tradizione può essere un punto di partenza e un luogo in cui
-tornare. [#lagrene]_
+Negli anni Ottanta Lagrène suona anche la chitarra elettrica e
+lavora con il bassista Jaco Pastorius. Nei primi anni Duemila
+riunisce altri musicisti attorno al Gipsy Project e riprende quel
+repertorio. La chitarra ritmica dei primi dischi e il basso
+elettrico di Pastorius gli offrono due modi diversi di
+articolare una frase nel gruppo. [#lagrene]_
 
 Emily Remler e il jazz *mainstream*
 -----------------------------------
@@ -511,9 +543,9 @@ Joe Pass. Montgomery diventa il suo modello: studia a lungo il
 pollice e le ottave. [#remler]_
 
 Dopo Berklee si stabilisce a New Orleans e suona nei club di blues e
-di jazz. Nel 1978 Herb Ellis la presenta al Concord Jazz Festival
-come «la nuova superstar della chitarra». La Concord Jazz le offre
-un contratto. Nell'aprile 1981 incide il suo primo disco da leader,
+di jazz. Nel 1978 Herb Ellis la invita al Concord Jazz Festival per
+la serata *Guitar Explosion*. In seguito Remler firma con la
+Concord Jazz. Nell'aprile 1981 incide il suo primo disco da leader,
 *Firefly*, ai Coast Recorders di San Francisco, con Hank Jones al
 pianoforte, Bob Maize al contrabbasso e Jake Hanna alla batteria.
 [#remler]_ [#firefly]_
@@ -527,30 +559,22 @@ pianoforte, Bob Maize al contrabbasso e Jake Hanna alla batteria.
    3.0 <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Emily_Remler.jpg>`__.
 
-Il disco alterna standard del bop e dell'*hard bop*, come *Strollin'*
-di Horace Silver e *Movin' Along* di Montgomery, a due brani di
-Remler, fra cui :ref:`The Firefly <ascolto-firefly>`. Le note di
-copertina ricordano che non ci furono prove: Remler scrisse gli
-arrangiamenti e il gruppo li suonò in studio. *Firefly* esce negli
-anni in cui i giovani musicisti chiamati *young lions*, come Wynton
-Marsalis, riprendono il linguaggio del jazz acustico precedente alla
-*fusion*. [#firefly]_
+Il programma di *Firefly* comprende *Strollin'* di Horace
+Silver, *Movin' Along* di Montgomery e *Look to the Sky* di
+Antônio Carlos Jobim. Accanto a questi brani ci sono due
+composizioni di Remler, fra cui :ref:`The Firefly <ascolto-firefly>`.
+Remler firma gli arrangiamenti. Qui *mainstream* descrive un terreno
+comune, fatto di swing, blues e forme condivise, su cui Remler può
+portare musica propria e farla suonare con una sezione ritmica
+esperta. [#firefly]_
 
-Negli anni seguenti Remler incide altri dischi per la Concord, fra cui
-*Take Two* e *Catwalk*, e un disco in duo con Larry Coryell,
-*Together*. Suona per alcuni anni con Astrud Gilberto. Nel 1985 i
-lettori di *Down Beat* la votano chitarrista dell'anno nel
-sondaggio internazionale, e suona al festival della chitarra alla
-Carnegie Hall. Remler parlava apertamente della propria posizione di
-donna nella musica, ma aggiungeva che a contare è la musica.
-Voleva essere ricordata per le composizioni e per la chitarra. Muore in Australia, durante una tournée, il
-4 maggio 1990, a trentadue anni. [#remler]_
-
-Nel :ref:`capitolo sull'elettricità <capitolo-elettricita>`
-hai incontrato Monnette Sudler a Filadelfia e a New York. Le fonti consultate per questo capitolo
-documentano poche altre chitarriste con incisioni da leader prima
-degli anni Novanta: la loro scarsa presenza è essa stessa un dato
-storico, non un vuoto da riempire con supposizioni.
+Nei successivi *Transitions* e *Catwalk* scrive ancora per piccoli
+gruppi con il trombettista John D'Earth, il contrabbassista Eddie
+Gómez e il batterista Bob Moses. Incide *Together* in duo con
+Larry Coryell e accompagna la cantante brasiliana Astrud Gilberto. La composizione,
+il duo e il lavoro con una voce occupano dunque posti diversi
+nella stessa carriera. Remler muore il 4 maggio 1990 durante una
+tournée in Australia, a trentadue anni. [#remler]_
 
 Bill Frisell: le musiche americane
 ----------------------------------
@@ -560,12 +584,13 @@ Denver, in Colorado. Da ragazzo studia il clarinetto, poi passa alla
 chitarra. All'università del Colorado settentrionale frequenta un
 corso di Johnny Smith, il chitarrista di *Moonlight in Vermont*
 incontrato nel :ref:`capitolo sul bebop <capitolo-bebop>`. Al
-Berklee College of Music studia con Jim Hall e Michael Gibbs.
+Berklee College of Music studia con Michael Gibbs. Nel 1972
+prende lezioni con Jim Hall a New York, dove ascolta anche Hall
+in duo con Ron Carter.
 [#frisell]_
 
-Nel 1982 Pat Metheny non può partecipare a una seduta del batterista
-Paul Motian e suggerisce Frisell al suo posto. Nasce così *Psalm*,
-per la ECM. Negli anni Ottanta Frisell diventa uno dei chitarristi
+Nel dicembre 1981 Frisell incide *Psalm* con il batterista
+Paul Motian per la ECM. Il disco esce nel 1982. Negli anni Ottanta Frisell diventa uno dei chitarristi
 più presenti nel catalogo dell'etichetta. Il suo primo disco da
 leader, *In Line* (1983), alterna la chitarra sola e i duo con il
 contrabbassista Arild Andersen. Suona nel trio di Motian con il
@@ -582,8 +607,8 @@ John Zorn e il gruppo Naked City. [#frisell]_
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Bill_frisell_05N2394.jpg>`__.
 
 Nel 1988 Frisell si trasferisce a Seattle. Nel marzo 1992 incide a
-New York, negli RPM Studios, *Have a Little Faith*, per la Elektra
-Nonesuch, prodotto da Wayne Horvitz. Con lui suonano Don Byron al
+New York, negli RPM Studios, *Have a Little Faith*. Prodotto da
+Wayne Horvitz, il disco esce per Nonesuch nel febbraio 1993. Con lui suonano Don Byron al
 clarinetto e al clarinetto basso, Guy Klucevsek alla fisarmonica,
 Kermit Driscoll al basso e Joey Baron alla batteria. Il programma
 attraversa due secoli di musica americana: il balletto *Billy the
@@ -592,46 +617,39 @@ Stephen Foster, Sonny Rollins, Muddy Waters, Bob Dylan, Madonna e la
 canzone di John Hiatt che dà il titolo al disco,
 :ref:`Have a Little Faith in Me <ascolto-little-faith>`. [#faith]_
 
-Frisell non cambia stile da un brano all'altro. Applica lo stesso
-suono, le stesse note lunghe e la stessa attenzione al timbro a
-musiche che di solito stanno in scaffali diversi. È una risposta
-diversa da quella di Lagrène alla domanda su che cosa sia una
-tradizione. Per Frisell la tradizione del jazz comprende anche il
-*country*, il *folk* e la canzone, che entrano in modo sempre più
-evidente nei suoi dischi degli anni seguenti. [#frisell]_
+Gli arrangiamenti, tutti firmati da Frisell, trattano il materiale
+in modi diversi. Nella canzone di Hiatt la melodia si riconosce
+anche quando cambiano la durata delle note e lo spazio fra una
+frase e l'altra. La fisarmonica e il clarinetto allargano il suono
+tenuto attorno alla chitarra. In *Nashville* (1997) Frisell porta
+in primo piano altri strumenti, fra cui mandolino, banjo e dobro,
+e prosegue il dialogo con la musica di tradizione americana.
+[#faith]_ [#nashville]_
 
 Strumenti e suono
 -----------------
 
-In questo capitolo la chitarra cambia meno come tecnologia e più
-come scelta di strumento. Accanto alla chitarra elettrica con la
-cassa, che resta lo strumento del jazz *mainstream*, compaiono molti
-strumenti diversi.
-
-- **La chitarra elettrica con la cassa, suonata da sola.** Pass,
-  Martino e Remler usano strumenti simili a quelli dei capitoli
-  precedenti. Cambia il ruolo: nella chitarra sola di Pass lo
-  strumento deve reggere basso, accordi e melodia.
-- **La dodici corde.** Towner la porta dal *folk* al jazz. Le corde
-  doppie danno a ogni nota una risonanza più ampia.
-- **La chitarra classica e il nylon.** Towner, de Lucía e McLaughlin
-  usano corde di nylon, con le dita o con il plettro. L'attacco è più
-  morbido e il suono più breve rispetto alle corde di metallo.
-- **Le corde in più.** Gismonti suona chitarre con più di sei
-  corde. Negli stessi anni **Lenny Breau**, cresciuto in Canada, che
-  viene dal
-  *country* di Chet Atkins, usa una chitarra a sette corde e tecniche
-  con le dita poco comuni nel jazz. **Howard Alden** incide per la
-  Concord con George Van Eps, pioniere della sette corde nel
-  jazz. [#canada]_ [#alden]_
-- **Lo studio come strumento.** Alla ECM la sovraincisione permette a
-  Towner di suonare in duo con se stesso. Il riverbero e la cura del
-  tecnico del suono, come Jan Erik Kongshaug a Oslo, fanno parte del
-  risultato.
-- **La chitarra manouche.** Nella tradizione di Django si suonano
-  chitarre acustiche come quella del :ref:`capitolo sullo swing
-  <capitolo-swing>`, con un attacco secco e brillante che si fa
-  sentire senza amplificazione.
+- **La durata di una nota.** Il suono amplificato di Pass e
+  Frisell e le corde accoppiate di Towner hanno risonanze diverse. In ascolto, segui la coda di una
+  nota mentre entra la successiva: il modo in cui si sovrappongono
+  cambia quanto spazio resta per le altre parti.
+- **Corde gravi e corde acute aggiunte.** La dodici corde raddoppia
+  le sei corde abituali. Le chitarre di Gismonti estendono invece
+  la gamma di note disponibili. Nella sette corde George Van Eps
+  aggiunge una corda grave, mentre Lenny Breau, cresciuto in
+  Canada, ne adotta una acuta. La corda in più può ampliare il
+  basso oppure aprire un registro sopra la melodia. [#canada]_
+  [#alden]_
+- **L'attacco nelle acustiche.** Nella chitarra manouche, nella
+  flamenca e nell'acustica con corde d'acciaio si sentono attacchi
+  diversi. Contano insieme il materiale delle corde, la costruzione
+  della chitarra e il modo di pizzicarle. In *Fantasia Suite* il
+  plettro di McLaughlin sulle corde di nylon è un termine di
+  paragone per le dita di de Lucía.
+- **La sovraincisione.** In *Diary* Towner registra più parti
+  in momenti diversi. Il confronto con il duo Hall–Carter fa
+  sentire la differenza fra progettare due parti in studio e
+  scambiarle in tempo reale sul palco.
 
 Gli anni Novanta: continuità e nuove carriere
 ----------------------------------------------
@@ -641,42 +659,40 @@ chitarristico legato alla tradizione trova nuovi interpreti.
 **Russell Malone**, nato ad Albany, in Georgia, nel 1963, suona dal
 1988 con l'organista Jimmy Smith, poi con Harry Connick Jr. Dal 1995
 è il chitarrista del trio di Diana Krall. **Mark Whitfield**, nato
-nel 1966, lavora con gli organisti Jack McDuff e Jimmy Smith. Le loro
-carriere ripercorrono la strada degli organ trio che Martino aveva
-seguito trent'anni prima. [#malone]_
+nel 1966, lavora con Jack McDuff e Jimmy Smith e pubblica *The
+Marksman* nel 1990. L'esperienza con gli organisti li collega ai
+piccoli gruppi in cui si era formato Martino. Con Krall, Malone
+deve lasciare spazio al pianoforte e al canto, che possono
+provenire dalla stessa musicista. [#malone]_
 
 In Canada **Ed Bickert** lavora soprattutto a Toronto. Dalla metà
 degli anni Settanta la sua reputazione cresce anche fuori dal paese,
-grazie ai dischi da leader e alle tournée con il sassofonista Paul
-Desmond e la cantante Rosemary Clooney. **Lenny Breau**, che ha
-incrociato *country*, jazz, musica classica e flamenco, muore nel
-1984. [#canada]_ Pat Martino, dopo *The Return*, torna a incidere con
-regolarità. [#martino]_
-
-Molti di questi musicisti si sono formati in scuole come il Berklee
-College of Music: Abercrombie, Remler, Frisell, Catherine. Nel
-capitolo successivo il ruolo delle scuole, dei festival e delle
-etichette diventa ancora più importante.
+grazie anche al lavoro con il sassofonista Paul Desmond e con la
+cantante Rosemary Clooney. Un esempio è *Pure Desmond* (1975),
+un quartetto senza pianoforte. Bickert accompagna con accordi
+di poche note e usa una Telecaster a corpo pieno. [#canada]_
 
 Ascolti guidati
 ---------------
 
-Puoi partire da tre confronti e poi seguire le incisioni in ordine
-cronologico.
+Gli ascolti seguono le date di incisione. Per un primo passaggio
+puoi cominciare da questi tre confronti.
 
-- Confronta :ref:`Cherokee <ascolto-cherokee>` e
-  :ref:`Icarus <ascolto-icarus>`, incisi a pochi mesi di distanza.
-  Pass suona da solo; in *Diary* Towner usa anche la
-  sovraincisione. In entrambi cerca chi tiene il basso e chi la
-  melodia, e prova a capire quanti strumenti senti.
-- Ascolta di seguito :ref:`Alone Together <ascolto-alone-together>`
-  e :ref:`Arcade <ascolto-arcade>`. Nel duo la chitarra deve anche
-  accompagnare; nel quartetto può lasciare gli accordi al pianoforte.
-  Nota quanto spesso la chitarra suona accordi in ciascun brano.
-- Confronta :ref:`My Melancholy Baby <ascolto-melancholy-baby>` e
-  :ref:`Fantasia Suite <ascolto-fantasia-suite>`, due incisioni
-  acustiche del 1980. Nella prima segui le chitarre ritmiche, nella
-  seconda il passaggio delle frasi da una chitarra all'altra.
+- **Chi tiene la forma?** In :ref:`Alone Together
+  <ascolto-alone-together>` segui il basso di Carter. In
+  :ref:`Cherokee <ascolto-cherokee>` cerca il momento in cui
+  una nota grave, un accordo o la melodia ti danno la stessa
+  informazione, tutta da una chitarra.
+- **Che cosa stai sentendo davvero?** In :ref:`Icarus
+  <ascolto-icarus>` separa la risonanza delle corde dal suono
+  di un secondo strumento. In :ref:`Dança das Cabeças
+  <ascolto-danca>` prova a distinguere una corda grave da un
+  intervento del percussionista.
+- **Come si dividono il tempo due chitarre o più?** In
+  :ref:`My Melancholy Baby <ascolto-melancholy-baby>` segui la
+  regolarità delle ritmiche. In :ref:`Fantasia Suite
+  <ascolto-fantasia-suite>` segui la posizione stereo delle tre
+  chitarre quando si cedono la frase.
 
 - **Jim Hall e Ron Carter** — *Alone Together* (Arthur Schwartz,
   Howard Dietz), dall'LP *Alone Together* (Milestone, 1973),
@@ -695,12 +711,12 @@ cronologico.
   Copertina dell'LP *Alone Together* (Milestone, 1973), mostrata nel
   video del canale Ron Carter Bassist.
 
-  Segui il contrabbasso per un chorus. Nota quando cammina in
-  semiminime e quando si ferma o risponde alla chitarra. Poi
-  riascolta lo stesso tratto seguendo la chitarra: accompagna o
-  suona una linea?
+  Nell'esposizione segui Carter e batti i quarti. Quando la linea
+  del basso si allontana dalle semiminime regolari, mantieni il
+  tempo e ascolta gli attacchi di Hall. Al secondo passaggio,
+  segui che cosa fa Hall alla fine delle frasi di Carter.
 
-- **Ralph Towner** — *Icarus* (Towner), dall'LP *Diary* (ECM 1032),
+- **Ralph Towner** — *Icarus* (Towner), dall'LP *Diary* (ECM 1032, 1974),
   registrazione del 4 e 5 aprile 1973 allo studio Bauer di
   Ludwigsburg. Towner suona da solo chitarre e pianoforte. [#diary]_
 
@@ -715,13 +731,14 @@ cronologico.
   Copertina dell'LP *Diary* (ECM, 1974), mostrata nel video del
   canale Ralph Towner (Topic).
 
-  Ascolta la risonanza delle corde quando Towner suona un accordo
-  arpeggiato. Nota se senti un solo strumento o più strumenti
-  sovrapposti, e se il tema torna sempre nella stessa forma.
+  Nell'esposizione riconosci gli attacchi pizzicati e quelli del
+  pianoforte. Segui una nota di chitarra finché si spegne, poi
+  ascolta se il pianoforte entra sopra la sua coda o nello spazio
+  fra due frasi. Il musicista è uno solo, con parti sovrapposte.
 
-- **Joe Pass** — *Cherokee* (Ray Noble), dall'LP *Virtuoso* (Pablo,
-  1973), registrazione del 28 agosto 1973 negli MGM Recording Studios
-  di Los Angeles, con Pass alla chitarra sola. [#virtuoso]_
+- **Joe Pass** — *Cherokee* (Ray Noble), dall'LP *Virtuoso*
+  (Pablo 2310-708, 1973 o 1974), registrazione del 28 agosto 1973
+  a Los Angeles, con Pass alla chitarra sola. [#virtuoso]_
 
   .. _ascolto-cherokee:
 
@@ -731,17 +748,18 @@ cronologico.
      :width: 200px
      :alt: Copertina dell'LP Virtuoso, con Joe Pass in bianco e nero mentre suona
 
-  Copertina dell'LP *Virtuoso* (Pablo, 1973), mostrata nel video del
+  Copertina dell'LP *Virtuoso* (Pablo), mostrata nel video del
   canale Joe Pass.
 
-  Nell'esposizione del tema cerca le note gravi che segnano il
-  cambio di accordo. Poi segui un passaggio di sola linea e nota
-  dopo quanto tempo tornano gli accordi.
+  Nell'esposizione ascolta per prima la voce più grave. Quando
+  Pass passa alle note singole, prova a continuare a battere il
+  tempo fino al ritorno di un basso o di un accordo. Al secondo
+  passaggio, prova a riconoscere il ponte dai cambi di tonalità.
 
 - **Pat Martino** — *Impressions* (John Coltrane), dall'LP
-  *Consciousness* (Muse MR 5039), registrazione del 7 ottobre 1974
+  *Consciousness* (Muse MR 5039, 1974), registrazione del 7 ottobre 1974
   al Generation Sound Studio di New York, con Eddie Green al piano
-  elettrico, Tyrone Brown al basso elettrico e Sherman Ferguson alla
+  elettrico, Tyrone Brown al basso e Sherman Ferguson alla
   batteria. [#consciousness]_
 
   .. _ascolto-impressions:
@@ -756,12 +774,14 @@ cronologico.
   2009), che riunisce due LP della Muse, mostrata nel video del
   canale Pat Martino (Topic).
 
-  Scegli una frase dell'assolo e conta quante battute dura senza
-  pause. Nota dove si ferma: alla fine di una sezione o in mezzo?
-  Poi ascolta come il gruppo segnala il passaggio fra le due sezioni.
+  Segui un chorus dell'assolo. Dopo le prime sedici battute cerca
+  nel basso o nel piano elettrico lo spostamento di un semitono.
+  Otto battute dopo ascolta il ritorno. Riascolta la linea di
+  Martino negli stessi punti e nota dove cade il suo accento
+  rispetto al cambio.
 
 - **Egberto Gismonti e Naná Vasconcelos** — *Dança das Cabeças,
-  parte I* (Gismonti), dall'LP *Dança das Cabeças* (ECM 1089),
+  parte I* (Gismonti), dall'LP *Dança das Cabeças* (ECM 1089, 1977),
   registrazione del novembre 1976 al Talent Studio di Oslo, con
   Gismonti alla chitarra a otto corde, al pianoforte, ai flauti di
   legno e alla voce e Vasconcelos alle percussioni, al berimbau e
@@ -778,12 +798,14 @@ cronologico.
   Copertina dell'LP *Dança das Cabeças* (ECM, 1977), mostrata nel
   video del canale Egberto Gismonti (Topic).
 
-  La facciata dura più di venticinque minuti. Ascoltane i primi
-  dieci e segna i punti in cui cambia il materiale. Nei passaggi
-  con la chitarra, cerca di separare le note gravi dalla melodia.
+  La facciata dura circa venticinque minuti. Comincia dai primi
+  cinque e scegli il primo cambio che riconosci. Ascolta se cambia
+  prima il ritmo, il registro o il suono. Quando riconosci la
+  chitarra, segui la linea grave durante il cambio di frase e
+  ascolta che cosa aggiunge Vasconcelos.
 
 - **John Abercrombie Quartet** — *Arcade* (Abercrombie), dall'LP
-  *Arcade* (ECM 1133), registrazione del dicembre 1978 al Talent
+  *Arcade* (ECM 1133, 1979), registrazione del dicembre 1978 al Talent
   Studio di Oslo, con Richie Beirach al pianoforte, George Mraz al
   contrabbasso e Peter Donald alla batteria. [#arcade]_
 
@@ -798,15 +820,18 @@ cronologico.
   Copertina dell'LP *Arcade* (ECM, 1979), mostrata nel video del
   canale John Abercrombie (Topic).
 
-  Durante l'assolo di chitarra segui il pianoforte. Nota quando
-  tiene gli accordi e quando risponde alla chitarra. Confronta
-  l'attacco di Abercrombie con quello di Martino in *Impressions*.
+  Nel primo passaggio dal tema all'assolo segui il pianoforte.
+  Scegli una frase di Abercrombie e ascolta se il piano entra
+  insieme alla chitarra, fra due attacchi o dopo la fine della
+  frase. Poi confronta la durata delle note di Abercrombie con
+  quella delle note di Martino in *Impressions*.
 
 - **Biréli Lagrène Ensemble** — *My Melancholy Baby* (Ernie
-  Burnett), dall'LP *Routes to Django* (Jazzpoint, 1980), con
-  Lagrène alla chitarra solista, Gaiti Lagrène e Tschirglo Loeffler
-  alle chitarre ritmiche, Jan Jankeje al contrabbasso e Schmido
-  Kling al violino. [#routes]_
+  Burnett e George A. Norton), dall'LP *Routes to Django*
+  (Jazzpoint 1003, 1980), registrazione del 29 e 30 maggio 1980
+  al Krokodil di Kirchheim unter Teck, con Lagrène alla chitarra
+  solista, Gaiti Lagrène e Tschirglo Loeffler alle chitarre
+  ritmiche, Jan Jankeje al contrabbasso e Schmido Kling al violino. [#routes]_
 
   .. _ascolto-melancholy-baby:
 
@@ -820,9 +845,11 @@ cronologico.
   '81* (Jazzpoint, 1998), mostrata nel video del canale Biréli
   Lagrène (Topic).
 
-  Ascolta prima solo le chitarre ritmiche: dove cade l'accento? Poi
-  confronta un passaggio della chitarra solista con il violino.
-  Ripensa a *Dinah* del Quintette du Hot Club de France.
+  Segui per qualche battuta le pennate corte sotto la melodia.
+  Poi sposta l'attenzione sul violino e sulla chitarra solista.
+  Tieni i quarti mentre cambiano le parti in primo piano e
+  confronta il sostegno ritmico con la :ref:`Dinah del
+  Quintette <ascolto-dinah>`.
 
 - **Al Di Meola, John McLaughlin e Paco de Lucía** — *Fantasia
   Suite* (Di Meola), dall'LP *Friday Night in San Francisco*
@@ -843,12 +870,14 @@ cronologico.
   Copertina dell'LP *Friday Night in San Francisco* (Columbia, 1981),
   mostrata nel video del canale Al Di Meola (Topic).
 
-  Prova a riconoscere le tre chitarre dal timbro: metallo, nylon con
-  plettro, nylon con le dita. Segui una frase che passa da un
-  chitarrista all'altro e nota come reagisce il pubblico.
+  Con due casse o in cuffia, parti dalla disposizione stereo
+  indicata nelle note del disco per questo brano. A sinistra c'è
+  de Lucía, al centro McLaughlin, a destra Di Meola. Scegli un
+  passaggio in cui cambia la posizione della chitarra in primo
+  piano e confronta l'attacco dei due musicisti. [#friday]_
 
 - **Emily Remler** — *The Firefly* (Remler), dall'LP *Firefly*
-  (Concord Jazz), registrazione dell'aprile 1981 ai Coast
+  (Concord Jazz, 1981), registrazione dell'aprile 1981 ai Coast
   Recorders di San Francisco, con Hank Jones al pianoforte, Bob Maize
   al contrabbasso e Jake Hanna alla batteria. [#firefly]_
 
@@ -863,12 +892,13 @@ cronologico.
   Copertina dell'LP *Firefly* (Concord Jazz, 1981), mostrata nel
   video del canale Emily Remler (Topic).
 
-  Ascolta il tema e poi l'inizio dell'assolo. Cerca un passaggio in
-  ottave, alla maniera di Wes Montgomery. Nota come il pianoforte
-  di Hank Jones lascia spazio alla chitarra.
+  Ascolta dove si chiude la prima frase del tema, poi riconosci
+  lo stesso punto quando comincia l'improvvisazione. Segui il
+  pianoforte di Hank Jones per qualche battuta e ascolta la
+  distanza fra i suoi accordi e gli attacchi di Remler.
 
 - **Bill Frisell** — *Have a Little Faith in Me* (John Hiatt),
-  dall'album *Have a Little Faith* (Elektra Nonesuch), registrazione
+  dall'album *Have a Little Faith* (Nonesuch, 1993), registrazione
   del marzo 1992 agli RPM Studios di New York, con Don Byron al
   clarinetto, Guy Klucevsek alla fisarmonica, Kermit Driscoll al
   basso e Joey Baron alla batteria. [#faith]_
@@ -891,15 +921,16 @@ cronologico.
 Verso il capitolo successivo
 ----------------------------
 
-I chitarristi di questo capitolo hanno mostrato che la tradizione
-può essere un luogo di ricerca. Il duo, la chitarra sola, il post-bop,
-le corde in più, la musica di Django e le canzoni americane sono
-tutte strade ancora aperte alla fine degli anni Novanta. Nel capitolo
-successivo cambiano i luoghi in cui i chitarristi si formano e fanno
-circolare la musica: scuole e conservatori, festival internazionali,
-piccole etichette, poi la registrazione in casa e internet. Le nuove
-generazioni prendono insieme da Martino e da Frisell, da Hall e da
-Bailey, senza sentire il bisogno di scegliere.
+Queste incisioni convivono con la fusion e l'improvvisazione
+libera. Il duo, la chitarra sola e il piccolo gruppo continuano
+a cambiare insieme alla musica che ospitano. Le reti si
+incrociano. Larry Coryell è nel quartetto di Gary Burton, suona
+in duo con Philip Catherine ed Emily Remler e condivide il palco
+con Paco de Lucía. Ralph Towner incide in Germania e in Norvegia,
+suona con Abercrombie e si stabilisce in Italia. Nel capitolo
+successivo il percorso segue i luoghi in cui esperienze del genere
+si trasmettono e circolano, dalle scuole ai festival fino alla
+registrazione in casa e a internet.
 
 Parole del capitolo
 -------------------
@@ -915,13 +946,13 @@ Cajón
    Paco de Lucía.
 
 Chitarra a dodici corde
-   Chitarra con sei coppie di corde: nelle quattro più gravi le corde
-   di ogni coppia sono a un'ottava di distanza, nelle due più acute
-   all'unisono.
+   Chitarra con sei coppie di corde. Nell'accordatura standard le
+   quattro coppie più gravi contengono corde a distanza di
+   un'ottava, le due più acute corde all'unisono.
 
 Chitarra sola
-   Esecuzione senza accompagnamento, in cui la chitarra regge da sola
-   basso, accordi e melodia.
+   Esecuzione in cui è udibile una sola chitarra. Parti di basso,
+   accordi e melodia possono sovrapporsi o alternarsi.
 
 Duo
    Formazione di due musicisti. Senza batteria, il tempo è
@@ -929,12 +960,18 @@ Duo
 
 *Mainstream*
    Il jazz che si mantiene vicino al linguaggio dello swing, del bop
-   e dell'*hard bop*, con standard e brani originali nella stessa forma.
+   e dell'*hard bop*. Nel capitolo il termine comprende standard
+   e brani originali che si muovono nello stesso linguaggio.
 
 Post-bop
-   Jazz che, dalla metà degli anni Sessanta, riprende la forma del bop
-   con armonie più aperte, brani originali e un'interazione più libera
-   fra solista e gruppo.
+   Termine retrospettivo per il jazz dei piccoli gruppi che dalla
+   metà degli anni Sessanta amplia forme, armonia e interazione del
+   bop, anche attraverso scrittura modale e sezioni di durata
+   variabile.
+
+*Pompe*
+   Accompagnamento ritmico del jazz manouche. La chitarra dà peso
+   ai quarti con accordi brevi e accenti che fanno sentire lo swing.
 
 *Rasgueado*
    Tecnica del flamenco in cui le dita della mano destra colpiscono
@@ -947,45 +984,79 @@ Sovraincisione
 Fonti
 -----
 
-.. [#pablo] `Pablo Records <https://en.wikipedia.org/wiki/Pablo_Records>`__ (Wikipedia), per la fondazione nel 1973 e i primi musicisti dell'etichetta.
-.. [#concord] `Concord Jazz <https://en.wikipedia.org/wiki/Concord_Jazz>`__ (Wikipedia), per Carl Jefferson, il festival e la fondazione nel 1973.
-.. [#ecm] `Storia della ECM <https://ecmrecords.com/story/>`__. Studi e tecnici del suono dalle schede ECM citate per *Diary*, *Dança das Cabeças* e *Arcade*.
-.. [#martino] `Pat Martino <https://en.wikipedia.org/wiki/Pat_Martino>`__ (Wikipedia), per la biografia, lo studio con Dennis Sandole, gli organisti, la malattia del 1980 e la discografia.
-.. [#consciousness] `Consciousness <https://en.wikipedia.org/wiki/Consciousness_(Pat_Martino_album)>`__ (Wikipedia), per data, studio, organico e numero di catalogo. L'LP esce nel 1975.
-.. [#hallcarter] Descrizione del video del canale `Ron Carter Bassist <https://www.youtube.com/watch?v=DEXgXm2JSd4>`__, per data, luogo, etichetta e produttore; `I'll Remember April <https://www.youtube.com/watch?v=FSu-eDfW2tc>`__ (Jim Hall, Topic) conferma l'edizione Milestone del 1973. Per le incisioni successive del duo, `Alone Together <https://www.youtube.com/watch?v=FwrcVxN-1lA>`__ sul canale Concord Jazz.
-.. [#pass] `Joe Pass <https://en.wikipedia.org/wiki/Joe_Pass>`__ (Wikipedia), per la biografia, Synanon, Shearing, la Pablo, *The Trio* e i dischi con Ella Fitzgerald.
-.. [#virtuoso] `Virtuoso <https://en.wikipedia.org/wiki/Virtuoso_(Joe_Pass_album)>`__ (Wikipedia), per data e studio della seduta e per le vendite. La voce indica l'uscita nel dicembre 1973, quella su Joe Pass nel dicembre 1974.
-.. [#towner] `Ralph Towner <https://en.wikipedia.org/wiki/Ralph_Towner>`__ (Wikipedia), per la biografia, gli studi a Vienna, la tecnica, la bustina di fiammiferi e la discografia.
-.. [#oregon] `Oregon <https://en.wikipedia.org/wiki/Oregon_(band)>`__ (Wikipedia), per la formazione del gruppo e *Icarus* nel repertorio del Winter Consort.
-.. [#diary] ECM, `Diary <https://ecmrecords.com/product/diary-ralph-towner/>`__, per studio e uscita (1° novembre 1974), e la `discografia di Ralph Towner <https://www.jazzdisco.org/ralph-towner/discography/>`__ per i giorni della seduta. La voce di Wikipedia su *Diary* indica l'uscita nel 1973.
-.. [#abercrombie] `John Abercrombie <https://en.wikipedia.org/wiki/John_Abercrombie_(guitarist)>`__ (Wikipedia), per la biografia, Gateway e il quartetto con Beirach.
-.. [#arcade] ECM, `Arcade <https://ecmrecords.com/product/arcade-john-abercrombie-quartet/>`__, per data, studio, organico e uscita; la `discografia di John Abercrombie <https://www.jazzdisco.org/john-abercrombie/discography/>`__ per le edizioni; la descrizione del video dell'ascolto per il tecnico del suono. La recensione del *Globe and Mail* è citata nella voce `Arcade <https://en.wikipedia.org/wiki/Arcade_(John_Abercrombie_album)>`__ di Wikipedia.
-.. [#gismonti] `Egberto Gismonti <https://en.wikipedia.org/wiki/Egberto_Gismonti>`__ (Wikipedia), per la formazione, le chitarre a più corde, l'etichetta Carmo e la discografia.
-.. [#danca] ECM, `Dança das Cabeças <https://ecmrecords.com/product/danca-das-cabecas-egberto-gismonti/>`__, per data, studio, strumenti, uscita e premio della critica tedesca.
-.. [#vasconcelos] `Naná Vasconcelos <https://en.wikipedia.org/wiki/Nan%C3%A1_Vasconcelos>`__ (Wikipedia), per la biografia e Codona.
-.. [#horta] `Toninho Horta <https://en.wikipedia.org/wiki/Toninho_Horta>`__ (Wikipedia), per *Clube da Esquina*, il primo disco e le collaborazioni.
-.. [#catherine] `Philip Catherine <https://en.wikipedia.org/wiki/Philip_Catherine>`__ (Wikipedia), per la biografia, il duo con Coryell, i Focus e Mingus.
-.. [#delucia] `Paco de Lucía <https://en.wikipedia.org/wiki/Paco_de_Luc%C3%ADa>`__ (Wikipedia), per *Mediterranean Sundance*, il trio del 1979, il sestetto e il cajón.
-.. [#friday] `Friday Night in San Francisco <https://en.wikipedia.org/wiki/Friday_Night_in_San_Francisco>`__ (Wikipedia), per data, luogo, brani e strumenti; la descrizione del `video di Fantasia Suite <https://www.youtube.com/watch?v=f4-NaGa4gp4>`__ (Al Di Meola, Topic) conferma i crediti.
-.. [#lagrene] `Biréli Lagrène <https://en.wikipedia.org/wiki/Bir%C3%A9li_Lagr%C3%A8ne>`__ (Wikipedia), per la nascita, la famiglia, il primo disco, le tournée e le collaborazioni. Per il Gipsy Project, `Djangology <https://www.youtube.com/watch?v=Skb0gHpxgY8>`__ (Biréli Lagrène, Topic), dal disco *Gipsy Project & Friends* (Dreyfus, 2002).
-.. [#routes] Organico e data dalla descrizione del `video di Routes to Django <https://www.youtube.com/watch?v=FftQXTohuYE>`__ (canale Roland Hermann Wyser), che riporta i crediti del CD Jazzpoint: registrazione del maggio 1980 al Tonstudio Bauer. La voce di Wikipedia su Lagrène, che cita il *New Grove Dictionary of Jazz*, intitola invece il disco *Routes to Django: Live at the Krokodil* e lo data al 1981 (Jazzpoint) o al 1980 (Antilles).
-.. [#rosenberg] `Stochelo Rosenberg <https://en.wikipedia.org/wiki/Stochelo_Rosenberg>`__ (Wikipedia), per il Rosenberg Trio, Samois e Grappelli.
-.. [#remler] `Emily Remler <https://en.wikipedia.org/wiki/Emily_Remler>`__ (Wikipedia) e il necrologio del `New York Times <https://www.nytimes.com/1990/05/08/obituaries/emily-remler-dies-on-australia-tour-guitarist-was-32.html>`__.
-.. [#firefly] `Firefly <https://en.wikipedia.org/wiki/Firefly_(Emily_Remler_album)>`__ (Wikipedia), per data, studio, organico, brani e note di copertina. La voce indica l'uscita nell'aprile 1981, il video del canale Topic il 31 ottobre 1981.
-.. [#frisell] `Bill Frisell <https://en.wikipedia.org/wiki/Bill_Frisell>`__ (Wikipedia), per la biografia, *Psalm*, *In Line*, Zorn, Motian e Seattle.
-.. [#faith] `Have a Little Faith <https://en.wikipedia.org/wiki/Have_a_Little_Faith_(Bill_Frisell_album)>`__ (Wikipedia), per data, studio, produttore, organico e brani. La voce data l'uscita al 1992, il video del canale Topic indica ℗ 1993.
-.. [#malone] `Russell Malone <https://en.wikipedia.org/wiki/Russell_Malone>`__ e `Mark Whitfield <https://en.wikipedia.org/wiki/Mark_Whitfield>`__ (Wikipedia).
-.. [#canada] `Ed Bickert <https://en.wikipedia.org/wiki/Ed_Bickert>`__ e `Lenny Breau <https://en.wikipedia.org/wiki/Lenny_Breau>`__ (Wikipedia).
-.. [#alden] `Howard Alden <https://en.wikipedia.org/wiki/Howard_Alden>`__ (Wikipedia), per i dischi Concord con George Van Eps.
+.. [#pablo] `Catalogo Pablo, serie 2310-700 <https://www.jazzdisco.org/pablo-records/catalog-2310-700-series/>`__, per le prime sedute di Fitzgerald, Peterson e Pass e per i due dischi del duo. Per la fondazione, `la presentazione della ristampa di Fitzgerald <https://mediakits.concord.com/p/sophisticated-lady/press-release.html>`__ di Concord.
+
+.. [#concord] `Concord Jazz <https://concord.com/labels/concord-jazz/>`__, storia dell'etichetta e del festival.
+
+.. [#ecm] `Storia della ECM <https://ecmrecords.com/story/>`__, e schede delle sedute di *Diary*, *Dança das Cabeças* e *Arcade* citate qui sotto.
+
+.. [#martino] `Jazz Philadelphia <https://jazzphiladelphia.org/hometown-hero-pat-martino/>`__ e `The Philadelphia Inquirer <https://www.inquirer.com/entertainment/pat-martino-jazz-guitarist-philadelphia-obituary-20211101.html>`__, per biografia, formazione, tecnica e ritorno dopo l'intervento. Per le incisioni Prestige, `Jazz Discography Project <https://www.jazzdisco.org/prestige-records/catalog-7500-series/>`__.
+
+.. [#consciousness] `Scheda sul sito di Pat Martino <https://www.patmartino.com/images/AlbumCovers/Consciousness_1974_8_contents_060527.pdf>`__ per data, brano e organico. `Jazz Codex <https://jazzcodex.com/albums/pat-martino-consciousness/>`__ per i crediti e le stampe Muse datate 1974 e 1975.
+
+.. [#hallcarter] `Edizione Milestone MSP-9045 <https://musicbrainz.org/release/649b8796-837c-412c-9a12-54c7d267b997>`__ per l'LP del 1973 e i crediti. La descrizione del video di `Ron Carter <https://www.youtube.com/watch?v=DEXgXm2JSd4>`__ riporta luogo, data e produzione.
+
+.. [#pass] `AllMusic <https://www.allmusic.com/artist/joe-pass-mn0000209773>`__ per biografia e discografia. Per le incisioni con Ella Fitzgerald e Oscar Peterson, vedi anche il catalogo Pablo citato sopra.
+
+.. [#virtuoso] `Ristampa Original Jazz Classics, Craft Recordings <https://craftrecordings.com/products/virtuoso-original-jazz-classics-series-digital-album>`__, per il programma e la chitarra sola. Il catalogo Pablo del Jazz Discography Project conferma il 28 agosto 1973 come data di incisione e data l'LP al 1974. Craft indica il 1973 anche per l'uscita.
+
+.. [#towner] `Ralph Towner <https://ecmrecords.com/artists/ralph-towner/>`__ e `Ralph Towner 1940–2026 <https://ecmrecords.com/ralph-towner-1940-2026/>`__, ECM, per formazione, strumenti, collaborazioni e trasferimento in Italia. Per la chitarra preparata, vedi la scheda di `Slide Show <https://ecmrecords.com/product/slide-show-ralph-towner-gary-burton/>`__.
+
+.. [#oregon] `Ralph Towner <https://ecmrecords.com/artists/ralph-towner/>`__, ECM, e `Oregon <https://en.wikipedia.org/wiki/Oregon_(band)>`__, per la formazione del gruppo e *Icarus* nel repertorio del Winter Consort.
+
+.. [#diary] ECM, `Diary <https://ecmrecords.com/product/diary-ralph-towner/>`__, per strumenti, studio e catalogo. Il `Jazz Discography Project <https://www.jazzdisco.org/ralph-towner/discography/>`__ riporta il 4 e il 5 aprile per la seduta. `Qobuz <https://www.qobuz.com/us-en/album/diary-ralph-towner/0004228291572>`__ descrive le parti di pianoforte sovraincise e i brani per chitarra senza sovraincisione.
+
+.. [#abercrombie] ECM, `John Abercrombie <https://ecmrecords.com/artists/john-abercrombie/>`__, `Abercrombie Quartet <https://ecmrecords.com/product/abercrombie-quartet-abercrombie-quartet/>`__ e `M <https://ecmrecords.com/product/m-abercrombie-quartet/>`__.
+
+.. [#arcade] ECM, `Arcade <https://ecmrecords.com/product/arcade-john-abercrombie-quartet/>`__, per l'edizione originale, lo studio, l'organico e i brani. Per il tecnico del suono, `Jazz Discography Project <https://www.jazzdisco.org/john-abercrombie/discography/>`__ e i crediti della registrazione.
+
+.. [#postbop] Ben Baker, `recensione di Postbop Jazz in the 1960s <https://mtosmt.org/issues/mto.20.26.3/mto.20.26.3.baker.html>`__, *Music Theory Online*, 2020, per le forme e l'armonia. Per l'interazione nel quintetto di Davis, Garrett Michaelsen, `Making “Anti-Music” <https://www.mtosmt.org/issues/mto.19.25.3/mto.19.25.3.michaelsen.html>`__, 2019.
+
+.. [#gismonti] `Egberto Gismonti <https://ecmrecords.com/artists/egberto-gismonti/>`__ e `ZigZag <https://ecmrecords.com/product/zigzag-egberto-gismonti/>`__, ECM, per formazione e strumenti.
+
+.. [#danca] ECM, `Dança das Cabeças <https://ecmrecords.com/product/danca-das-cabecas-egberto-gismonti/>`__, per le parti, gli strumenti, la seduta e il premio della critica tedesca. `Universal Music Italia <https://www.universalmusic.it/musica-jazz/album/danca-das-cabecas_20012871485/>`__ per la durata e i crediti tecnici.
+
+.. [#vasconcelos] ECM, `Naná Vasconcelos <https://ecmrecords.com/artists/nana-vasconcelos/>`__ e `Codona <https://ecmrecords.com/product/codona-don-cherry-nana-vasconcelos-collin-walcott/>`__.
+
+.. [#magico] ECM, `Mágico <https://ecmrecords.com/product/magico-charlie-haden-jan-garbarek-egberto-gismonti/>`__, per organico, seduta del 1979 e uscita nel 1980.
+
+.. [#horta] `FONOTECA SCA <https://fonotecasca.com/interprete/toninho-horta>`__ per la biografia di Horta e `Instituto Memória Musical Brasileira <https://immub.org/album/terra-dos-passaros>`__ per *Terra dos Pássaros*.
+
+.. [#cooling] `Crediti di Cameo <https://joycecooling.com/cameo-credits>`__ sul sito di Joyce Cooling e `scheda di AllMusic <https://www.allmusic.com/album/cameo-mw0001882904>`__ per il contesto della scena brasiliana nella baia di San Francisco.
+
+.. [#catherine] `ACT Music <https://www.actmusic.com/en/artists-a-z/philip-catherine/>`__ e `AllMusic <https://www.allmusic.com/artist/philip-catherine-mn0000287463>`__ per biografia e discografia. Per l'edizione Elektra di *Twin House*, vedi la `scheda dell'album <https://en.wikipedia.org/wiki/Twin_House>`__.
+
+.. [#delucia] `Fundación Princesa de Asturias <https://www.fpa.es/es/premios-princesa-de-asturias/premiados/2004-paco-de-lucia/?especifica=0&texto=trayectoria>`__ e `Ministero della Cultura spagnolo <https://www.cultura.gob.es/cultura/artesescenicas/destacados/paco-lucia.html>`__, per biografia, sestetto e collaborazioni. Il racconto di de Lucía sul rapporto con McLaughlin e Di Meola è riportato nella `voce biografica <https://en.wikipedia.org/wiki/Paco_de_Luc%C3%ADa>`__.
+
+.. [#friday] `Impex Records <https://impexrecords.com/friday-night-in-san-francisco/>`__, per il concerto e l'eccezione di *Guardian Angel*. Per la posizione stereo di ciascuna chitarra, i `crediti della ristampa Impex <https://www.popsike.com/Friday-Night-In-San-Francisco-DiMeola-McLaughlin-Paco-de-Lucia-IMPEX-Vinyl/175460210229.html>`__.
+
+.. [#lagrene] `Biografia di Biréli Lagrène <https://birelilagrene.com/biography/>`__, per la formazione, l'influenza di Django e il percorso successivo.
+
+.. [#routes] `Django Station <https://www.djangostation.com/Routes-to-Django%2C038.html>`__ e `scheda dell'LP Jazzpoint 1003 <https://www.jazzmusicarchives.com/album/bireli-lagrene/routes-to-django-live-at-the-krokodil%28live%29>`__. Il 29 e 30 maggio 1980 sono le date del concerto del Krokodil, registrato dal Tonstudio Bauer. Django Station dettaglia l'intervento del violino di Schmido Kling in *My Melancholy Baby*.
+
+.. [#rosenberg] `Stochelo Rosenberg <https://en.wikipedia.org/wiki/Stochelo_Rosenberg>`__, per il trio, Samois e Grappelli.
+
+.. [#remler] `Profilo di Emily Remler su AllMusic <https://www.allmusic.com/artist/emily-remler-mn0000800814>`__, `profilo sull'archivio di Down Beat <https://www.worldradiohistory.com/Archive-All-Music/DownBeat/80s/85/Down-beat-1985-05.pdf#page=23>`__ e `Stereophile <https://www.stereophile.com/content/rediscoveries-9-emily-remler-cooks-vegas>`__. Per *Transitions*, *Catwalk* e il duo *Together*, `Presto Music <https://www.prestomusic.com/jazz/articles/5163--artist-profile-firefly-the-music-of-emily-remler>`__.
+
+.. [#firefly] `Firefly <https://www.allmusic.com/album/firefly-mw0000076149>`__, AllMusic, e `crediti Concord Jazz CJ-160 <https://jazzcodex.com/albums/emily-remler-firefly/>`__, per data, sede, brani e organico.
+
+.. [#frisell] `Archivio biografico di Bill Frisell <https://www.billfrisell.com/biography-archive>`__, per gli studi, l'ascolto del duo Hall–Carter e il periodo newyorkese. Per la data di seduta, `Psalm <https://ecmrecords.com/product/psalm-paul-motian-band/>`__, ECM.
+
+.. [#faith] `Have a Little Faith <https://www.nonesuch.com/albums/have-little-faith>`__, Nonesuch, per la registrazione, l'uscita, i crediti e gli arrangiamenti.
+
+.. [#nashville] `Nashville <https://www.nonesuch.com/albums/nashville>`__, Nonesuch, per l'edizione e l'organico.
+
+.. [#malone] `WBGO <https://www.wbgo.org/show/wbgo-journal/2024-08-23/the-music-world-mourns-the-loss-of-acclaimed-jazz-guitarist-russell-malone>`__, per Malone, e `Mark Whitfield <https://en.wikipedia.org/wiki/Mark_Whitfield>`__, per la carriera e *The Marksman*.
+
+.. [#canada] `Jazz Journal <https://jazzjournal.co.uk/2019/03/13/obituary-ed-bickert/>`__, per Bickert, e `Seven-string guitar <https://en.wikipedia.org/wiki/Seven-string_guitar>`__, per la corda acuta di Breau.
+
+.. [#alden] `Howard Alden <https://concord.com/artist/howard-alden/>`__, Concord, per i dischi con Van Eps e la sette corde nel jazz.
 
 .. note::
 
-   Le incisioni scelte mettono a confronto il duo, la chitarra sola,
-   il quartetto post-bop, il suono della ECM, la chitarra brasiliana
-   a più corde, il trio acustico con il flamenco, la tradizione di
-   Django e il jazz *mainstream* degli anni Ottanta. Amplierebbero il
-   quadro Kenny Burrell e George Benson negli stessi anni, Mick
-   Goodrick e Joe Diorio, i duo di Larry Coryell e Philip Catherine
-   (*Twin House*, 1977), Baden Powell e la chitarra brasiliana in
-   Europa, Jimmy Raney e Doug Raney, John Scofield nei dischi
-   acustici e Pat Metheny in *Song X* e nei duo con Charlie Haden.
+   Gli ascolti sono scelti per mettere a confronto chi sostiene
+   la pulsazione e chi rende riconoscibile la forma. Il duo
+   Fitzgerald–Pass e quello Catherine–Coryell sono richiamati nel
+   testo perché estendono il confronto alla voce e a una seconda
+   chitarra. Per Burrell, Benson e Scofield il volume segue altre
+   incisioni nei capitoli dedicati al soul jazz e all'elettricità.
