@@ -10,6 +10,12 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+13 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuovo capitolo: *Post-bop, acustica e tradizioni rinnovate* (dalla fine degli anni Sessanta alla fine degli anni Novanta). Le etichette Pablo, Concord Jazz ed ECM; Pat Martino da *Consciousness* a *The Return*; il duo di Jim Hall e Ron Carter; Joe Pass e la chitarra sola in *Virtuoso*; Ralph Towner, gli Oregon e la chitarra a dodici corde; John Abercrombie, Gateway e il quartetto di *Arcade*; Egberto Gismonti, Naná Vasconcelos e Toninho Horta; Philip Catherine e il duo con Larry Coryell; Paco de Lucía, John McLaughlin e Al Di Meola in *Friday Night in San Francisco*; Biréli Lagrène, il Rosenberg Trio e la tradizione di Django; Emily Remler alla Concord; Bill Frisell e *Have a Little Faith*; Russell Malone, Mark Whitfield, Ed Bickert, Lenny Breau e Howard Alden. Dieci ascolti guidati su YouTube e un glossario.
+- Immagini del capitolo: dodici da Wikimedia Commons (Pat Martino, Jim Hall, Joe Pass con Ella Fitzgerald, Ralph Towner con gli Oregon, John Abercrombie con Jack DeJohnette, Egberto Gismonti, Philip Catherine, Coryell, Grappelli e Catherine insieme, Paco de Lucía, Biréli Lagrène, Emily Remler, Bill Frisell) e le copertine degli ascolti, prese dalle anteprime dei video.
+
 12 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
