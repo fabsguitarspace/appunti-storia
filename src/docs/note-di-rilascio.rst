@@ -10,6 +10,12 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+14 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuovo capitolo: *Nuove generazioni e nuove reti* (dalla metà degli anni Novanta alla fine degli anni Duemila). Scuole, borse di studio e il concorso del Thelonious Monk Institute, vinto da Jesse van Ruller nel 1995 e da Lage Lund nel 2005; il 55 Bar e Smalls a New York; le etichette Criss Cross, Enja, ACT, Cryptogramophone e Firehouse 12; Peter Bernstein, Wayne Krantz, Kurt Rosenwinkel e *The Next Step*, Ben Monder, Nels Cline, Nguyên Lê e *Tales from Viêt-Nam*, Lionel Loueke dal Benin alla Blue Note, Lage Lund, Mary Halvorson e *Dragon's Head*, Julian Lage e *Sounding Point*; ArtistShare e la vendita in rete. Dieci ascolti guidati su YouTube e un glossario.
+- Immagini del capitolo: tredici da Wikimedia Commons (Jesse van Ruller, il 55 Bar, Smalls, Peter Bernstein, Wayne Krantz, Kurt Rosenwinkel, Ben Monder, Nels Cline, Nguyên Lê, Lionel Loueke, Lage Lund, Mary Halvorson, Julian Lage) e le copertine degli ascolti, prese dalle anteprime dei video.
+
 13 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

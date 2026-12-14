@@ -17,6 +17,7 @@ Appunti di Storia della Chitarra Jazz
   06-elettricita-espansa
   07-fuori-dalle-forme
   08-post-bop-acustica
+  09-nuove-generazioni
   note-di-rilascio
 
 .. rst-class:: ultimo-aggiornamento
