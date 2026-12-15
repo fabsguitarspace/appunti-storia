@@ -538,6 +538,53 @@ breve e dall'attacco preciso. Il mandolino e il banjo richiamano
 il *bluegrass*: l'arrangiamento mette quel modo di articolare le
 note al servizio di una canzone indie rock. [#sounding]_
 
+La tradizione manouche dopo il 2000
+-----------------------------------
+
+Nel :ref:`capitolo sul post-bop <capitolo-post-bop>` la tradizione
+di Django Reinhardt passava per Biréli Lagrène, il Rosenberg Trio e
+il festival di Samois-sur-Seine. Intorno al 2000 questo repertorio
+trova un pubblico nuovo anche fuori dalle comunità sinti e manouche.
+A New York il Birdland ospita ogni anno, dal 1999 o dal 2000, una
+settimana dedicata a Django. Negli Stati Uniti nascono festival come
+il DjangoFest Northwest, sull'isola di Whidbey, nello stato di
+Washington: il fondatore, Nicolas Lehr, lo organizza dopo aver
+visitato Samois. [#birdland]_ [#djangofest]_
+
+**Tchavolo Schmitt**, nato a Parigi nel 1954, suona in diversi gruppi
+negli anni Settanta. Poi si stabilisce a Strasburgo e per un periodo
+esce dal circuito professionale. Compare in *Latcho Drom* (1993), il
+film di Tony Gatlif sui viaggi dei popoli rom, e dal 2000 pubblica
+dischi a suo nome. :ref:`Miri Familia <ascolto-miri-familia>`, uscito
+nel 2001, è registrato a dicembre del 2000. Nel 2002 Gatlif lo
+sceglie per *Swing*, un film in cui Schmitt interpreta Miraldo, un
+maestro di chitarra; la colonna sonora lo affianca a Mandino
+Reinhardt. [#tchavolo]_ [#miri-familia]_
+
+Il cugino **Dorado Schmitt**, chitarrista e violinista, compare anche
+lui in *Latcho Drom*. Nel 2001 riceve il premio Django Reinhardt al
+festival di Liberchies, in Belgio, e da quell'anno suona ogni anno
+nella settimana di Django al Birdland. I figli Samson, Bronson e
+Amati sono a loro volta chitarristi. **Angelo Debarre**, nato a
+Saint-Denis, vicino a Parigi, il 19 agosto 1962, comincia a suonare a
+otto anni e nel 1984 forma il suo primo quintetto. Al Birdland suona
+spesso accanto a Dorado Schmitt. [#dorado]_ [#debarre]_
+
+La tradizione si diffonde anche fuori dalle famiglie sinti.
+**Joscho Stephan**, nato a Mönchengladbach, in Germania, il 23
+giugno 1979, studia chitarra classica fino a quattordici anni e
+pubblica nel 1999 *Swinging Strings*, scelto come disco del mese
+dalla rivista statunitense *Guitar Player*. [#joscho]_
+
+Nel 2008 cinque giovani chitarristi francesi, Adrien Moignard,
+Rocky Gresset, Richard Manetti, Noé Reinhardt e Sébastien Giniaux,
+registrano un disco usando tutti la stessa chitarra: una Selmer del
+1946, numero di serie 607. Il progetto prende il nome dallo
+strumento, **Selmer #607**. La Selmer usata da Django era un'altra,
+la numero 503. Nel :ref:`capitolo sulla scena attuale
+<capitolo-scena-attuale>` si ritrovano alcuni di questi
+chitarristi. [#selmer607]_
+
 Registrare in casa, vendere in rete
 -----------------------------------
 
@@ -730,6 +777,27 @@ puoi cominciare da questi tre confronti.
   Ascolta come la presenza di Mehldau cambia lo spazio fra
   l'accompagnamento della chitarra e la melodia di Turner.
   [#smalls-live]_
+
+- **Tchavolo Schmitt** — *Miri Familia* (Schmitt), dall'album *Miri
+  Familia* (Le Chant du Monde, 2001), registrazione del dicembre 2000.
+  Le fonti consultate non indicano l'organico. [#miri-familia]_
+
+  .. _ascolto-miri-familia:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=Oxo3W6GNVtA>`__
+
+  .. figure:: immagini/capitolo-09/schmitt-miri-familia.jpg
+     :width: 200px
+     :alt: Copertina dell'album Miri Familia di Tchavolo Schmitt
+
+     Copertina dell'album *Miri Familia* (Le Chant du Monde), mostrata
+     nel video del canale Tchavolo Schmitt (Topic), ritagliata.
+
+  Ascolta prima solo la chitarra ritmica: senti la *pompe*, il colpo
+  secco sul secondo e sul quarto tempo? Poi segui la chitarra solista
+  e nota dove Schmitt usa il vibrato sulle note lunghe e dove corre
+  con arpeggi veloci. Confronta con :ref:`My Melancholy Baby
+  <ascolto-melancholy-baby>` di Lagrène nel capitolo precedente.
 
 - **The Nels Cline Singers** — *Cause for Concern* (Cline),
   dall'album *Instrumentals* (Cryptogramophone CG113, 2002),
@@ -985,4 +1053,22 @@ Fonti
    l'incontro di Lê con la musica vietnamita, nato a Parigi, è
    qui un caso di collaborazione fra musicisti di provenienze
    diverse. Per Metheny, Scofield e Frisell, attivi anche in questi
-   anni, si vedano i capitoli precedenti.
+   anni, si vedano i capitoli precedenti. Della scena manouche il
+   capitolo segue solo alcuni percorsi: restano fuori, fra gli
+   altri, Romane, Jimmy Rosenberg e Gonzalo Bergara.
+
+.. [#birdland] *The New York Sun*, `This Year's Django Reinhardt Fest Is a Family Affair <https://www.nysun.com/article/this-years-django-reinhardt-fest-is-a-family-affair-and-its-tres-magnifique>`__, e All About Jazz, `Django Reinhardt New York Festival Celebrates Its 10th Year <https://www.allaboutjazz.com/news/django-reinhardt-new-york-festival-celebrates-its-10th-year>`__. Le fonti indicano come primo anno il 1999 o il 2000.
+
+.. [#djangofest] `DjangoFest <https://en.wikipedia.org/wiki/DjangoFest>`__, per la fondazione e Nicolas Lehr. Le fonti indicano come prima edizione il 2000 o il 2001.
+
+.. [#tchavolo] `Tchavolo Schmitt <https://en.wikipedia.org/wiki/Tchavolo_Schmitt>`__ e Qobuz, `Tchavolo Schmitt <https://www.qobuz.com/us-en/interpreter/tchavolo-schmitt/43507>`__, per *Latcho Drom*, *Swing* e la colonna sonora con Mandino Reinhardt.
+
+.. [#miri-familia] AllMusic, `Miri Familia <https://www.allmusic.com/album/miri-familia-mw0000802350>`__, per la data di registrazione; Qobuz per l'etichetta e l'anno. Un'altra discografia indica l'etichetta Djaz. Il video del canale Tchavolo Schmitt (Topic) riporta la data di una ristampa, il 16 settembre 2008.
+
+.. [#dorado] `Dorado Schmitt <https://en.wikipedia.org/wiki/Dorado_Schmitt>`__ e Kennedy Center, `Dorado Schmitt <https://www.kennedy-center.org/artists/s/sa-sn/dorado-schmitt/>`__, per il premio di Liberchies e il Birdland.
+
+.. [#debarre] `Angelo Debarre <https://en.wikipedia.org/wiki/Angelo_Debarre>`__, per nascita, inizi e primo quintetto.
+
+.. [#joscho] `Joscho Stephan <https://en.wikipedia.org/wiki/Joscho_Stephan>`__ e `biografia ufficiale <https://joscho-stephan.de/en/pages/biographie>`__. Le fonti datano la scelta di *Guitar Player* al 1999 o al luglio 2000.
+
+.. [#selmer607] Djangobooks, `Selmer #607 <https://www.djangobooks.com/Item/selmer-607>`__, per i cinque chitarristi e la chitarra del 1946; `Selmer guitar <https://en.wikipedia.org/wiki/Selmer_guitar>`__, per la produzione delle chitarre Selmer. Le fonti datano il primo disco al 2008 o al 2009.

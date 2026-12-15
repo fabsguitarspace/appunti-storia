@@ -511,6 +511,37 @@ batteria. Il secondo disco documenta il lavoro con una sezione
 ritmica stabile e comprende ospiti come il chitarrista manouche
 Antoine Boyer. [#mancuso]_ [#journey]_ [#route96]_
 
+La chitarra manouche dopo Selmer #607
+-------------------------------------
+
+Alcuni dei chitarristi del progetto Selmer #607, presentato nel
+:ref:`capitolo sulle nuove generazioni <capitolo-nuove-generazioni>`,
+diventano negli anni Dieci i nomi di riferimento della scena
+manouche francese. Il loro modo di suonare viene da Django, ma
+comprende anche le armonie del jazz moderno, il rock e la chitarra
+classica.
+
+**Adrien Moignard** comincia a dodici anni da autodidatta, con il
+rock e il blues; a sedici scopre la musica di Django Reinhardt.
+Nel 2012 pubblica con **Rocky Gresset**, compagno del progetto
+Selmer #607, :ref:`Entre actes <ascolto-entre-actes>`, un disco per
+due chitarre sole uscito per la Dreyfus Jazz. Negli anni successivi
+Moignard incide con un proprio trio e, nel 2023, *Django's Songs*
+con il contrabbassista Diego Imbert. Nel 2017 il collettivo torna con
+*Anniversary Songs, Vol. 3*, a cui partecipa anche Antoine Boyer.
+[#moignard]_ [#entre-actes]_ [#selmer-vol3]_
+
+**Antoine Boyer** studia con due maestri della tradizione manouche,
+Mandino Reinhardt e Francis Alfred Moerman, e poi chitarra classica
+al Conservatorio di Parigi, nella classe di Gérard Abiton. Nel 2012,
+dopo il suo terzo disco, *Sita*, la rivista *Guitarist Acoustic* lo
+nomina rivelazione dell'anno. Al conservatorio conosce il chitarrista
+di flamenco **Samuelito**: in duo vincono l'European Guitar Award di
+Dresda e incidono *Coincidence* e *Sonámbulo* (2020), in cui la
+chitarra manouche e quella flamenca si scambiano melodia e
+accompagnamento. Boyer è anche ospite di Matteo Mancuso in
+:ref:`Isla Feliz <ascolto-isla-feliz>`. [#boyer]_
+
 La pandemia
 -----------
 
@@ -630,6 +661,26 @@ da uno di questi quattro confronti.
   contrabbasso: resta sul tempo regolare o risponde alle frasi della
   chitarra?
 
+- **Adrien Moignard e Rocky Gresset** — *Entre actes* (Moignard),
+  dall'album *Entre actes* (Dreyfus Jazz, 2012), due chitarre senza
+  altri strumenti. Pubblicato il 2 luglio 2012. [#entre-actes]_
+
+  .. _ascolto-entre-actes:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=v-Sby29Enr4>`__
+
+  .. image:: immagini/capitolo-10/moignard-entre-actes.jpg
+     :width: 200px
+     :alt: Copertina dell'album Entre actes di Adrien Moignard e Rocky Gresset
+
+  Copertina dell'album *Entre actes* (Dreyfus Jazz, 2012), mostrata
+  nel video del canale Adrien Moignard (Topic), ritagliata.
+
+  Senza contrabbasso, chi tiene il tempo? Segui la chitarra che
+  accompagna e ascolta quando passa dalla *pompe* ad accordi più
+  liberi. Prova a riconoscere il momento in cui i due chitarristi si
+  scambiano i ruoli.
+
 - **Dave Stryker** — *Pusherman/Superfly* (Curtis Mayfield), dall'album
   *Eight Track* (Strikezone, 2014), registrazione del 16 dicembre 2013
   ai Trading 8's Studio di Paramus, nel New Jersey, con Jared Gold
@@ -741,6 +792,26 @@ da uno di questi quattro confronti.
   Segui la chitarra mentre suonano i fiati: rinforza la loro
   melodia, la accompagna con accordi o suona una figura propria?
   Ascolta poi se e quando la chitarra passa in primo piano.
+
+- **Antoine Boyer e Samuelito** — *Guajira do Brasil* (Samuel Rouesnel),
+  dall'album *Sonámbulo* (Viavox, 2020), duo di chitarre. Pubblicato
+  il 28 febbraio 2020. [#boyer]_
+
+  .. _ascolto-guajira:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=Fv2B9Ixovrs>`__
+
+  .. image:: immagini/capitolo-10/boyer-sonambulo.jpg
+     :width: 200px
+     :alt: Copertina dell'album Sonámbulo di Antoine Boyer e Samuelito
+
+  Copertina dell'album *Sonámbulo* (Viavox, 2020), mostrata nel video
+  del canale Antoine Boyer (Topic), ritagliata.
+
+  Le due chitarre hanno corde e attacchi diversi. Distingui il suono
+  della chitarra manouche, metallico e brillante, da quello della
+  chitarra flamenca. Ascolta poi gli accenti: dove senti la *guajira*,
+  una forma del flamenco, e dove lo *swing*?
 
 - **Hedvig Mollestad** — *Ekhidna* (Mollestad), dall'album
   *Ekhidna* (Rune Grammofon RCD2215, 2020), con Susana Santos Silva
@@ -944,7 +1015,10 @@ La scelta privilegia percorsi documentati da schede di etichette,
 interviste e recensioni, e mostra approcci diversi più che una
 gerarchia. Restano fuori, o compaiono solo di passaggio, molti
 percorsi possibili, fra cui quelli di Ava Mendoza, Chico
-Pinheiro e Kevin Eubanks dopo il *Tonight Show*. Anche il
+Pinheiro e Kevin Eubanks dopo il *Tonight Show*. Della scena
+manouche restano fuori, fra gli altri, Sébastien Giniaux, Noé
+Reinhardt e i chitarristi delle famiglie Schmitt e Rosenberg dopo
+il 2010. Anche il
 lavoro discografico di Kurt Rosenwinkel con Heartcore è
 presente attraverso un singolo caso, l'esordio di Cecil
 Alexander. L'inquadramento privilegia circuiti europei e
@@ -1093,3 +1167,11 @@ Fonti
 .. [#about-ghosts] Nonesuch, `About Ghosts <https://www.nonesuch.com/albums/about-ghosts>`__, per la continuità con *Cloudward*, gli ospiti e le sovraincisioni.
 
 .. [#route96] Mascot Label Group, `Route 96 <https://www.mascotlabelgroup.com/blogs/news/out-now-matteo-mancuso-route-96>`__, per l'edizione internazionale. Matteo Mancuso, `crediti del disco <https://www.matteomancuso.net/music>`__, per date, studio e formazione. Per il brano e le riprese al Real Teatro Santa Cecilia di Palermo si veda la descrizione del video ufficiale di *Isla Feliz*.
+
+.. [#moignard] Qobuz, `Adrien Moignard <https://www.qobuz.com/us-en/interpreter/adrien-moignard/59669>`__, e Grand Poitiers, `Adrien Moignard <https://sortir.grandpoitiers.fr/zooms/adrien-moignard-7516/pdf>`__, per gli inizi, la scoperta di Django e la discografia.
+
+.. [#entre-actes] Descrizione del video di *Entre actes* sul canale Adrien Moignard (Topic), per etichetta, data e crediti.
+
+.. [#selmer-vol3] Couleurs Jazz, `Selmer #607 Vol. III: Anniversary Songs <https://couleursjazz.fr/selmer-607-vol-iii-anniversary-songs/>`__, per i partecipanti. Descrizione dei video sul canale Selmer #607 (Topic), per la data del 10 febbraio 2017.
+
+.. [#boyer] Savarez, `Antoine Boyer <https://www.savarez.com/node/828>`__, per i maestri, *Sita* e il premio di *Guitarist Acoustic*; Guitar Kutná Hora, `Antoine Boyer <https://www.guitarkutnahora.cz/en/boyer-antoine/>`__, per il Conservatorio di Parigi e l'incontro con Samuelito. Le fonti datano l'European Guitar Award al 2016 o al 2017. Descrizione del video di *Guajira do Brasil* sul canale Antoine Boyer (Topic), per etichetta, data e autore.
