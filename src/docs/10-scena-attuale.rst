@@ -10,45 +10,25 @@ La scena attuale
 Quadro aggiornato al 15 dicembre 2026.
 
 Nel :ref:`capitolo sulle nuove generazioni <capitolo-nuove-generazioni>`
-la chitarra jazz si muoveva fra club, scuole, piccole etichette e i
-primi progetti finanziati in rete. Dopo il 2010 quelle reti restano,
-ma cambia il modo in cui la musica arriva a chi ascolta. Lo
-*streaming* diventa il canale principale, Bandcamp permette a un
-musicista di vendere direttamente i suoi dischi, un video su YouTube
-può far conoscere un chitarrista prima del suo primo album. Fra il
-2020 e il 2021 la pandemia ferma i concerti e spinge molti a
-scrivere, registrare e vendere da casa.
+la chitarra jazz si muoveva fra club, scuole, piccole etichette e
+progetti finanziati in rete. Dopo il 2010 i club e gli studi
+continuano a far nascere gruppi, mentre si moltiplicano i modi di
+farli conoscere. Nel 2025 lo *streaming* rappresenta circa il 70%
+dei ricavi mondiali della musica registrata nel rilevamento IFPI,
+che riguarda tutti i generi. Bandcamp permette di vendere un
+album direttamente al pubblico e YouTube può far conoscere una
+formazione prima che abbia pubblicato un disco. [#ifpi]_
 
-Questo capitolo racconta un periodo che non è ancora finito. I
-musicisti sono vivi e attivi, le discografie crescono, e le fonti
-sono soprattutto schede delle etichette, interviste e recensioni.
-Per questo il capitolo non indica una corrente dominante né una
-classifica. Segue percorsi diversi, scelti perché mostrano
-modi diversi di suonare e di lavorare: il quartetto *post-bop* e il
-gruppo che usa campionatori, la composizione per archi e il trio
-rock, la scena di New York e quelle di Londra, Oslo, Copenaghen,
-Santiago del Cile e Palermo. Accanto a loro restano attivi
-chitarristi delle generazioni precedenti, che in questi anni
-incidono alcuni dei loro dischi più personali.
+Che cosa cambia per la chitarra? Nel jazz di Londra Shirley
+Tetteh intreccia le sue parti con quattro fiati. A Los Angeles
+Jeff Parker passa dalle basi campionate alle serate di
+improvvisazione con il suo quartetto. In Norvegia un festival
+permette a Hedvig Mollestad di scrivere per un organico diverso
+dal suo trio. Questi percorsi convivono con quelli di chi rinnova
+il *bebop*, il trio con organo e la chitarra sola.
 
-Come leggere un capitolo sul presente
--------------------------------------
-
-Per i capitoli precedenti il tempo ha già fatto una prima scelta:
-alcuni dischi sono stati ristampati, studiati e discussi, altri no.
-Per gli anni dopo il 2010 questa selezione è appena cominciata. Le
-indicazioni che seguono valgono quindi per la data di verifica
-scritta in alto, e alcune potrebbero cambiare.
-
-- **Date.** Per i dischi recenti le schede di etichette, negozi e
-  piattaforme danno spesso date d'uscita diverse: un singolo esce
-  prima dell'album, il digitale prima del disco fisico. Quando le
-  fonti non concordano, il capitolo lo dice in nota.
-- **Nomi.** I musicisti citati sono esempi, non un elenco completo.
-  Molti altri avrebbero potuto prendere il loro posto; la nota
-  editoriale alla fine indica alcune assenze.
-- **Revisione.** Il capitolo va riletto periodicamente, verificando
-  discografie, progetti in corso e collegamenti agli ascolti.
+Le date degli ascolti si riferiscono all'uscita dell'album, salvo
+dove sono indicati un singolo o un'edizione specifica.
 
 Le generazioni precedenti, ancora in studio
 -------------------------------------------
@@ -73,9 +53,8 @@ per il miglior album jazz strumentale con *Country for Old Men*
 (Impulse!, 2016), dedicato alla musica *country*. Nel 2020 entra
 nel catalogo ECM con *Swallow Tales*, in trio con Steve Swallow e
 Bill Stewart. Due anni dopo esce *John Scofield* (ECM, 2022), il
-suo primo disco per chitarra sola. Lo accompagna soltanto un
-*looper*, che registra un giro di accordi e lo ripete mentre lui
-improvvisa sopra. Scofield ha detto che senza la pandemia non
+suo primo disco per chitarra sola. In alcuni brani un *looper* gli permette di
+ripetere un accompagnamento suonato da lui e improvvisarci sopra. Scofield ha detto che senza la pandemia non
 avrebbe fatto un disco in solitudine. Il suo linguaggio è studiato
 nel percorso d'autore di Pratica. [#scofield]_ [#scofield-solo]_
 
@@ -120,11 +99,10 @@ Solo Guitar Takes on Pat Metheny* (Ghostlight, 2021). [#pizzarelli]_
 
 **Frank Vignola**, nato nel 1965, viene dalla stessa tradizione e dal
 jazz manouche di Django Reinhardt. Negli anni Dieci incide in duo
-con il chitarrista Vinny Raniolo (*Melody Magic*, 2013; *Swing
-Zing!*, 2015). Nella primavera del 2017 un incidente con un
-quad gli procura fratture e lesioni gravi, con diverse operazioni e
-la cancellazione di circa cento concerti. Nel 2018 torna a suonare
-in pubblico. [#vignola]_
+con il chitarrista Vinny Raniolo (*Melody Magic*, 2013, e *Swing
+Zing!*, 2015). Il duo mette una chitarra ritmica accanto alla
+melodia e consente di scambiare i due ruoli durante lo stesso
+brano. [#vignola]_
 
 .. figure:: immagini/capitolo-10/vignola-2014.jpg
    :width: 40%
@@ -138,25 +116,25 @@ Il caso di **Jimmy Bruno**, chitarrista di Filadelfia, mostra un
 altro cambiamento: l'insegnamento passa in rete. Nel maggio del
 2007 nasce il Jimmy Bruno Guitar Institute, una scuola su Internet
 in cui gli studenti mandano i loro video e ricevono risposte
-registrate. Nel 2011 Bruno apre un sito di lezioni in video e, dal
-2022, pubblica lezioni gratuite su YouTube, chiedendo un'offerta a
-chi le segue. Chi impara la chitarra jazz può ormai studiare con un
-maestro che non ha mai incontrato. [#bruno]_
+registrate. Dal 2011 prosegue l'attività con un proprio
+sito e in seguito pubblica anche video gratuiti su YouTube.
+La rete serve sia a mostrare una tecnica sia a dare un riscontro
+individuale a chi si registra mentre suona. [#bruno]_
 
-Due generazioni si incontrano anche in studio. Nel 2022 Julian Lage
-incide *View with a Room* (Blue Note) con il suo trio e con Bill
-Frisell alla seconda chitarra. I due non si alternano negli assoli:
-Frisell aggiunge accordi e colori dietro le melodie di Lage.
+In *View with a Room* (Blue Note, 2022) Julian Lage invita
+Bill Frisell a suonare con il suo trio. La seconda chitarra amplia
+le possibilità dell'arrangiamento: può tenere una voce interna
+mentre l'altra espone la melodia, oppure muoversi in risposta.
 [#viewroom]_
 
 La tradizione come lingua viva
 ------------------------------
 
 Accanto alle sperimentazioni, una generazione di chitarristi nati fra
-gli anni Ottanta e Novanta riprende il *bebop*, il blues e il trio con
-organo, non come imitazione ma come lingua da parlare oggi. Molti di
-loro imparano da maestri diretti, nei seminari e sui palchi, più che
-dai dischi.
+gli anni Ottanta e Novanta riprende il *bebop*, il blues e il trio
+con organo. Il legame passa anche per rapporti diretti: dal
+seminario di Barry Harris frequentato da Pasquale Grasso al lavoro
+di Dan Wilson nel gruppo di Joey DeFrancesco.
 
 **Pasquale Grasso** nasce ad Ariano Irpino, in Campania, il 19
 ottobre 1988. Studia chitarra classica al conservatorio di Bologna
@@ -171,8 +149,8 @@ incide dischi in solo e in trio, fra cui *Pasquale Plays Duke*
 della cantante Samara Joy, che vince il Grammy come miglior album
 jazz vocale. [#grasso]_ [#grasso-duke]_
 
-**Dan Wilson** vive e lavora ad Akron, nell'Ohio. Entra nel gruppo dell'organista Joey
-DeFrancesco e va in tournée con il contrabbassista Christian McBride.
+**Dan Wilson** viene da Akron, nell'Ohio. Entra nel gruppo
+dell'organista Joey DeFrancesco e va in tournée con il contrabbassista Christian McBride.
 McBride coproduce i suoi dischi per Brother Mister, la sua etichetta
 all'interno della Mack Avenue: *Vessels of Wood and Earth* (2021) e
 *Things Eternal* (2023). Il titolo del secondo viene da un inno
@@ -190,10 +168,10 @@ Heartcore, l'etichetta berlinese di Kurt Rosenwinkel: un trio con
 organo e batteria, con un arrangiamento di Ellington. [#alexander]_
 
 Anche **Dave Stryker**, incontrato nel :ref:`capitolo sul post-bop
-<capitolo-post-bop>`, cambia modo di lavorare. Nel 2014 fonda la sua
-etichetta, Strikezone, e la inaugura con *Eight Track*: canzoni pop e
-soul degli anni Settanta, quelle delle cartucce a otto piste, suonate
-dal suo trio con organo e dal vibrafono di Stefon Harris. Seguono
+<capitolo-post-bop>`, pubblica *Eight Track* (2014) per la propria
+etichetta, Strikezone. Riprende canzoni pop e soul degli anni
+Settanta, quelle delle cartucce a otto piste, con il suo trio con
+organo e il vibrafono di Stefon Harris. Seguono
 altri due volumi con lo stesso titolo. [#stryker-eight]_
 
 Gilad Hekselman: da Kfar Saba a New York
@@ -209,7 +187,7 @@ Esperanza Spalding. [#hekselman]_
 
 .. figure:: immagini/capitolo-10/hekselman-2015.jpg
    :width: 60%
-   :alt: Gilad Hekselman con la chitarra durante una lezione
+   :alt: Gilad Hekselman con la chitarra durante una masterclass
 
    Gilad Hekselman durante una masterclass all'Accademia reale di
    musica di Aarhus, in Danimarca, nel settembre 2015. Foto di Hreinn
@@ -217,15 +195,13 @@ Esperanza Spalding. [#hekselman]_
    `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gilad-hekselman.jpg>`__.
 
-Il suo quartetto riunisce il sassofonista Mark Turner, il
-contrabbassista Joe Martin e il batterista Marcus Gilmore. *Hearts
-Wide Open* esce il 6 settembre 2011 per l'etichetta francese Le
-Chant du Monde. Turner suona soltanto in alcuni brani: negli altri
-la chitarra regge da sola la melodia sopra il trio. Il percorso di
-Hekselman somiglia a quello dei chitarristi del capitolo 9: scuola,
-club di New York, concorsi. Cambia l'etichetta, che è europea, e
-cambia il modo di circolare dei dischi, sempre più ascoltati in
-rete. [#heartswide]_
+In *Hearts Wide Open* (Le Chant du Monde, 2011) il nucleo
+è il trio di Hekselman con il contrabbassista Joe Martin e il
+batterista Marcus Gilmore. Il tenore di Mark Turner si aggiunge
+in quattro brani, fra cui quello che dà il titolo al disco.
+Il passaggio dal trio al quartetto permette di sentire come cambia
+il ruolo della chitarra quando un'altra voce può sostenere la
+melodia. [#heartswide]_
 
 Jeff Parker: Chicago, Los Angeles e il campionatore
 ---------------------------------------------------
@@ -251,13 +227,22 @@ in un locale del quartiere di River North, che i fondatori Scottie
 McNiece e David Allen registravano. Il titolo viene dal negozio di
 abbigliamento del padre di Parker, Ernie, ritratto in copertina
 davanti alla vetrina. Nel disco Parker suona la chitarra elettrica,
-ma anche sintetizzatori, campionatori e programmazione della
-batteria; con lui ci sono il sassofonista Josh Johnson, il bassista
-Paul Bryan, il batterista Jamire Williams e, in un brano, la figlia
-Ruby alla voce. Molti brani nascono da basi costruite con
-campionamenti, sulle quali poi il gruppo suona e improvvisa: un
-metodo che viene dall'*hip hop* più che dalla sala prove.
-[#newbreed]_ [#intlanthem]_
+e usa sintetizzatori, campionatori e ritmi programmati. Nel
+disco suonano il sassofonista Josh Johnson, il bassista Paul Bryan,
+i batteristi Jamire Williams e Jay Bellerose e, alla voce, la
+figlia Ruby Parker. È un modo di lavorare legato all'*hip hop*:
+la base campionata fornisce un materiale su cui suonare e
+improvvisare. [#newbreed]_ [#intlanthem]_
+
+In *The Way Out of Easy* (International Anthem e Nonesuch, 2024)
+il punto di partenza è la serata dal vivo. Parker e Johnson
+suonano con Anna Butterss al basso e Jay Bellerose alla batteria.
+Il disco viene da una sola serata del 2023 all'ETA di Los Angeles,
+dove il quartetto aveva suonato ogni settimana. Nel corso di
+improvvisazioni lunghe il gruppo può mantenere e trasformare
+una figura ripetuta. La regolarità di quelle serate ricorda il
+lavoro dei gruppi al 55 Bar e a Smalls nel
+:ref:`capitolo precedente <capitolo-nuove-generazioni>`. [#eta]_
 
 Miles Okazaki: il ritmo come forma
 ----------------------------------
@@ -291,12 +276,10 @@ sembrano fatti per far perdere il conto, mentre basso e batteria
 tengono un *groove* che viene dal funk. [#trickster]_
 
 Il 15 agosto 2018 Okazaki pubblica su Bandcamp *Work*, sei volumi
-con tutte le settanta composizioni conosciute di Thelonious Monk
-arrangiate per chitarra sola. Il progetto esce solo in digitale,
-senza etichetta, ed è seguito da una pagina Patreon in cui Okazaki
-spiega gli arrangiamenti a chi lo sostiene con un abbonamento. È un
-esempio di come un musicista possa ormai pubblicare, vendere e
-insegnare senza intermediari. [#work]_
+con settanta composizioni di Thelonious Monk arrangiate per
+chitarra sola. L'edizione iniziale è digitale e autoprodotta.
+Con un abbonamento su Patreon il pubblico può poi accedere
+anche alle spiegazioni di Okazaki sugli arrangiamenti. [#work]_
 
 Camila Meza: canzone, chitarra e archi
 --------------------------------------
@@ -324,8 +307,15 @@ d'archi. *Ámbar* nasce da una raccolta fondi su Kickstarter e
 arriva poi alla Sony Masterworks, che lo pubblica il 31 maggio 2019.
 Il disco era stato registrato nel 2017. Gli arrangiamenti per archi
 sono del contrabbassista Noam Weisenberg. Accanto ai brani di Meza
-ci sono canzoni brasiliane e messicane e una canzone di David Bowie,
-*This Is Not America*. [#ambar]_
+ci sono canzoni brasiliane e messicane e *This Is Not America*
+di David Bowie, Pat Metheny e Lyle Mays. [#ambar]_
+
+In *Portal* (GroundUP Music, 2025) Meza e il coproduttore Shai
+Maestro fanno convivere chitarra e voce con arpa, sintetizzatori
+e ritmi programmati. In *Nieno La* interviene con la parola
+recitata l'artista mapuche Faumelisa Manquepillán. La canzone
+resta al centro del lavoro di Meza, anche quando il suono passa
+dal quartetto d'archi alla produzione elettronica. [#portal]_
 
 Londra: Tomorrow's Warriors e Nérija
 ------------------------------------
@@ -333,10 +323,12 @@ Londra: Tomorrow's Warriors e Nérija
 A Londra, negli anni Dieci, si afferma una scena di giovani
 musicisti che mescola jazz, musiche africane e caraibiche, *grime* e
 *broken beat*. Molti di loro sono passati da **Tomorrow's
-Warriors**, un'organizzazione fondata nel 1991 dal contrabbassista
-Gary Crosby per aiutare i giovani, soprattutto neri e donne, a
-entrare nella professione. Tomorrow's Warriors organizza *jam
-session*, corsi e gruppi stabili. [#warriors]_
+Warriors**, fondata nel 1991 da Janine Irons e dal contrabbassista
+Gary Crosby. L'organizzazione offre occasioni di formazione e di
+lavoro ai giovani, con particolare attenzione a musicisti neri,
+donne e persone che incontrano ostacoli economici.
+Tomorrow's Warriors organizza *jam session*, corsi e gruppi
+stabili. [#warriors]_
 
 **Shirley Tetteh** arriva alle *jam session* di Tomorrow's Warriors
 verso i diciotto anni, alla fine degli anni Duemila. Non frequenta
@@ -350,11 +342,11 @@ incoraggiare le giovani donne a suonare jazz. Il gruppo ha sette
 componenti: Nubya Garcia al sax tenore, Cassie Kinoshi al sax alto,
 Sheila Maurice-Grey alla tromba, Rosie Turton al trombone, Shirley
 Tetteh alla chitarra, Rio Kai al basso e Lizy Exell alla batteria.
-*Blume*, il primo album, esce il 2 agosto 2019 per Domino,
-un'etichetta indipendente nota soprattutto per il rock. Nei brani
-la chitarra di Tetteh lavora spesso dentro la sezione dei fiati, con
-figure ripetute e accordi che fanno da cuscinetto, più che come
-strumento solista. [#blume]_ [#warriors]_
+Dopo un EP autoprodotto, il primo album, *Blume*, esce il 2
+agosto 2019 per Domino. In *Riverfest* Tetteh passa
+dall'accompagnamento dei fiati al primo piano. Il cambio di
+ruolo mette in evidenza il lavoro della chitarra anche dove
+nessuno le sta facendo spazio per un assolo. [#blume]_
 
 .. figure:: immagini/capitolo-10/garcia-2019.jpg
    :width: 40%
@@ -388,8 +380,7 @@ Oslo che pubblica jazz, rock sperimentale ed elettronica.
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Hedvig_Mollestad_Thomassen_2025.jpg>`__.
 
 Nel 2018 il festival Vossajazz le commissiona un lavoro per
-l'edizione del 2019. Mollestad raddoppia il trio e scrive per un
-sestetto: con lei ci sono la trombettista portoghese Susana Santos
+l'edizione del 2019. Mollestad scrive per un sestetto diverso dal suo trio: con lei ci sono la trombettista portoghese Susana Santos
 Silva, i tastieristi Marte Eberson ed Erlend Slettevoll, il
 percussionista Ole Mofjell e il batterista Torstein Lofthus. Dopo il
 concerto, la musica viene rielaborata e registrata da capo agli
@@ -403,8 +394,9 @@ Jakob Bro: il suono come spazio
 **Jakob Bro** nasce in Danimarca l'11 aprile 1978. A New York suona
 nell'Electric Bebop Band del batterista Paul Motian e nel quintetto
 del trombettista polacco Tomasz Stańko, con cui incide *Dark Eyes*
-per la ECM nel 2009. Nel 2016 firma per la stessa etichetta come
-leader. La sua chitarra lavora spesso con note lunghe, riverbero e
+per la ECM nel 2009. Per la stessa etichetta esordisce da
+leader con *Gefion* (2015), in trio con Thomas Morgan e Jon
+Christensen. La sua chitarra lavora spesso con note lunghe, riverbero e
 volumi bassi: la melodia emerge lentamente da un fondo sospeso.
 [#bro]_
 
@@ -433,9 +425,10 @@ Julian Lage alla Blue Note
 Nel :ref:`capitolo precedente <capitolo-nuove-generazioni>` Julian
 Lage esordiva con *Sounding Point* (2009). Negli anni Dieci incide
 in duo con il chitarrista Nels Cline, da solo con la chitarra
-acustica (*World's Fair*, 2015) e in trio. Dal 2016 il trio si
-stabilizza con il contrabbassista Jorge Roeder e il batterista Dave
-King. [#lage-blue]_
+acustica (*World's Fair*, 2015) e in trio. In *Arclight* (2016)
+suonano il contrabbassista Scott Colley e il batterista Kenny
+Wollesen. Con Jorge Roeder e Dave King il primo album del trio
+è *Love Hurts* (2019). [#lage-blue]_ [#lage-trii]_
 
 *Squint*, primo disco di Lage per la Blue Note, esce l'11 giugno
 2021. Le sedute erano cominciate all'inizio del 2020 e la pandemia
@@ -447,6 +440,13 @@ strumentale. [#squint]_ In questi anni Lage usa spesso una chitarra elettrica a
 corpo pieno, dal suono asciutto e un po' metallico, più vicina al
 *country* e al rock'n'roll che alla tradizionale chitarra jazz con la
 cassa. [#viewroom]_
+
+In *Scenes from Above* (Blue Note, 2026) Lage torna a incidere
+con Wollesen, affiancato da Roeder e da John Medeski all'organo
+e al pianoforte. Nel quartetto le tastiere aggiungono un'altra
+voce armonica: si può seguire come un accordo tenuto
+dall'organo lasci spazio agli attacchi brevi della chitarra.
+[#scenes]_
 
 Mary Halvorson: la compositrice
 -------------------------------
@@ -460,8 +460,8 @@ premiano persone dalla creatività eccezionale con un contributo
 senza vincoli. In quel momento insegna alla New School. [#macarthur]_
 
 Nel 2020, con i concerti sospesi, Halvorson si mette a scrivere con
-la chitarra, una matita, la carta da musica e il computer. Prende
-lezioni di composizione e ascolta molti quartetti d'archi. Ne
+la chitarra, una matita, la carta da musica e il computer. Studia
+composizione e ascolta molti quartetti d'archi. Ne
 nascono due suite, pubblicate dalla Nonesuch il 13 maggio 2022.
 *Belladonna* è scritta per chitarra e il Mivos Quartet; le parti
 degli archi sono tutte scritte, la chitarra improvvisa.
@@ -471,6 +471,14 @@ Brennan, il contrabbassista Nick Dunston e il batterista Tomas
 Fujiwara; il Mivos Quartet si aggiunge in tre brani. I due progetti
 sono stati eseguiti al Roulette di Brooklyn nell'autunno del 2021.
 [#amaryllis]_
+
+Il sestetto resta il nucleo di *Cloudward* (2024) e *About
+Ghosts* (2025), entrambi per Nonesuch. Nel secondo album
+Halvorson aggiunge due sassofonisti, Immanuel Wilkins e Brian
+Settles, in cinque brani, e in alcuni passaggi sovraincide
+un piccolo sintetizzatore. Il gruppo nato con *Amaryllis*
+diventa così la base per cambiare organico e densità della
+scrittura. [#about-ghosts]_
 
 .. figure:: immagini/capitolo-10/halvorson-2023.jpg
    :width: 60%
@@ -491,48 +499,35 @@ dita della mano destra pizzicano le corde come nella chitarra
 classica, anche sulla chitarra elettrica e nei passaggi più
 veloci. [#mancuso]_ [#mancuso-wiki]_
 
-.. figure:: immagini/capitolo-10/mancuso-2026.jpg
-   :width: 40%
-   :alt: Matteo Mancuso suona la chitarra elettrica senza plettro
-
-   Matteo Mancuso in concerto a Padova il 19 aprile 2026. Foto di
-   Piergiovanna Grossi,
-   `CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>`__,
-   via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Matteo_Mancuso_1.jpg>`__.
-
 Mancuso diventa noto attraverso YouTube. Nel 2017, con il trio
 Snips, pubblica una versione di *The Chicken*, un brano del sassofonista
 Pee Wee Ellis reso celebre fra i jazzisti dal bassista Jaco
-Pastorius, che supera i due milioni di
-visualizzazioni. Seguono le lodi di chitarristi come Al Di Meola e
-Steve Vai, i concerti nei festival e, nel 2023, il primo album,
-*The Journey*. Il disco è registrato dal padre nei Fico d'India
-Studios di Casteldaccia, vicino a Palermo, e pubblicato
-dall'etichetta The Players Club. Per un chitarrista nato negli anni
-Novanta il pubblico può arrivare prima del disco. [#mancuso]_
-[#journey]_
+Pastorius. I video fanno conoscere il trio fuori dalla Sicilia
+prima che Mancuso pubblichi il suo primo album, *The Journey*
+(The Players Club, 2023), registrato dal padre a Casteldaccia.
+Nello stesso studio nasce *Route 96* (Music Theories Recordings,
+2026), con Riccardo Oliva al basso e Gianluca Pellerito alla
+batteria. Il secondo disco documenta il lavoro con una sezione
+ritmica stabile e comprende ospiti come il chitarrista manouche
+Antoine Boyer. [#mancuso]_ [#journey]_ [#route96]_
 
 La pandemia
 -----------
 
-Fra il marzo del 2020 e il 2021 quasi tutti i concerti si fermano.
-Molte storie di questo capitolo passano da quel periodo.
+Le sospensioni dei concerti del 2020 cambiano le condizioni
+di lavoro. Pizzarelli usa ciò che ha a disposizione in casa:
+una chitarra a sette corde e un iPad. Scofield porta su disco
+un repertorio per chitarra sola. Halvorson dedica alla
+composizione il tempo liberato dalle tournée; le sue nuove
+partiture tornano poi sul palco al Roulette di Brooklyn.
+[#betterdays]_ [#scofield-solo]_ [#amaryllis]_
 
-- **Chi muore.** Bucky Pizzarelli muore di COVID-19 il 1° aprile
-  2020. [#bucky]_
-- **Chi scrive.** Mary Halvorson compone *Amaryllis* e *Belladonna*
-  con i concerti sospesi. [#amaryllis]_
-- **Chi registra da solo.** Scofield incide il disco per chitarra e
-  *looper*, John Pizzarelli registra i brani di Metheny su un iPad.
-  [#scofield-solo]_ [#betterdays]_
-- **Chi registra comunque.** Jakob Bro riunisce a Lugano un trio che
-  non aveva mai suonato insieme; Mollestad registra *Ekhidna* a Oslo;
-  il trio di Lage completa *Squint* con un anno di ritardo.
-  [#umaelmo]_ [#ekhidna]_ [#squint]_
-- **Chi vende.** Dal 20 marzo 2020 Bandcamp rinuncia alla sua quota
-  sulle vendite il primo venerdì di ogni mese: nei nove «Bandcamp
-  Friday» del 2020 musicisti ed etichette incassano 40 milioni di
-  dollari. [#bandcamp]_
+Anche la vendita diretta acquista peso. Il 20 marzo 2020 Bandcamp
+rinuncia per una giornata alla sua quota sulle vendite. Nelle
+nove giornate analoghe del 2020, chiamate *Bandcamp Friday*,
+musicisti ed etichette incassano complessivamente 40 milioni
+di dollari secondo i dati pubblicati a fine anno.
+[#bandcamp]_
 
 Video e reti sociali
 --------------------
@@ -542,17 +537,15 @@ gruppo statunitense Snarky Puppy pubblica *We Like It Here*,
 registrato e filmato in quattro serate davanti a un pubblico agli
 studi Kytopia di Utrecht. I brani escono anche come video su
 YouTube, dove si vedono i musicisti suonare, compresi i chitarristi
-Mark Lettieri e Bob Lanzetti. Il modello del disco filmato dal vivo
-in studio viene ripreso da molti gruppi. [#snarky]_
+Mark Lettieri e Bob Lanzetti. Lo stesso progetto circola così come disco e come esecuzione
+da vedere. [#snarky]_
 
-Per un chitarrista il video ha un effetto in più: mostra la mano.
-Chi guarda può vedere come vengono suonati gli accordi, dove la
-mano destra pizzica le corde, quali pedali si accendono. È uno dei
-motivi del successo di Mancuso, la cui tecnica si capisce meglio
-guardando che ascoltando. Lo stesso mezzo serve anche alla
-didattica: le lezioni di Bruno, le spiegazioni di Okazaki su
-Patreon, le trascrizioni e le analisi pubblicate da altri
-chitarristi. [#mancuso]_ [#bruno]_ [#work]_
+In un video di Mancuso il dettaglio della mano destra chiarisce
+come le dita si alternano nelle frasi veloci. Nei video di
+Bruno, l'inquadratura permette anche di seguire il passaggio
+da un accordo al successivo. Lo stesso mezzo serve a
+documentare un'esecuzione e a studiare come è stata suonata.
+[#mancuso]_ [#bruno]_
 
 Strumenti e suono
 -----------------
@@ -571,42 +564,45 @@ Strumenti e suono
   linea del basso sotto gli accordi. Per i brani di Metheny sceglie
   una chitarra classica a sette corde. [#betterdays]_
 
-- **Le dita al posto del plettro.** Mancuso suona la chitarra
-  elettrica con le dita, come Wes Montgomery con il pollice prima di
-  lui, ma usando indice e medio come un chitarrista classico.
-  [#mancuso-wiki]_
+- **Le dita sulla chitarra elettrica.** Mancuso alterna le dita
+  della mano destra con una tecnica di derivazione classica anche
+  quando suona linee singole veloci. In *Silkroad* al pizzico si
+  aggiunge il movimento della leva del vibrato. [#mancuso-wiki]_
+  [#journey]_
 
 - **La chitarra elettrica a corpo pieno.** Lage e Frisell usano
-  spesso chitarre senza cassa armonica, nate per il *country* e il
-  rock. Il suono è più breve e più brillante di quello delle chitarre
-  jazz tradizionali. [#viewroom]_
+  spesso chitarre senza cassa armonica. In :ref:`Saint Rose
+  <ascolto-saint-rose>` si sente bene l'attacco delle corde.
+  Per la durata e il timbro contano anche tocco, corde e
+  amplificazione. [#viewroom]_
 
-- **La chitarra con gli archi.** Meza e Halvorson scrivono per un
-  quartetto d'archi accanto alla chitarra: in *Ámbar* gli archi
-  entrano nel ritmo del gruppo, in *Belladonna* hanno una parte
-  interamente scritta. [#ambar]_ [#amaryllis]_
+- **La chitarra con gli archi.** In *Ámbar* gli arrangiamenti
+  di Noam Weisenberg danno agli archi anche una funzione ritmica.
+  In *Belladonna* Halvorson assegna al quartetto parti scritte
+  sopra le quali la chitarra può improvvisare. [#ambar]_ [#amaryllis]_
 
 Ascolti guidati
 ---------------
 
-Gli ascolti seguono le date di pubblicazione, perché per molti dischi
-recenti la data di registrazione non è indicata. Per un primo
-passaggio puoi cominciare da questi tre confronti.
+Gli ascolti seguono l'ordine di pubblicazione. Puoi cominciare
+da uno di questi quattro confronti.
 
 - **Chi porta la melodia?** In :ref:`Hearts Wide Open
   <ascolto-hearts-wide-open>`, :ref:`Reconstructing a Dream
-  <ascolto-reconstructing>` e :ref:`Saint Rose <ascolto-saint-rose>`
-  ascolta come la melodia passa fra chitarra, sassofono o tromba, e
-  quanto spazio resta alla chitarra quando non suona il tema.
-- **Suonato o costruito?** Ascolta :ref:`Executive Life
-  <ascolto-executive-life>` e poi :ref:`Box in a Box
-  <ascolto-box-in-a-box>`. Nel primo segui la base che si ripete,
-  nel secondo gli accenti che si spostano. In quale dei due il
-  gruppo cambia di più nel corso del brano?
+  <ascolto-reconstructing>` ascolta dove comincia e dove termina
+  una frase del fiato. Poi passa a :ref:`Saint Rose
+  <ascolto-saint-rose>` e segui come la chitarra fa emergere
+  la melodia nel trio con basso e batteria.
+- **Ripetizioni e accenti.** In :ref:`Executive Life
+  <ascolto-executive-life>` segui la figura ripetuta mentre
+  cambiano gli strumenti in primo piano. In :ref:`Box in a Box
+  <ascolto-box-in-a-box>` batti la pulsazione e cerca gli accenti
+  che chitarra e piano spostano rispetto al basso e alla batteria.
 - **La chitarra e l'organo.** Ascolta :ref:`Pusherman/Superfly
   <ascolto-pusherman>` e :ref:`Love You Madly <ascolto-love-you-madly>`.
-  Nei due trii l'organo suona anche il basso: segui la mano sinistra
-  dell'organista e ascolta come la chitarra si muove sopra.
+  Segui la linea grave dell'organo. Nel brano di Stryker,
+  ascolta come il vibrafono entra nello spazio fra chitarra e
+  organo, poi confronta l'effetto con il trio di Alexander.
 - **La chitarra in un gruppo grande.** In :ref:`Kallfu
   <ascolto-kallfu>`, :ref:`Riverfest <ascolto-riverfest>`,
   :ref:`Ekhidna <ascolto-ekhidna>` e :ref:`Amaryllis
@@ -659,7 +655,8 @@ passaggio puoi cominciare da questi tre confronti.
 - **Jeff Parker** — *Executive Life* (Parker), dall'album *The New
   Breed* (International Anthem, 2016), con Josh Johnson al sax alto,
   Paul Bryan al basso elettrico e Jamire Williams alla batteria;
-  Parker suona chitarra, tastiere, campionatori e programmazione.
+  Parker suona la chitarra elettrica e cura campionamenti
+  e programmazione MIDI.
   Pubblicato il 24 giugno 2016. [#newbreed]_
 
   .. _ascolto-executive-life:
@@ -674,9 +671,9 @@ passaggio puoi cominciare da questi tre confronti.
   con una foto di Ernie Parker davanti al suo negozio, mostrata nel
   video del canale Jeff Parker (Topic), ritagliata.
 
-  Nei primi minuti cerca la figura che si ripete sotto tutto il
-  brano. Poi ascolta la chitarra: suona sopra la base come un
-  solista o si confonde con il resto dell'accompagnamento?
+  Riconosci la figura ripetuta all'inizio. Continua a seguirla
+  quando entrano altri strumenti e ascolta quanto cambia
+  l'incastro fra la base e la batteria suonata da Williams.
 
 - **Miles Okazaki** — *Box in a Box* (Okazaki), dall'album
   *Trickster* (Pi Recordings PI68, 2017), con Craig Taborn al
@@ -843,10 +840,10 @@ passaggio puoi cominciare da questi tre confronti.
   Fotogramma del video ufficiale di *Amaryllis*, con la pittura dal
   vivo di DM Stith, dal canale Nonesuch Records.
 
-  Il brano alterna parti scritte e improvvisate. Prova a riconoscere
-  quando gli strumenti suonano una parte preparata insieme e quando
-  uno di loro improvvisa. Ascolta anche come vibrafono e chitarra si
-  avvicinano nel timbro.
+  Riconosci una figura in cui più strumenti attaccano insieme e
+  segui come il sestetto ne cambia il peso. Quando la chitarra
+  è accanto al vibrafono, distingui l'attacco delle corde dalla
+  risonanza delle lamine.
 
 - **Cecil Alexander** — *Love You Madly* (Duke Ellington, arrangiamento
   di Alexander), dall'album *Introducing Cecil Alexander* (Heartcore,
@@ -866,9 +863,9 @@ passaggio puoi cominciare da questi tre confronti.
   Fotogramma del video ufficiale (regia di Max Lerner), dal canale
   Heartcore Records.
 
-  Confronta questo Ellington con quello di Grasso: che cosa cambia
-  quando al posto del contrabbasso c'è l'organo? Ascolta il suono della
-  chitarra, più rotondo o più brillante?
+  Confronta l'attacco del contrabbasso nel brano di Grasso con
+  la durata delle note gravi dell'organo. Ascolta come la chitarra
+  di Alexander lascia spazio agli accordi dell'Hammond.
 
 - **Dan Wilson** — *Things Eternal* (Wilson), dall'album *Things
   Eternal* (Brother Mister/Mack Avenue, 2023), con Glenn Zaleski al
@@ -894,8 +891,8 @@ passaggio puoi cominciare da questi tre confronti.
 - **Matteo Mancuso** — *Silkroad* (Mancuso), dall'album *The
   Journey* (The Players Club, 2023), con Stefano India al basso e
   Giuseppe Bruno alla batteria, registrato da Vincenzo Mancuso ai
-  Fico d'India Studios di Casteldaccia. Le fonti indicano come data
-  d'uscita il 30 giugno o il 21 luglio 2023. [#journey]_
+  Fico d'India Studios di Casteldaccia. L'album esce il 21 luglio
+  2023. [#journey]_
 
   .. _ascolto-silkroad:
 
@@ -909,23 +906,36 @@ passaggio puoi cominciare da questi tre confronti.
   della Zisa di Palermo, dal canale Matteo Mancuso.
 
   Mancuso ha dedicato il brano a Palermo e alle sue influenze arabe.
-  Ascolta le scale che usa nel tema: che cosa le rende diverse da un
-  blues? Nei passaggi veloci, se guardi il video, osserva la mano
-  destra senza plettro.
+  Segui una nota tenuta del tema e ascolta come ne cambia
+  l'altezza. Nel video confronta il lavoro della mano sulla
+  leva del vibrato con il pizzico delle dita nelle frasi rapide.
 
-Come aggiornare questo capitolo
--------------------------------
+- **Matteo Mancuso con Antoine Boyer** — *Isla Feliz* (Mancuso),
+  dall'album *Route 96* (Music Theories Recordings, 2026), con
+  Riccardo Oliva al basso e Gianluca Pellerito alla batteria.
+  Registrato ai Fico d'India Studios di Casteldaccia. Il video
+  è stato pubblicato il 14 gennaio, prima dell'album, uscito
+  in CD in Italia il 20 febbraio e distribuito a livello
+  internazionale dal 24 aprile. [#route96]_
 
-Il capitolo va riletto almeno una volta all'anno. A ogni revisione:
+  .. _ascolto-isla-feliz:
 
-1. aggiornare la data di verifica in alto e annotare la revisione
-   nelle note di rilascio;
-2. controllare che i collegamenti YouTube funzionino ancora, e
-   sostituire quelli rimossi con caricamenti ufficiali;
-3. verificare le discografie dei musicisti citati e aggiungere i
-   dischi nuovi solo se cambiano il quadro;
-4. valutare se un musicista o una scena assenti meritano una
-   sezione, e indicare nella nota editoriale che cosa resta fuori.
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=xFnfCyXmJEc>`__
+
+  .. image:: immagini/capitolo-10/mancuso-2026.jpg
+     :width: 200px
+     :alt: Matteo Mancuso suona la chitarra elettrica senza plettro
+
+  Matteo Mancuso in concerto a Padova il 19 aprile 2026. Foto di
+  Piergiovanna Grossi,
+  `CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>`__,
+  via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Matteo_Mancuso_1.jpg>`__.
+
+  Riconosci il timbro della chitarra classica e quello
+  dell'elettrica distorta. Quando entrambe sono udibili, segui
+  chi porta la linea più alta e chi scandisce gli accordi.
+  Passa poi da un chitarrista all'altro tenendo il basso come
+  riferimento per la pulsazione.
 
 Nota editoriale
 ---------------
@@ -933,24 +943,25 @@ Nota editoriale
 La scelta privilegia percorsi documentati da schede di etichette,
 interviste e recensioni, e mostra approcci diversi più che una
 gerarchia. Restano fuori, o compaiono solo di passaggio, molti
-musicisti che avrebbero potuto avere una sezione: Kurt Rosenwinkel
-e la sua etichetta Heartcore, Lage Lund, Ava Mendoza, Chico
-Pinheiro, Cory Wong, Kevin Eubanks dopo la Tonight Show e Howard
-Alden negli anni recenti. Mancano anche le scene dell'Africa,
-dell'Asia e dell'America Latina fuori da New York, che richiedono
-una ricerca specifica. Il capitolo segue soprattutto musicisti che
-pubblicano per etichette europee e statunitensi.
+percorsi possibili, fra cui quelli di Ava Mendoza, Chico
+Pinheiro e Kevin Eubanks dopo il *Tonight Show*. Anche il
+lavoro discografico di Kurt Rosenwinkel con Heartcore è
+presente attraverso un singolo caso, l'esordio di Cecil
+Alexander. L'inquadramento privilegia circuiti europei e
+statunitensi. Le scene locali dell'Africa, dell'Asia e
+dell'America Latina richiedono fonti e ascolti propri.
 
 Verso la chiusura
 -----------------
 
-Dopo il 2010 nessuna corrente sostituisce le altre. Nello stesso
-anno escono un disco per chitarra sola di un maestro del jazz-rock,
-una suite per sestetto e archi, un trio norvegese che suona come un
-gruppo *hard rock* e un album prodotto da un padre per il figlio.
-Ciò che accomuna questi percorsi è soprattutto il modo in cui la
-musica circola: in rete, attraverso piccole etichette e video, e
-spesso direttamente fra chi suona e chi ascolta.
+Una chitarra può tenere la melodia sopra l'organo, partecipare
+alla scrittura per archi o improvvisare sopra una base campionata.
+Le condizioni in cui si suona contano quanto gli strumenti:
+la commissione di un festival permette a Mollestad di ampliare
+l'organico, mentre le serate all'ETA danno al quartetto di
+Parker il tempo di sviluppare improvvisazioni più lunghe.
+Una volta incise, queste musiche possono tornare al pubblico
+attraverso il disco, il video e l'ascolto in rete.
 
 Il volume si chiuderà con una sintesi per temi, una linea del tempo
 e una guida d'ascolto, che rileggono l'intero arco dai primi del
@@ -989,6 +1000,8 @@ Sette corde
 Fonti
 -----
 
+.. [#ifpi] IFPI, `Global Music Report 2026 <https://www.ifpi.org/global-music-report-2026-global-recorded-music-revenues-grow-6.4-as-record-companies-drive-innovation/>`__, per la quota dello *streaming* nei ricavi mondiali della musica registrata nel 2025.
+
 .. [#frisell] Blue Note, `Bill Frisell <https://www.bluenote.com/artist/bill-frisell/>`__, per *Harmony*, *Valentine* e *Four*; `Bill Frisell "Orchestras" <https://www.bluenote.com/spotlight/bill-frisell-orchestras/>`__. Ian Patterson, `Guitar in the Space Age <https://www.allaboutjazz.com/guitar-in-the-space-age-by-ian-patterson.php>`__, *All About Jazz*, per l'edizione Okeh del 2014. `Harmony <https://en.wikipedia.org/wiki/Harmony_(Bill_Frisell_album)>`__, per organico e data.
 
 .. [#scofield] `Best Jazz Instrumental Album 2017 <https://www.grammy.com/awards/categories/best-jazz-instrumental-album/2017/>`__, Recording Academy. `Country for Old Men <https://en.wikipedia.org/wiki/Country_for_Old_Men>`__, per la data d'uscita. `Swallow Tales <https://www.allaboutjazz.com/swallow-tales-john-scofield-ecm-records>`__, *All About Jazz*.
@@ -1001,19 +1014,19 @@ Fonti
 
 .. [#betterdays] DownBeat, `John Pizzarelli's Ode to Pat Metheny <https://downbeat.com/news/detail/john-pizzarellis-ode-to-pat-metheny>`__, per la registrazione su iPad e la chitarra classica a sette corde; *All About Jazz*, `scheda del disco <https://www.allaboutjazz.com/better-days-ahead-solo-guitar-takes-on-pat-metheny-john-pizzarelli-ghostlight-records>`__.
 
-.. [#vignola] `Frank Vignola <https://en.wikipedia.org/wiki/Frank_Vignola>`__, per i dischi con Raniolo, l'incidente e il ritorno; `anteprima del concerto del 2018 <https://www.pressreader.com/usa/rappahannock-news/20181115/281719795613880>`__, *Rappahannock News*, per le operazioni e i concerti cancellati. Le fonti divergono sulla data dell'incidente (30 marzo o maggio 2017).
+.. [#vignola] Frank Vignola, `discografia <https://www.frankvignola.com/music/>`__, e `profilo biografico <https://en.wikipedia.org/wiki/Frank_Vignola>`__, per il duo con Vinny Raniolo.
 
-.. [#bruno] `Comunicato del Jimmy Bruno Guitar Institute <https://news.allaboutjazz.com/jimmy-bruno-guitar-institute-receives-incredible-response-from-guitarists-around-the-world.php>`__, *All About Jazz*, per l'apertura del maggio 2007. `Jimmy Bruno <https://en.wikipedia.org/wiki/Jimmy_Bruno>`__, per il sito di lezioni del 2011. Per le lezioni su YouTube dal 2022 la fonte è un sito di recensioni di corsi, `azsamadlessons.com <https://azsamadlessons.com/tag/jimmy-bruno-online-school/>`__.
+.. [#bruno] `Comunicato del Jimmy Bruno Guitar Institute <https://news.allaboutjazz.com/jimmy-bruno-guitar-institute-receives-incredible-response-from-guitarists-around-the-world.php>`__, *All About Jazz*, per l'apertura del maggio 2007. `Jimmy Bruno <https://en.wikipedia.org/wiki/Jimmy_Bruno>`__, per il sito del 2011, e `canale di Jimmy Bruno <https://www.youtube.com/@JimmyBrunoJazz>`__.
 
 .. [#viewroom] Blue Note, `Julian Lage announces new album View with a Room <https://www.bluenote.com/julian-lage-announces-new-album-view-with-a-room/>`__. Le fonti indicano un numero diverso di brani con Frisell (sei o sette su dieci).
 
 .. [#hekselman] `Gilad Hekselman <https://en.wikipedia.org/wiki/Gilad_Hekselman>`__, per nascita, studi, concorso di Montreux e collaborazioni.
 
-.. [#heartswide] Descrizione del video di *Hearts Wide Open* sul canale Gilad Hekselman (Topic), per data d'uscita, etichetta e organico. Recensione di `AudAudio <https://www.audaud.com/?p=19895>`__ per la scaletta. Le fonti divergono sulla data di registrazione (primavera 2010 o autunno 2011) e sui brani con Turner.
+.. [#heartswide] Gilad Hekselman, `discografia <https://www.giladhekselman.com/discography>`__, per l'edizione Le Chant du Monde CDM 2742037 e i crediti. `Discografia di Mark Turner <https://jazzdiscography.com/Artists/Turner/turner-disc.php>`__, per le sedute del 28 e 29 marzo 2010 a Brooklyn e i quattro brani con Turner. La data di pubblicazione è riportata nella descrizione del video di *Hearts Wide Open*.
 
 .. [#parker] `Jeff Parker <https://en.wikipedia.org/wiki/Jeff_Parker_(musician)>`__, per la biografia, i Tortoise e il trasferimento a Los Angeles.
 
-.. [#newbreed] `The New Breed <https://en.wikipedia.org/wiki/The_New_Breed_(Jeff_Parker_album)>`__, per crediti, titolo e copertina; International Anthem, `scheda del disco <https://intlanthem.com/releases-1/jeff-parker-the-new-breed>`__.
+.. [#newbreed] International Anthem, `riedizione di The New Breed <https://www.intlanthem.com/news/jeff-parker-the-new-breed-ia11-edition-out-now-on-all-digital-music-platforms-lp-in-stores-on-june-27th>`__, per crediti e produzione. Headlands Center for the Arts, `Jeff Parker <https://www.headlands.org/artist/jeff-parker/>`__, per i crediti di *Executive Life*. `Scheda dell'album <https://en.wikipedia.org/wiki/The_New_Breed_(Jeff_Parker_album)>`__, per titolo, data e copertina.
 
 .. [#intlanthem] `International Anthem Recording Company <https://en.wikipedia.org/wiki/International_Anthem_Recording_Company>`__. Le fonti divergono sull'anno di fondazione (2012, 2013 o 2014); la prima pubblicazione è del dicembre 2014.
 
@@ -1027,23 +1040,23 @@ Fonti
 
 .. [#ambar] Will Layman, `Camila Meza and the Nectar Orchestra … "Kallfu" <https://www.popmatters.com/camila-meza-kallfu-premiere-2638497210.html>`__, *PopMatters*, 30 maggio 2019, per Kickstarter e la descrizione del brano. *All About Jazz*, `Ámbar <https://www.allaboutjazz.com/album/ambar-camila-meza>`__, per organico e scaletta. `Camila Meza <https://en.wikipedia.org/wiki/Camila_Meza>`__, per l'anno di registrazione.
 
-.. [#warriors] `Tomorrow's Warriors <https://en.wikipedia.org/wiki/Tomorrow%27s_Warriors>`__. Chris May, `Blume <https://www.allaboutjazz.com/blume-nerija-domino-records-uk-review-by-chris-may.php>`__, *All About Jazz*, per l'origine di Nérija.
+.. [#warriors] Tomorrow's Warriors, `Our Founders <https://tomorrowswarriors.org/about/our-founders/>`__, per Janine Irons, Gary Crosby, la fondazione e gli obiettivi.
 
 .. [#tetteh] Cheri Amour, `How Shirley Tetteh became one of the UK's most exciting new jazz guitarists <https://www.guitarworld.com/features/how-shirley-tetteh-became-one-of-the-uks-most-exciting-new-jazz-guitarists>`__, *Guitar World*, 11 dicembre 2020.
 
-.. [#blume] `Scheda Bandcamp di Nérija <https://nerijamusic.bandcamp.com>`__ e `Bleep <https://bleep.com/release/132479-nrija-blume>`__, per data e scaletta. Descrizione del video di *Riverfest* sul canale Nérija (Topic), per l'uscita del singolo.
+.. [#blume] Domino, `Nérija annunciano Blume <https://www.dominomusic.com/news/de/nerija-announce-debut-album-blume>`__, per organico, autori, singolo e album. La `scheda statunitense <https://resultados.dominomusic.com/index.php/news/us/london-jazz-collective-nerija-announce-debut-album-blume>`__ indica anche gli assoli e l'EP autoprodotto.
 
 .. [#mollestad] `Hedvig Mollestad Thomassen <https://en.wikipedia.org/wiki/Hedvig_Mollestad_Thomassen>`__, per la biografia e il trio. `Store norske leksikon <https://snl.no/Hedvig_Mollestad>`__.
 
 .. [#ekhidna] Rune Grammofon, `Ekhidna <https://runegrammofon.com/products/rcd2215-hedvig-mollestad-ekhidna-lp-cd>`__. `Free Jazz Collective <https://www.freejazzblog.org/2020/06/hedvig-mollestad-ekhidna-rune-grammofon.html>`__, 23 giugno 2020, per la commissione di Vossajazz, lo studio e l'organico. *Louder*, `Hedvig Mollestad on taming the mother of monsters <https://www.loudersound.com/features/hedvig-mollestad-on-taming-the-mother-of-monsters-on-ekhidna>`__, per il titolo.
 
-.. [#bro] `Jakob Bro <https://en.wikipedia.org/wiki/Jakob_Bro>`__, per nascita, collaborazioni e contratto ECM.
+.. [#bro] ECM, `Jakob Bro <https://ecmrecords.com/artists/jakob-bro/>`__, per la presenza nel catalogo come sideman e il debutto per l'etichetta come leader con *Gefion*.
 
-.. [#umaelmo] `Uma Elmo <https://jakobbro.com/web/album/uma-elmo/>`__, scheda di Jakob Bro, per organico, luogo e periodo di registrazione, produzione e brani. Presto Music indica il 2 settembre 2020 come data della seduta.
+.. [#umaelmo] ECM, `Uma Elmo <https://ecmrecords.com/product/uma-elmo-jakob-bro-arve-henriksen-jorge-rossy/>`__, per organico, luogo e periodo di registrazione, data d'uscita e brani.
 
 .. [#lage-blue] `Julian Lage <https://www.bluenote.com/spotlight/julian-lage-squint/>`__, Blue Note. Per la discografia, `Squint <https://en.wikipedia.org/wiki/Squint_(Julian_Lage_album)>`__.
 
-.. [#squint] `Squint <https://en.wikipedia.org/wiki/Squint_(Julian_Lage_album)>`__, per scaletta, organico e produzione. Chris May, `Squint <https://www.allaboutjazz.com/squint-julian-lage-blue-note-records>`__, *All About Jazz*, per il ritardo delle sedute.
+.. [#squint] Blue Note, `Julian Lage e Squint <https://www.bluenote.com/spotlight/julian-lage-squint/>`__, per l'organico, la produzione e l'interruzione delle sedute. Chris May, `Squint <https://www.allaboutjazz.com/squint-julian-lage-blue-note-records>`__, *All About Jazz*, per il ritardo.
 
 .. [#macarthur] MacArthur Foundation, `Mary Halvorson <https://www.macfound.org/fellows/class-of-2019/mary-halvorson>`__. The New School, `comunicato del 2019 <https://blogs.newschool.edu/news/2019/09/mary-halvorson-school-of-jazz-faculty-member-wins-prestigious-macarthur-genius-grant/>`__.
 
@@ -1053,18 +1066,30 @@ Fonti
 
 .. [#mancuso-wiki] `Matteo Mancuso <https://en.wikipedia.org/wiki/Matteo_Mancuso>`__, per data di nascita, studi e tecnica della mano destra.
 
-.. [#journey] Mascot Label Group, `The Journey <https://www.mascotlabelgroup.com/products/matteo-mancuso-the-journey-cd>`__. Crediti sul sito di Matteo Mancuso. Descrizione del video di *Silkroad*, per la dedica a Palermo.
+.. [#journey] Mascot Label Group, `The Journey <https://www.mascotlabelgroup.com/products/matteo-mancuso-the-journey-cd>`__, per l'edizione del 21 luglio 2023. Matteo Mancuso, `discografia <https://www.matteomancuso.net/music>`__, per organico e studio. Descrizione del video ufficiale di *Silkroad* per la dedica a Palermo e l'uso della leva.
 
 .. [#bandcamp] NPR, `Bandcamp Will Forfeit Its Share Of Sales Friday <https://www.npr.org/2020/03/18/817740137/bandcamp-will-forfeit-its-share-of-sales-this-friday>`__, 18 marzo 2020. Rolling Stone, `Bandcamp Fridays Brought in $40 Million for Artists <https://www.rollingstone.com/pro/news/bandcamp-fridays-artists-music-covid-1103769/>`__.
 
-.. [#snarky] `We Like It Here <https://en.wikipedia.org/wiki/We_Like_It_Here>`__, per luogo, modalità di registrazione e organico.
+.. [#snarky] Snarky Puppy, `note di copertina di We Like It Here <https://snarkypuppy.com/assets/liner-notes/We_Like_It_Here.pdf>`__ e `pagina dei video <https://snarkypuppy.com/video>`__, per organico, studio e riprese.
 
 .. [#grasso] `Pasquale Grasso <https://en.wikipedia.org/wiki/Pasquale_Grasso>`__, per nascita, studi, il seminario di Barry Harris in Svizzera nel 1998 e Samara Joy; `biografia ufficiale <https://www.pasqualegrasso.com/bio>`__, per il trasferimento a New York nel 2012. Wikipedia indica il 2011 come inizio dell'attività.
 
 .. [#grasso-duke] Descrizione del video di *In a Mellow Tone* sul canale Pasquale Grasso (Topic), per data, organico e produzione.
 
-.. [#wilson] Guitar Player, `Dan Wilson: Things Eternal <https://www.guitarplayer.com/players/dan-wilson-things-eternal>`__, e ClassicRockHistory.com, `Dan Wilson: The ClassicRockHistory.com Interview <https://www.classicrockhistory.com/dan-wilson-the-classicrockhistory-com-interview/>`__, per Akron, l'inno del titolo, i lutti e il messaggio di DeFrancesco. Descrizione del video ufficiale sul canale Mack Avenue, per l'organico.
+.. [#wilson] Mack Avenue, `Things Eternal <https://mackavenue.com/collections/cd/products/dan-wilson-things-eternal>`__, per data d'uscita e voce registrata di DeFrancesco. Guitar Player, `Dan Wilson: Things Eternal <https://www.guitarplayer.com/players/dan-wilson-things-eternal>`__, e ClassicRockHistory.com, `Dan Wilson: The ClassicRockHistory.com Interview <https://www.classicrockhistory.com/dan-wilson-the-classicrockhistory-com-interview/>`__, per Akron, l'inno del titolo, i lutti e il messaggio di DeFrancesco. Descrizione del video ufficiale sul canale Mack Avenue, per l'organico.
 
 .. [#alexander] Berklee, `Cecil Alexander <https://www.berklee.edu/faculty/cecil-alexander>`__, per Muskegon, studi, premi e insegnamento; Heartcore Records, `Introducing Cecil Alexander <https://heartcore-records.com/products/introducing-cecil-alexander>`__, per l'etichetta e la data. Descrizione del video di *Love You Madly*, per organico e studio.
 
-.. [#stryker-eight] `Dave Stryker <https://en.wikipedia.org/wiki/Dave_Stryker>`__, per Strikezone e i volumi successivi. Descrizione del video di *Pusherman/Superfly* sul canale Dave Stryker Official, per organico, studio e data di registrazione. Le fonti datano *Eight Track* al 2013 o al 2014.
+.. [#stryker-eight] Dave Stryker, `discografia ufficiale <https://www.davestryker.com/>`__, per la data dell'edizione Strikezone e i volumi successivi. Descrizione del video ufficiale di *Pusherman/Superfly* per organico, studio e data di registrazione.
+
+.. [#eta] International Anthem, `The Way Out of Easy <https://www.intlanthem.com/blogs/news/announcing-jeff-parker-eta-ivtet-the-way-out-of-easy>`__, per organico, serate all'ETA e registrazione del disco.
+
+.. [#portal] GroundUP Music, `Camila Meza e Portal <https://www.groundupmusic.net/artists/camilameza>`__, per anno, crediti e collaborazioni.
+
+.. [#lage-trii] Mack Avenue, `Arclight <https://mackavenue.com/products/arclight>`__, e Thom Jurek, `Love Hurts <https://www.allmusic.com/album/mw0003240925>`__, *AllMusic*, per le date e i due organici.
+
+.. [#scenes] Blue Note, `Scenes from Above <https://www.bluenote.com/spotlight/julian-lage-scenes-from-above/>`__, per data d'uscita, composizione e quartetto.
+
+.. [#about-ghosts] Nonesuch, `About Ghosts <https://www.nonesuch.com/albums/about-ghosts>`__, per la continuità con *Cloudward*, gli ospiti e le sovraincisioni.
+
+.. [#route96] Mascot Label Group, `Route 96 <https://www.mascotlabelgroup.com/blogs/news/out-now-matteo-mancuso-route-96>`__, per l'edizione internazionale. Matteo Mancuso, `crediti del disco <https://www.matteomancuso.net/music>`__, per date, studio e formazione. Per il brano e le riprese al Real Teatro Santa Cecilia di Palermo si veda la descrizione del video ufficiale di *Isla Feliz*.

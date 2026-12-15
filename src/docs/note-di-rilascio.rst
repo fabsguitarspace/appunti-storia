@@ -20,6 +20,7 @@ Il volume è in costruzione.
 - Revisione di *Post-bop, acustica e tradizioni rinnovate*. Dave Stryker fra Jack McDuff e Stanley Turrentine; nuova sezione sulla chitarra sola con Ted Greene, autore di *Chord Chemistry*, e Martin Taylor, per undici anni con Stéphane Grappelli. Due nuovi ascolti: Greene e Taylor.
 - Revisione di *La scena attuale*. Nuova sezione sulla tradizione come lingua viva: Pasquale Grasso, allievo di Barry Harris, Dan Wilson e *Things Eternal*, Cecil Alexander alla Heartcore di Kurt Rosenwinkel, Dave Stryker e la Strikezone. Quattro nuovi ascolti: Stryker, Grasso, Alexander, Wilson.
 - Immagini dei nuovi ascolti: copertine e fotogrammi presi dalle anteprime dei video.
+- Revisione dei capitoli 9 e 10. Chiariti i rapporti fra club, etichette e lavoro in studio, e rielaborati i confronti d'ascolto su pulsazione, arrangiamento e ruoli della chitarra. Verificati e aggiornati crediti e fonti, fra cui la fondazione di Tomorrow's Warriors, il debutto di Jakob Bro come leader per ECM e gli organici dei trii di Julian Lage. Il quadro della scena attuale include *The Way Out of Easy* di Jeff Parker, *About Ghosts* di Mary Halvorson, *Portal* di Camila Meza, *Scenes from Above* di Julian Lage e *Route 96* di Matteo Mancuso, con un nuovo ascolto guidato su *Isla Feliz* con Antoine Boyer.
 
 14 dicembre 2026
 ~~~~~~~~~~~~~~~~

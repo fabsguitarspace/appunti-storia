@@ -15,13 +15,14 @@ di Peter Bernstein sia il quintetto del norvegese Lage Lund. A
 Parigi Nguyên Lê riunisce musicisti di jazz e interpreti della
 musica vietnamita intorno alle canzoni della sua infanzia.
 
-Il capitolo segue i luoghi in cui queste musiche prendono forma:
-aule, club, studi e, con i primi progetti finanziati in rete, il
-rapporto diretto con chi ascolta. New York ricorre spesso, ma la
-storia passa anche per Los Angeles, Parigi e Bamako. I protagonisti
-appartengono a più generazioni: Wayne Krantz e Nels Cline erano già
-attivi prima della metà degli anni Novanta, Mary Halvorson e Julian
-Lage arrivano ai loro primi album da leader nel 2008 e nel 2009.
+Club, scuole ed etichette incidono sul modo in cui si suona:
+una serata fissa dà tempo per provare gli stessi brani,
+un'etichetta può farli circolare fuori dalla città in cui sono
+nati, uno studio domestico permette di comporli durante la
+registrazione. New York ricorre spesso, accanto a Los Angeles,
+Parigi e Bamako. Wayne Krantz e Nels Cline erano già attivi prima
+della metà degli anni Novanta; Mary Halvorson e Julian Lage
+pubblicano i loro primi album da leader nel 2008 e nel 2009.
 
 Scuole, concorsi e borse di studio
 ----------------------------------
@@ -43,10 +44,12 @@ Hancock Institute of Jazz, alterna le categorie. Nel 1995 al
 Kennedy Center di Washington si tengono due gare, per chitarra e
 contrabbasso. Fra i chitarristi vince l'olandese **Jesse van
 Ruller**, con Paul Pieper secondo e **Sheryl Bailey** terza. Bailey,
-che aveva studiato con Emily Remler, le dedicherà il disco *A New
-Promise* nel 2010. Nel 2005 la gara di chitarra torna al Kennedy
-Center: vince il norvegese **Lage Lund**, seguito da Miles Okazaki
-e David Mooney. [#monk1995]_ [#monk2005]_ [#bailey]_
+che aveva studiato con Emily Remler, riprende il trio con organo
+in *The Power of 3!* (2002) e dedica a Remler *A New Promise*,
+progetto con la Three Rivers Jazz Orchestra. Nel 2005 la gara di
+chitarra torna al Kennedy Center: vince il norvegese **Lage Lund**,
+seguito da Miles Okazaki e David Mooney.
+[#monk1995]_ [#monk2005]_ [#bailey]_
 
 .. figure:: immagini/capitolo-09/van-ruller-2015.jpg
    :width: 60%
@@ -73,9 +76,11 @@ diventeranno anche i suoi primi datori di lavoro. [#loueke]_
 I club di New York
 ------------------
 
-Uscire dalla scuola significa trovare un posto dove suonare con
-regolarità. A New York due locali del Greenwich Village servono da
-laboratorio per due modi diversi di intendere la chitarra.
+A New York due locali del Greenwich Village permettono di
+capire come una serata ricorrente possa cambiare il lavoro di
+un gruppo. Al 55 Bar prende forma il trio elettrico di Wayne
+Krantz. Da Smalls escono sia dischi di standard sia progetti
+basati su composizioni originali.
 
 Il **55 Bar**, al 55 di Christopher Street, ospita jazz dal 1983.
 Nel seminterrato si esibiscono, fra gli altri, Mike e Leni Stern.
@@ -114,10 +119,10 @@ I due locali offrono una continuità rara per gruppi giovani: il
 tempo di tornare sullo stesso brano davanti a un pubblico. Il 55
 Bar è anche il luogo in cui Krantz registra *2 Drink Minimum*.
 A Smalls, nel 1996, Rosenwinkel suona *Zhivago* con Mark Turner,
-Ben Street, Jeff Ballard e Brad Mehldau al pianoforte. Nel 2000 lo
-incide in studio con gli altri tre, in quartetto. La registrazione
-dal vivo, pubblicata nel 2024, permette di confrontare le due
-versioni. [#twodrink]_ [#nextstep]_ [#smalls-live]_
+Ben Street, Jeff Ballard e Brad Mehldau. Nella versione di studio
+del 2000 suona con Turner, Street e Ballard. La registrazione
+dal vivo, pubblicata nel 2024, permette di seguire come cambia la
+distribuzione degli accordi quando c'è anche il pianoforte. [#twodrink]_ [#nextstep]_ [#smalls-live]_
 
 Le piccole etichette
 --------------------
@@ -146,12 +151,13 @@ Coltrane, sia il gruppo di *The Next Step*, centrato sui brani
 originali. [#freshsound]_ [#smalls-live]_
 
 Altre etichette sono legate a una città o a una scena. La tedesca
-**Enja** pubblica i primi trii di Krantz. Un'altra etichetta tedesca,
-la **ACT**, pubblica Nguyên Lê. A Los Angeles la
-**Cryptogramophone** pubblica i dischi di Nels Cline. A New Haven
-il locale **Firehouse 12** ha uno studio e un'etichetta: lì Mary
-Halvorson registra il suo primo disco da leader. [#instrumentals]_
-[#dragonshead]_
+**Enja** pubblica i primi trii di Krantz. Un'altra etichetta tedesca, la **ACT**, pubblica Nguyên Lê,
+il cui progetto fra Parigi e Amburgo coinvolge anche la radio
+tedesca NDR. A Los Angeles la **Cryptogramophone** pubblica i
+dischi di Nels Cline. A New Haven **Firehouse 12** riunisce un
+locale, uno studio e un'etichetta: lì Mary Halvorson registra
+il suo primo disco da leader.
+[#twodrink]_ [#tales]_ [#instrumentals]_ [#dragonshead]_
 
 Peter Bernstein: la continuità
 ------------------------------
@@ -253,8 +259,8 @@ sassofono tenore di Mark Turner. [#rosenwinkel]_ [#smalls]_
 edito dalla Verve nel 2001, è il disco del quartetto con Turner, il
 contrabbassista Ben Street e il batterista Jeff Ballard. I brani sono
 tutti di Rosenwinkel. Chitarra e sax condividono spesso il tema:
-la chitarra dà alla linea un attacco più netto, il tenore può
-tenerla in aria mentre l'attacco della corda è già svanito. Nel
+la chitarra rende netto l'inizio della nota, mentre il tenore può
+continuare a sostenerla quando la corda ha già perso intensità. Nel
 brano che dà il titolo al disco Rosenwinkel passa al pianoforte.
 La formazione si presta così a più disposizioni della melodia e
 degli accordi, anche a organico invariato. [#nextstep]_
@@ -273,11 +279,10 @@ Ben Monder: accordi e voce
 
 **Ben Monder** nasce nel 1962 e studia al Westchester Conservatory,
 all'Università di Miami e al Queens College. Uno dei suoi primi
-lavori, nel 1986, è con l'organista Jack McDuff. Negli anni Novanta
-diventa uno dei chitarristi più richiesti di New York, soprattutto
-nelle formazioni che hanno bisogno di accordi complessi e di un
-suono capace di riempire lo spazio. Suona con Lee Konitz, Paul
-Motian, Kenny Wheeler e nell'orchestra di Maria Schneider. [#monder]_
+lavori, nel 1986, è con l'organista Jack McDuff. Negli anni Novanta lavora anche con Lee Konitz, Paul Motian
+e Kenny Wheeler, e suona nell'orchestra di Maria Schneider.
+Come leader esplora il rapporto fra accordi, voce e timbri
+sostenuti in formazioni molto più piccole. [#monder]_
 
 .. figure:: immagini/capitolo-09/monder-2011.jpg
    :width: 60%
@@ -297,10 +302,11 @@ sopra come un secondo strumento. Nel 2016 Monder suonerà la chitarra
 in *Blackstar*, l'ultimo disco di David Bowie. [#excavation]_
 [#monder]_
 
-In :ref:`Mistral <ascolto-mistral>` la chitarra fa insieme il
-lavoro dell'accompagnamento e quello della trama. Il confronto con
-gli accordi di Bernstein mostra due idee molto diverse di che cosa
-possa fare una chitarra dentro un piccolo gruppo.
+In :ref:`Mistral <ascolto-mistral>` un pedale del basso di
+Sverrisson lascia alla chitarra il compito di far sentire i
+cambi d'accordo. In :ref:`Signs of Life <ascolto-signs-of-life>`
+Bernstein può affidare parte dello stesso lavoro a Mehldau
+mentre porta avanti la melodia.
 
 Nels Cline: dal punk al jazz
 ----------------------------
@@ -356,10 +362,11 @@ Ultramarine e nel 1987 entra nell'Orchestre National de Jazz.
    Gudlaugsson, `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Nguyen-Le.jpg>`__.
 
-*Tales from Viêt-Nam* nasce da questo percorso. È registrato fra
-ottobre e novembre 1995 ai Gimmick Studios in Francia e
-allo studio della radio NDR di Amburgo, e pubblicato
-dalla ACT nel 1996. Quasi tutti i brani partono da canzoni
+*Tales from Viêt-Nam* nasce da questo percorso. Il disco è
+registrato fra ottobre e novembre 1995, per lo più ai Gimmick
+Studios in Francia; due brani sono registrati alla radio NDR di
+Amburgo. Lê indica il 1996 come anno d'uscita per la ACT;
+la scheda dell'etichetta riporta il 1997. Quasi tutti i brani partono da canzoni
 tradizionali vietnamite. Accanto alla chitarra elettrica, acustica e
 *fretless* di Lê e alla sua chitarra sintetizzatore ci sono la
 cantante Huong Thanh e Hao Nhien, che suona la cetra, il *đàn bầu*
@@ -420,9 +427,9 @@ sassofono soprano in due, fra cui *Naima* di John Coltrane.
 
 Loueke canta mentre suona. A volte usa i *click*, suoni
 prodotti con la lingua, come accenti del suo fraseggio vocale.
-L'accostamento allo *scat* aiuta a sentirne la funzione ritmica. Le sue parti di chitarra uniscono le figure ripetute
-della musica dell'Africa occidentale, gli accordi del jazz e metri
-spesso irregolari. In :ref:`Karibu <ascolto-karibu>` cerca di
+I *click* possono scandire una figura indipendente dalla mano
+destra. Nelle parti di chitarra, figure ripetute e accenti
+ritmici convivono con accordi di più voci e metri irregolari. In :ref:`Karibu <ascolto-karibu>` cerca di
 distinguere che cosa fa la voce e che cosa fa la chitarra.
 [#loueke]_ [#npr-loueke]_
 
@@ -671,10 +678,11 @@ puoi cominciare da questi tre confronti.
   Copertina dell'album *Tales from Viêt-Nam* (ACT, 1996), mostrata
   nel video del canale Nguyên Lê (Topic).
 
-  Ascolta come la melodia si muove sulle singole note: scivola da
-  un'altezza all'altra o salta? Poi cerca un momento in cui la
-  chitarra riprende lo stesso modo di piegare le note. Infine nota
-  quali strumenti tengono il ritmo.
+  Il brano accosta due canti, *The Pillow* e *The Hill*. Segui
+  una nota tenuta da Huong Thanh e il modo in cui ne cambia
+  l'altezza. Poi cerca uno strumento che riprenda quel movimento.
+  Al passaggio fra i due canti, ascolta come cambia il sostegno
+  ritmico. [#tales-brani]_
 
 - **Ben Monder** — *Mistral* (Monder), dall'album *Excavation*
   (Arabesque AJ-0148, 2000), registrazione del 30 giugno e del 19 e
@@ -693,10 +701,10 @@ puoi cominciare da questi tre confronti.
   Copertina della ristampa di *Excavation* (Sunnyside, 2006),
   mostrata nel video del canale Ben Monder (Topic).
 
-  Segui le note lunghe del basso mentre la chitarra dispone le
-  note degli accordi su più registri. Cerca un cambio d'accordo
-  che avviene sulla stessa nota del basso: quale voce della
-  chitarra ti fa sentire il cambiamento?
+  Segui le note lunghe del basso mentre Monder fa risuonare
+  le corde una dopo l'altra. Quando l'armonia cambia sopra
+  una nota grave tenuta, prova a seguire la voce più acuta
+  della chitarra come fosse una melodia a sé.
 
 - **Kurt Rosenwinkel** — *Zhivago* (Rosenwinkel), dall'album *The
   Next Step* (Verve, 2001), registrazione fra il 12 maggio e il 27
@@ -781,10 +789,11 @@ puoi cominciare da questi tre confronti.
   Copertina dell'album *Early Songs* (Criss Cross, 2008), mostrata
   nel video del canale Lage Lund (Topic).
 
-  Nel tema ascolta la melodia bebop esposta da chitarra e sassofono.
-  Nell'assolo di Lund cerca una frase lunga che attraversa più cambi
-  di accordo senza fermarsi e confrontala con le frasi di Bernstein
-  in *Signs of Life*.
+  Nel tema segui gli attacchi della chitarra e del sassofono.
+  Quando Lund improvvisa, continua a battere il tempo e senti
+  dove la frase si prolunga oltre il cambio d'accordo.
+  In :ref:`Signs of Life <ascolto-signs-of-life>` confronta il
+  modo in cui Bernstein e Mehldau si lasciano spazio.
 
 - **Mary Halvorson Trio** — *Dragon's Head (No. 9)* (Halvorson),
   dall'album *Dragon's Head* (Firehouse 12, 2008), registrazione del
@@ -833,18 +842,17 @@ puoi cominciare da questi tre confronti.
 Verso il capitolo successivo
 ----------------------------
 
-Alla fine degli anni Duemila convivono gruppi che costruiscono
-il loro linguaggio suonando ogni settimana nello stesso club e
-progetti che nascono incrociando circuiti lontani. I contrasti si
-sentono nella musica: il quartetto di Bernstein e quello di
-Rosenwinkel danno agli accordi ruoli diversi, mentre i trii di
-Krantz, Cline e Halvorson organizzano in modi diversi l'interazione
-fra chitarra, basso e batteria. La produzione domestica e la
-distribuzione in rete aggiungono passaggi fra questi circuiti.
+Nelle due versioni di *Zhivago* si sente il passaggio dal
+lavoro in un club alla scelta dell'organico in studio. Con
+*Heartcore* la registrazione diventa parte della composizione;
+con *The Remedy* la rete aiuta a portare fuori dal club ciò
+che il gruppo ha suonato dal vivo.
 
-Il capitolo successivo segue la generazione che comincia a
-incidere dal 2010 e il modo in cui queste collaborazioni cambiano
-con la diffusione del digitale.
+Nel :ref:`capitolo successivo <capitolo-scena-attuale>`
+ritornano entrambi i modi di lavorare. Jeff Parker costruisce
+basi campionate e sviluppa anche un quartetto attraverso serate
+regolari. Julian Lage e Mary Halvorson cambiano organico per
+esplorare nuove possibilità di scrittura.
 
 Parole del capitolo
 -------------------
@@ -912,7 +920,7 @@ Fonti
 
 .. [#nextstep] Universal Music, `The Next Step <https://www.universalmusic.it/musica-jazz/album/the-next-step_20014267995/>`__, per scaletta e crediti. Glenn Astarita, `The Next Step <https://www.allaboutjazz.com/the-next-step-kurt-rosenwinkel-verve-music-group-review-by-glenn-astarita/>`__, *All About Jazz*, per il passaggio al pianoforte. `MusicBrainz <https://musicbrainz.org/release/378706a2-7fbd-4065-884d-cf7c6e5205fe>`__, per le date delle sessioni.
 
-.. [#crisscross] `Criss Cross Jazz <https://en.wikipedia.org/wiki/Criss_Cross_Jazz>`__, che riprende il *New Grove Dictionary of Jazz* per la storia dell'etichetta. `Somethin's Burnin' <https://www.peterbernsteinmusic.com/somethins-burnin>`__, scheda di Peter Bernstein.
+.. [#crisscross] `Criss Cross Jazz <https://en.wikipedia.org/wiki/Criss_Cross_Jazz>`__, che riprende il *New Grove Dictionary of Jazz* per la storia dell'etichetta. `Somethin's Burnin' <https://www.peterbernsteinmusic.com/somethins-burnin>`__, scheda di Peter Bernstein, e `Criss Cross 1079 <https://crisscrossjazz.com/album/1079.html>`__ per data e organico.
 
 .. [#instrumentals] `Instrumentals <https://ncline.bandcamp.com/album/instrumentals>`__, scheda di Nels Cline con scaletta e crediti, e `catalogo Cryptogramophone CG113 <https://static.cryptogramophone.org/node/113.html>`__.
 
@@ -936,11 +944,13 @@ Fonti
 
 .. [#tales] Nguyên Lê, `Tales from Viêt-Nam <https://www.nguyen-le.com/Site_Nu/Tales_from_VN.html>`__, per anno (1996), scaletta, note d'autore, luoghi di registrazione e crediti. La `scheda ACT <https://actmusic.com/en/tales-from-viet-nam/ACT-9225-2>`__ riporta il 1997.
 
+.. [#tales-brani] Nguyên Lê, `note sui brani di Tales from Viêt-Nam <https://www.nguyen-le.com/Site_Nu/Tales_VN_mp3.html>`__, per i due canti e gli scambi nell'arrangiamento di *The Banyan Tree Song*.
+
 .. [#karibu] Universal Music, `Karibu <https://www.universalmusic.it/musica-jazz/album/karibu_30801356094/>`__, per i crediti per brano, e `MusicBrainz <https://musicbrainz.org/release/1da908fd-e21a-424d-a1a4-e5632b748dcf>`__, per le sessioni.
 
 .. [#lund] `Biografia di Lage Lund <https://www.lagelund.com/about>`__, per Berklee e Juilliard. `Profilo biografico <https://en.wikipedia.org/wiki/Lage_Lund>`__, per gli inizi e la borsa Fulbright.
 
-.. [#earlysongs] Criss Cross, `Early Songs <https://crisscrossjazz.bandcamp.com/album/early-songs>`__, scheda dell'etichetta con scaletta, organico e dati di registrazione.
+.. [#earlysongs] Criss Cross, `Early Songs <https://www.crisscrossjazz.com/album/1307.html>`__, scheda dell'etichetta con scaletta, organico e dati di registrazione.
 
 .. [#halvorson] National Endowment for the Arts, `Art Talk with Guitarist Mary Halvorson <https://www.arts.gov/stories/blog/2017/art-talk-guitarist-mary-halvorson>`__, per la formazione con Anthony Braxton. `MacArthur Foundation <https://www.macfound.org/fellows/class-of-2019/mary-halvorson>`__, per il percorso musicale.
 
@@ -950,7 +960,7 @@ Fonti
 
 .. [#schneider] National Endowment for the Arts, `intervista a Maria Schneider <https://www.arts.gov/honors/jazz/maria-schneider>`__, per il modello ArtistShare, e `Recording Academy <https://www.grammy.com/albums/concert-in-the-garden/>`__, per il premio. `Scheda dell'album sul sito di Maria Schneider <https://mariaschneider.com/home/albuminfo?id=60>`__.
 
-.. [#bailey] Bill Milkowski, `Sheryl Bailey: Gone, Not Forgotten <https://www.jazztimes.com/archives/sheryl-bailey-gone-not-forgotten/>`__, *JazzTimes*, per Emily Remler, il concorso del 1995 e *A New Promise*.
+.. [#bailey] Bill Milkowski, `Sheryl Bailey: Gone, Not Forgotten <https://www.jazztimes.com/archives/sheryl-bailey-gone-not-forgotten/>`__, *JazzTimes*, per Emily Remler, il concorso del 1995 e *A New Promise*. AllMusic, `The Power of 3! <https://www.allmusic.com/album/the-power-of-3%21-mw0000332778>`__, per anno e formazione con organo.
 
 .. [#smalls-live] Heartcore Records, `The Next Step Band (Live at Smalls, 1996) <https://heartcore-records.com/products/the-next-step-band-live-at-smalls-1996>`__, per l'archivio pubblicato nel 2024 e la partecipazione di Brad Mehldau.
 
