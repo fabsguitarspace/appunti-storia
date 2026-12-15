@@ -441,6 +441,79 @@ qualche istante dal centro armonico del riff. L'album esce nel
    Blue*. Negli Appunti di Teoria trovi
    l'`analisi corrispondente <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/13-percorsi-autore.html#autore-scofield>`__.
 
+Studio, radio e *smooth jazz*
+-----------------------------
+
+Negli anni Settanta Los Angeles ha una delle più grandi comunità di
+musicisti di studio. **Larry Carlton**, nato a Torrance, in
+California, il 2 marzo 1948, suona in centinaia di sedute, per Joni
+Mitchell e per gli Steely Dan, ed è il chitarrista dei Crusaders, un
+gruppo che mescola jazz, soul e funk. Il suo assolo in *Kid
+Charlemagne*, dall'album *The Royal Scam* degli Steely Dan (1976), è
+fra i più celebri assoli di chitarra della musica pop: la rivista
+*Rolling Stone* lo mette fra le migliori canzoni per chitarra. Nel 1978
+Carlton pubblica per la Warner Bros. *Larry Carlton*, registrato nel
+suo studio di Hollywood, il Room 335. Il brano d'apertura, :ref:`Room
+335 <ascolto-room-335>`, prende il nome dallo studio e diventa il suo
+pezzo più noto. [#carlton]_ [#carlton-lp]_
+
+Dalla fine degli anni Settanta una parte della *fusion* si sposta
+verso brani più brevi, melodie cantabili e suoni levigati, adatti
+alla radio. Il 14 febbraio 1987 la stazione KMET di Los Angeles
+abbandona il rock e diventa KTWV, «The Wave», con un formato per
+adulti fatto di jazz strumentale, pop e *new age*. Negli anni
+successivi questo formato prende il nome di *smooth jazz* e si
+diffonde in molte città statunitensi. La chitarra è uno degli
+strumenti principali del genere: suona la melodia sopra basi di
+tastiere e batteria, spesso con un suono pulito, poco distorto e
+molto riverberato. [#ktwv]_
+
+Nel 1991 il tastierista Bob James fonda i Fourplay con il
+chitarrista Lee Ritenour, un altro musicista di studio di Los
+Angeles; nel 1997 Larry Carlton prende il suo posto. Carlton aveva
+superato un'aggressione che gli aveva lasciato il braccio sinistro
+paralizzato per mesi. **Chuck Loeb**, nato nel 1955 nello stato di New York, si forma
+a Berklee e dal 1979 suona con il sassofonista Stan Getz, poi negli
+Steps Ahead del vibrafonista Mike Mainieri. Negli anni Novanta
+pubblica dischi di *smooth jazz*, fra cui *The Music Inside* (1996),
+e fonda il gruppo Metro. Nel 2010 sostituisce Carlton nei Fourplay.
+Muore il 31 luglio 2017. [#carlton]_ [#loeb]_
+
+La *fusion* tecnica: Henderson e Gambale
+-----------------------------------------
+
+Negli stessi anni a Los Angeles cresce una *fusion* diversa, più
+vicina al rock e ai virtuosismi della chitarra elettrica. Molti
+chitarristi passano dal Guitar Institute of Technology (GIT) di
+Hollywood, una scuola dedicata alla chitarra moderna.
+[#gambale]_
+
+**Scott Henderson**, nato a West Palm Beach, in Florida, il 26
+agosto 1954, suona con il violinista Jean-Luc Ponty e nel 1984 fonda
+i **Tribal Tech** con il bassista Gary Willis. Nel 1986 entra nella
+Elektric Band di Chick Corea, che lascia dopo pochi mesi; dal 1989
+al 1992 suona con lo Zawinul Syndicate del tastierista Joe Zawinul.
+Nei suoi assoli il blues convive con un suono distorto da chitarra
+rock. [#henderson]_ [#tribaltech]_
+
+**Frank Gambale**, nato in Australia il 22 dicembre 1958 e cresciuto
+a Canberra, si diploma al GIT e ci insegna dal 1984 al 1986. Nel 1987
+prende il posto di Henderson nella Chick Corea Elektric Band, dove
+resta sei anni. Gambale è il chitarrista più associato allo *sweep
+picking*: il plettro attraversa più corde con un solo movimento,
+come una pennata rallentata, e ogni corda suona una nota diversa
+dell'arpeggio. Ne scrive già da studente, nel libro *Speed Picking*.
+La Elektric Band incide per la GRP, l'etichetta fondata dal pianista
+Dave Grusin e dal produttore Larry Rosen, che negli anni Ottanta
+pubblica molta *fusion* e molto *smooth jazz*.
+[#gambale]_ [#elektric]_
+
+.. note::
+
+   Questa sezione e gli ultimi tre ascolti del capitolo vanno oltre la
+   metà degli anni Ottanta. Sono qui perché continuano la storia della
+   *fusion* e dei musicisti di studio cominciata in questo capitolo.
+
 Ascolti guidati
 ---------------
 
@@ -633,6 +706,26 @@ cronologico.
   il solista cambia, segui gli accordi della chitarra sotto le
   tastiere e ascolta quanto spazio lasciano al basso.
 
+- **Larry Carlton** — *Room 335* (Carlton), dall'LP *Larry Carlton*
+  (Warner Bros., 1978), registrato al Room 335 di Hollywood. Uscito il
+  31 luglio 1978. [#carlton-lp]_
+
+  .. _ascolto-room-335:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=PeXIWyhB4F8>`__
+
+  .. figure:: immagini/capitolo-06/carlton-1978.jpg
+     :width: 200px
+     :alt: Copertina dell'LP Larry Carlton
+
+     Copertina dell'LP *Larry Carlton* (Warner Bros., 1978), mostrata
+     nel video del canale Larry Carlton (Topic), ritagliata.
+
+  Ascolta come la chitarra espone la melodia sopra il gruppo: quanto
+  è distorto il suono, e quanto dura ogni nota? Nell'assolo segui le
+  note piegate, che vengono dal blues, e confrontale con le linee
+  veloci di Holdsworth in :ref:`Fred <ascolto-fred>`.
+
 - **Pat Metheny Group** — *Are You Going with Me?* (Metheny e Mays),
   dall'LP *Offramp* (ECM 1216), registrazione dell'ottobre 1981 negli
   studi Power Station di New York, con Lyle Mays alle tastiere, Steve
@@ -676,6 +769,66 @@ cronologico.
   Quando spunta la chitarra, prova a tenere in mente il riff del
   basso mentre Scofield piega le note e si allontana da quel
   riferimento.
+
+- **Chick Corea Elektric Band** — *Eye of the Beholder* (Corea),
+  dall'album *Eye of the Beholder* (GRP, 1988), con Frank Gambale alla
+  chitarra, John Patitucci al basso, Dave Weckl alla batteria ed Eric
+  Marienthal al sassofono. [#elektric]_
+
+  .. _ascolto-eye-beholder:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=9IlwwD2zuso>`__
+
+  .. figure:: immagini/capitolo-06/elektric-eye.jpg
+     :width: 200px
+     :alt: Copertina dell'album Eye of the Beholder
+
+     Copertina dell'album *Eye of the Beholder* (GRP, 1988), mostrata
+     nel video del canale Chick Corea Elektric Band (Topic), ritagliata.
+
+  Segui la chitarra quando raddoppia le linee del pianoforte e del
+  sassofono. Nei passaggi solistici ascolta gli arpeggi rapidi:
+  riesci a sentire le singole note o arriva un'unica onda di suono?
+
+- **Scott Henderson and Tribal Tech** — *Nomad* (Henderson),
+  dall'album *Nomad* (1990), registrato nell'aprile 1988, con Gary
+  Willis al basso, David Goldblatt alle tastiere, Steve Houghton alla
+  batteria e Brad Dutz alle percussioni. [#tribaltech]_
+
+  .. _ascolto-nomad:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=3R7aZRbeNJA>`__
+
+  .. figure:: immagini/capitolo-06/tribal-tech-nomad.jpg
+     :width: 200px
+     :alt: Copertina dell'album Nomad di Tribal Tech
+
+     Copertina dell'album *Nomad*, mostrata nel video del canale Scott
+     Henderson (Topic), ritagliata.
+
+  Confronta il suono della chitarra con quello di Gambale: quale dei
+  due usa più distorsione? Nell'assolo di Henderson ascolta come
+  alterna frasi veloci e note lunghe piegate, come un chitarrista
+  blues.
+
+- **Chuck Loeb** — *The Music Inside* (Loeb), dall'album *The Music
+  Inside* (Shanachie, 1996). [#loeb]_
+
+  .. _ascolto-music-inside:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=M9F2ps794d4>`__
+
+  .. figure:: immagini/capitolo-06/loeb-music-inside.jpg
+     :width: 200px
+     :alt: Copertina dell'album The Music Inside
+
+     Copertina dell'album *The Music Inside* (Shanachie, 1996),
+     mostrata nel video del canale Chuck Loeb (Topic), ritagliata.
+
+  Conta quante volte torna la melodia principale e quanto dura
+  l'assolo rispetto al tema. Confronta poi il suono della chitarra e
+  la durata del brano con :ref:`Room 335 <ascolto-room-335>`: che
+  cosa è cambiato in diciotto anni?
 
 Verso il capitolo successivo
 ----------------------------
@@ -778,6 +931,22 @@ Fonti
    Le incisioni scelte mettono a confronto il trio con organo,
    l'ensemble elettrico, il gruppo *funk* e l'arrangiamento di
    studio. Altre formazioni, fra cui Weather Report e gli
-   Eleventh House di Coryell, e il lavoro di chitarristi di
-   studio come Larry Carlton e Lee Ritenour, amplierebbero il
-   quadro dei circuiti della *fusion*.
+   Eleventh House di Coryell, amplierebbero il quadro dei circuiti
+   della *fusion*. Lee Ritenour compare solo nel testo, accanto a
+   Larry Carlton.
+
+.. [#carlton] `Larry Carlton <https://en.wikipedia.org/wiki/Larry_Carlton>`__, per nascita, lavoro in studio, Steely Dan, l'aggressione e i Fourplay. `Fourplay <https://en.wikipedia.org/wiki/Fourplay>`__, per la fondazione e i cambi di chitarrista. Le fonti consultate non indicano con precisione gli anni nei Crusaders.
+
+.. [#carlton-lp] `Larry Carlton (album) <https://en.wikipedia.org/wiki/Larry_Carlton_(album)>`__, per data, etichetta e studio. Descrizione del video di *Room 335* sul canale Larry Carlton (Topic).
+
+.. [#ktwv] `KTWV <https://en.wikipedia.org/wiki/KTWV>`__, per il cambio di formato del 14 febbraio 1987, e `Smooth jazz radio <https://en.wikipedia.org/wiki/Smooth_jazz_radio>`__, per l'origine del nome.
+
+.. [#loeb] `Chuck Loeb <https://en.wikipedia.org/wiki/Chuck_Loeb>`__ e WBGO, `Versatile Guitarist Chuck Loeb … Dies at 61 <https://www.wbgo.org/music/2017-08-01/versatile-guitarist-chuck-loeb-a-member-of-fourplay-and-steps-ahead-dies-at-61>`__, 1° agosto 2017. Le fonti indicano come luogo di nascita Nyack o Suffern. Descrizione del video di *The Music Inside* sul canale Chuck Loeb (Topic), per l'anno d'uscita.
+
+.. [#henderson] `Scott Henderson <https://en.wikipedia.org/wiki/Scott_Henderson>`__, per nascita e collaborazioni. Le fonti divergono sulla durata del periodo con Corea (pochi mesi, 1986–1987 o 1986–1988).
+
+.. [#tribaltech] `Tribal Tech <https://en.wikipedia.org/wiki/Tribal_Tech>`__ e `Nomad <https://en.wikipedia.org/wiki/Nomad_(Tribal_Tech_album)>`__, per la registrazione del 1988 e l'uscita su Relativity. Il video del canale Scott Henderson (Topic) indica Columbia e il 18 gennaio 1990; i crediti dell'organico vengono dal video di *Nomad* sul canale Tribal Tech (Topic).
+
+.. [#gambale] `Frank Gambale <https://en.wikipedia.org/wiki/Frank_Gambale>`__ e `biografia ufficiale <https://frankgambale.com/bio.htm>`__, per nascita, GIT, *Speed Picking* e la Elektric Band. Muziekweb, scheda *Frank Gambale*, per gli anni d'insegnamento al GIT.
+
+.. [#elektric] Descrizione del video di *Eye of the Beholder* sul canale Chick Corea Elektric Band (Topic), per anno e organico.

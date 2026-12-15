@@ -730,6 +730,47 @@ nell'orchestra del *Tonight Show* di Jay Leno; dal 1995 al 2010 ne è
 il direttore. Per quindici anni un chitarrista jazz suona ogni sera
 davanti al pubblico della televisione americana. [#eubanks]_
 
+**Dave Stryker**, nato a Omaha, nel Nebraska, il 30 marzo 1957,
+segue un'altra strada del *mainstream*: quella dell'organo e del
+sassofono tenore. Nel 1978 si trasferisce a Los Angeles, dove studia
+con il chitarrista Billy Rogers e conosce l'organista Jack McDuff,
+con cui suonerà; nel 1980 arriva a New York. Dal 1986 passa dieci
+anni in tournée con il sassofonista Stanley Turrentine. Il trio con
+organo, che nel :ref:`capitolo sulle modernità plurali
+<capitolo-modernita>` aveva formato Grant Green e George Benson,
+resta per lui il punto di partenza (vedi anche il :ref:`capitolo
+sulla scena attuale <capitolo-scena-attuale>`). [#stryker]_
+
+Chitarra sola e accordi: Ted Greene e Martin Taylor
+---------------------------------------------------
+
+Accanto a Joe Pass, altri chitarristi lavorano sulla chitarra sola,
+in cui lo stesso musicista suona melodia, accordi e linea del basso.
+
+**Ted Greene** nasce a Los Angeles il 26 settembre 1946 e vive quasi
+sempre nella zona di Encino. Più che come concertista è conosciuto
+come insegnante e come autore di libri. *Chord Chemistry* (1971) è
+un catalogo ragionato di posizioni di accordi e di modi per
+collegarli; seguono *Modern Chord Progressions* e i due volumi di
+*Jazz Guitar Single Note Soloing* (1978). Molti chitarristi di Los
+Angeles studiano con lui privatamente. *Solo Guitar* (1977) è
+l'unico disco che pubblica come leader: standard e canzoni
+arrangiati per chitarra sola, con linee interne che si muovono
+dentro gli accordi. Greene muore a Encino alla fine di luglio 2005.
+[#greene]_ [#greene-solo]_
+
+**Martin Taylor** nasce a Harlow, in Inghilterra, il 20 ottobre
+1956. Il padre, il contrabbassista William «Buck» Taylor, suona
+spesso nello stile del Quintette du Hot Club de France. Presentato a
+Stéphane Grappelli dal chitarrista Ike Isaacs, Taylor sostituisce un
+chitarrista del gruppo per alcune date europee e poi ci resta: suona
+e incide con Grappelli per undici anni, fra la fine degli anni
+Settanta e gli anni Ottanta. Negli stessi anni comincia a suonare
+da solo, con le dita, tenendo insieme basso, accordi e melodia, e
+pubblica per l'etichetta scozzese Linn. Nel 2002 riceve il titolo di
+membro dell'Ordine dell'Impero britannico (MBE) per i servizi al
+jazz. [#taylor]_ [#artistry]_
+
 Ascolti guidati
 ---------------
 
@@ -862,6 +903,27 @@ puoi cominciare da questi tre confronti.
   chitarra, segui la linea grave durante il cambio di frase e
   ascolta che cosa aggiunge Vasconcelos.
 
+- **Ted Greene** — *Danny Boy (Londonderry Air)* (tradizionale,
+  arrangiamento di Greene), dall'LP *Solo Guitar* (PMP, 1977),
+  registrato in due sedute alla Sound House di Hollywood, chitarra
+  sola. [#greene-solo]_
+
+  .. _ascolto-danny-boy:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=Xa3tHd_rzYo>`__
+
+  .. figure:: immagini/capitolo-08/greene-solo.jpg
+     :width: 200px
+     :alt: Copertina dell'LP Solo Guitar di Ted Greene
+
+     Copertina della ristampa in CD di *Solo Guitar* (Art of Life),
+     mostrata nel video del canale Ted Greene (Topic), ritagliata.
+
+  Segui la melodia, che tutti conoscono, e ascolta che cosa succede
+  sotto: le voci interne degli accordi si muovono mentre la melodia
+  resta ferma? Confronta poi con :ref:`Cherokee <ascolto-cherokee>`
+  di Pass: chi suona più note, e chi più accordi?
+
 - **John Abercrombie Quartet** — *Arcade* (Abercrombie), dall'LP
   *Arcade* (ECM 1133, 1979), registrazione del dicembre 1978 al Talent
   Studio di Oslo, con Richie Beirach al pianoforte, George Mraz al
@@ -975,6 +1037,27 @@ puoi cominciare da questi tre confronti.
   Segui la melodia della canzone e nota quanto la chitarra la
   modifica. Cerca una nota lunga e ascolta come cambia mentre
   risuona. Chi accompagna, quando la chitarra suona il tema?
+
+- **Martin Taylor** — *Georgia on My Mind* (Hoagy Carmichael), dall'album
+  *Artistry* (Linn, 1992), registrazione del maggio 1992 ai Langley
+  Studios, nel Devon, con la produzione di Steve Howe, chitarra sola.
+  [#artistry]_
+
+  .. _ascolto-georgia:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=0jTgY6r7v9M>`__
+
+  .. figure:: immagini/capitolo-08/taylor-artistry.jpg
+     :width: 200px
+     :alt: Copertina dell'album Artistry di Martin Taylor
+
+     Copertina dell'album *Artistry* (Linn), mostrata nel video del
+     canale Martin Taylor (Topic), ritagliata.
+
+  Cerca le note gravi: Taylor suona una linea di basso che cammina
+  sotto la melodia? Ascolta dove la melodia si interrompe per lasciar
+  passare un accordo, e confronta con :ref:`Danny Boy
+  <ascolto-danny-boy>` di Ted Greene.
 
 Verso il capitolo successivo
 ----------------------------
@@ -1130,3 +1213,13 @@ Fonti
    testo perché estendono il confronto alla voce e a una seconda
    chitarra. Per Burrell, Benson e Scofield il volume segue altre
    incisioni nei capitoli dedicati al soul jazz e all'elettricità.
+
+.. [#stryker] `Dave Stryker <https://en.wikipedia.org/wiki/Dave_Stryker>`__ e Rutgers Mason Gross School of the Arts, `Dave Stryker <https://www.masongross.rutgers.edu/bio/Dave-Stryker/>`__, per Omaha, Los Angeles, Billy Rogers, McDuff e i dieci anni con Turrentine. Alcune fonti citano solo l'arrivo a New York nel 1980, senza il passaggio da Los Angeles.
+
+.. [#greene] `Ted Greene <https://en.wikipedia.org/wiki/Ted_Greene>`__ e `biografia sul sito ufficiale <https://www.tedgreene.com/Personal/biography.asp>`__. Premier Guitar, `Forgotten Heroes: Ted Greene <https://www.premierguitar.com/artists/forgotten-heroes-ted-greene>`__. Le fonti divergono sulla data di *Modern Chord Progressions* (1976 o 1981) e sul giorno della morte (23 o 25 luglio 2005).
+
+.. [#greene-solo] `Ted Greene <https://en.wikipedia.org/wiki/Ted_Greene>`__, per l'etichetta PMP e l'unico disco da leader; AllMusic, `Solo Guitar <https://www.allmusic.com/album/MW0000266284>`__, per lo studio; Art of Life Records, `Ted Greene <https://artofliferecords.com/tedgreene.html>`__, per le due sedute e la ristampa in CD (AL1011-2). Descrizione del video di *Danny Boy* sul canale Ted Greene (Topic).
+
+.. [#taylor] `Martin Taylor <https://en.wikipedia.org/wiki/Martin_Taylor_(guitarist)>`__ e National Jazz Archive, `Martin Taylor: Interview <https://nationaljazzarchive.org.uk/view/1633523-martin-taylor-interview-2>`__, per gli anni con Grappelli. `Biografia ufficiale <https://martintaylor.com/bio/>`__.
+
+.. [#artistry] AllMusic, `Artistry <https://www.allmusic.com/album/artistry-mw0000184951>`__, per le date e lo studio; `discografia ufficiale <https://martintaylor.com/discography>`__, per la produzione di Steve Howe; Linn Records, `Artistry <https://linnrecords.com/node/67580>`__. Le fonti datano l'uscita al 1992; il sito di Linn al 1993. Descrizione del video di *Georgia on My Mind* sul canale Martin Taylor (Topic).

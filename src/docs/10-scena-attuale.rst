@@ -23,7 +23,7 @@ Questo capitolo racconta un periodo che non è ancora finito. I
 musicisti sono vivi e attivi, le discografie crescono, e le fonti
 sono soprattutto schede delle etichette, interviste e recensioni.
 Per questo il capitolo non indica una corrente dominante né una
-classifica. Segue dieci percorsi diversi, scelti perché mostrano
+classifica. Segue percorsi diversi, scelti perché mostrano
 modi diversi di suonare e di lavorare: il quartetto *post-bop* e il
 gruppo che usa campionatori, la composizione per archi e il trio
 rock, la scena di New York e quelle di Londra, Oslo, Copenaghen,
@@ -148,6 +148,53 @@ incide *View with a Room* (Blue Note) con il suo trio e con Bill
 Frisell alla seconda chitarra. I due non si alternano negli assoli:
 Frisell aggiunge accordi e colori dietro le melodie di Lage.
 [#viewroom]_
+
+La tradizione come lingua viva
+------------------------------
+
+Accanto alle sperimentazioni, una generazione di chitarristi nati fra
+gli anni Ottanta e Novanta riprende il *bebop*, il blues e il trio con
+organo, non come imitazione ma come lingua da parlare oggi. Molti di
+loro imparano da maestri diretti, nei seminari e sui palchi, più che
+dai dischi.
+
+**Pasquale Grasso** nasce ad Ariano Irpino, in Campania, il 19
+ottobre 1988. Studia chitarra classica al conservatorio di Bologna
+con Walter Zanetti e nell'estate del 1998, ancora ragazzo, frequenta
+in Svizzera un seminario del pianista Barry Harris, che diventerà il
+suo mentore: Grasso sarà poi il suo assistente per la chitarra. Nel
+2012 si trasferisce a New York. Il suo modello dichiarato è il
+pianoforte di Bud Powell: linee *bebop* lunghe e veloci, suonate con
+la tecnica e la postura della chitarra classica. Per la Sony Masterworks
+incide dischi in solo e in trio, fra cui *Pasquale Plays Duke*
+(2021); suona anche in *Linger Awhile* (2022)
+della cantante Samara Joy, che vince il Grammy come miglior album
+jazz vocale. [#grasso]_ [#grasso-duke]_
+
+**Dan Wilson** vive e lavora ad Akron, nell'Ohio. Entra nel gruppo dell'organista Joey
+DeFrancesco e va in tournée con il contrabbassista Christian McBride.
+McBride coproduce i suoi dischi per Brother Mister, la sua etichetta
+all'interno della Mack Avenue: *Vessels of Wood and Earth* (2021) e
+*Things Eternal* (2023). Il titolo del secondo viene da un inno
+religioso, *Hold to God's Unchanging Hand*. Il disco nasce in un
+periodo di lutti, fra cui la morte di DeFrancesco nel 2022, e si apre
+con un suo messaggio in segreteria telefonica. [#wilson]_
+
+**Cecil Alexander** viene da Muskegon, nel Michigan. Si diploma in
+composizione jazz a Berklee nel 2016 e prende un master alla William
+Paterson University nel 2019. Vince nel 2017 il concorso per
+chitarra jazz del Wilson Center e nel 2018 il concorso Six String
+Theory di Lee Ritenour. Dal 2021 insegna a Berklee. Il suo primo
+disco, *Introducing Cecil Alexander* (23 settembre 2022), esce per
+Heartcore, l'etichetta berlinese di Kurt Rosenwinkel: un trio con
+organo e batteria, con un arrangiamento di Ellington. [#alexander]_
+
+Anche **Dave Stryker**, incontrato nel :ref:`capitolo sul post-bop
+<capitolo-post-bop>`, cambia modo di lavorare. Nel 2014 fonda la sua
+etichetta, Strikezone, e la inaugura con *Eight Track*: canzoni pop e
+soul degli anni Settanta, quelle delle cartucce a otto piste, suonate
+dal suo trio con organo e dal vibrafono di Stefon Harris. Seguono
+altri due volumi con lo stesso titolo. [#stryker-eight]_
 
 Gilad Hekselman: da Kfar Saba a New York
 ----------------------------------------
@@ -556,6 +603,10 @@ passaggio puoi cominciare da questi tre confronti.
   <ascolto-box-in-a-box>`. Nel primo segui la base che si ripete,
   nel secondo gli accenti che si spostano. In quale dei due il
   gruppo cambia di più nel corso del brano?
+- **La chitarra e l'organo.** Ascolta :ref:`Pusherman/Superfly
+  <ascolto-pusherman>` e :ref:`Love You Madly <ascolto-love-you-madly>`.
+  Nei due trii l'organo suona anche il basso: segui la mano sinistra
+  dell'organista e ascolta come la chitarra si muove sopra.
 - **La chitarra in un gruppo grande.** In :ref:`Kallfu
   <ascolto-kallfu>`, :ref:`Riverfest <ascolto-riverfest>`,
   :ref:`Ekhidna <ascolto-ekhidna>` e :ref:`Amaryllis
@@ -582,6 +633,28 @@ passaggio puoi cominciare da questi tre confronti.
   melodia o se se la dividono. Nell'assolo di Hekselman segui il
   contrabbasso: resta sul tempo regolare o risponde alle frasi della
   chitarra?
+
+- **Dave Stryker** — *Pusherman/Superfly* (Curtis Mayfield), dall'album
+  *Eight Track* (Strikezone, 2014), registrazione del 16 dicembre 2013
+  ai Trading 8's Studio di Paramus, nel New Jersey, con Jared Gold
+  all'organo Hammond B3, McClenty Hunter alla batteria e Stefon Harris
+  al vibrafono. [#stryker-eight]_
+
+  .. _ascolto-pusherman:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=pXu6kNHBr_0>`__
+
+  .. image:: immagini/capitolo-10/stryker-eight.jpg
+     :width: 200px
+     :alt: Dave Stryker con la chitarra, in posa con tre musicisti
+
+  Fotografia di Chris Drukker, mostrata nel video ufficiale del canale
+  Dave Stryker Official, ritagliata per togliere le bande nere.
+
+  I due brani di Curtis Mayfield vengono dalla colonna sonora di un
+  film del 1972. Ascolta come il trio tiene il *groove* della canzone
+  e dove la chitarra lo lascia per improvvisare. Segui il passaggio
+  da un brano all'altro.
 
 - **Jeff Parker** — *Executive Life* (Parker), dall'album *The New
   Breed* (International Anthem, 2016), con Josh Johnson al sax alto,
@@ -733,6 +806,26 @@ passaggio puoi cominciare da questi tre confronti.
   la parte iniziale con l'assolo. Lage passa dagli accordi alle note
   singole: segui come cambia il ruolo del contrabbasso.
 
+- **Pasquale Grasso** — *In a Mellow Tone* (Duke Ellington), dall'album
+  *Pasquale Plays Duke* (Sony Masterworks, 2021), con Ari Roland al
+  contrabbasso e Keith Balla alla batteria, prodotto da Matt Pierson.
+  Pubblicato il 17 settembre 2021. [#grasso-duke]_
+
+  .. _ascolto-mellow-tone:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=acvzSahvnh0>`__
+
+  .. image:: immagini/capitolo-10/grasso-duke.jpg
+     :width: 200px
+     :alt: Copertina dell'album Pasquale Plays Duke
+
+  Copertina dell'album *Pasquale Plays Duke* (Sony Masterworks, 2021),
+  mostrata nel video del canale Pasquale Grasso (Topic), ritagliata.
+
+  Ascolta le linee dell'assolo: sembrano più vicine a una chitarra o a
+  un pianoforte? Segui come Grasso passa dalle note singole agli
+  accordi senza fermarsi.
+
 - **Mary Halvorson** — *Amaryllis* (Halvorson), dall'album
   *Amaryllis* (Nonesuch, 2022), con Adam O'Farrill alla tromba, Jacob
   Garchik al trombone, Patricia Brennan al vibrafono, Nick Dunston al
@@ -754,6 +847,49 @@ passaggio puoi cominciare da questi tre confronti.
   quando gli strumenti suonano una parte preparata insieme e quando
   uno di loro improvvisa. Ascolta anche come vibrafono e chitarra si
   avvicinano nel timbro.
+
+- **Cecil Alexander** — *Love You Madly* (Duke Ellington, arrangiamento
+  di Alexander), dall'album *Introducing Cecil Alexander* (Heartcore,
+  2022), con Will Gorman all'organo Hammond B3 e Steven Crammer alla
+  batteria, registrato nel 2022 ai Sound on Sound Studios di
+  Montclair, nel New Jersey. Pubblicato il 23 settembre 2022.
+  [#alexander]_
+
+  .. _ascolto-love-you-madly:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=3ZYewZcgk8w>`__
+
+  .. image:: immagini/capitolo-10/alexander-intro.jpg
+     :width: 200px
+     :alt: Le mani di un chitarrista sulla tastiera e sulle corde di una chitarra archtop
+
+  Fotogramma del video ufficiale (regia di Max Lerner), dal canale
+  Heartcore Records.
+
+  Confronta questo Ellington con quello di Grasso: che cosa cambia
+  quando al posto del contrabbasso c'è l'organo? Ascolta il suono della
+  chitarra, più rotondo o più brillante?
+
+- **Dan Wilson** — *Things Eternal* (Wilson), dall'album *Things
+  Eternal* (Brother Mister/Mack Avenue, 2023), con Glenn Zaleski al
+  Fender Rhodes, Brandon Rose al basso, David Throckmorton alla
+  batteria e Jessica Yafanaro alla voce. Pubblicato il 19 maggio
+  2023. [#wilson]_
+
+  .. _ascolto-things-eternal:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=FM1oSxpE6VU>`__
+
+  .. image:: immagini/capitolo-10/wilson-eternal.jpg
+     :width: 200px
+     :alt: Dan Wilson sdraiato su un tappeto verde fra fotografie di famiglia incorniciate, con una chitarra accanto
+
+  Immagine del video ufficiale di *Things Eternal*, dal canale Mack
+  Avenue, ritagliata per togliere la scritta in basso.
+
+  Ascolta come voce e chitarra si dividono la melodia. Nell'assolo
+  segui il blues nelle frasi di Wilson: dove allunga una nota piegata
+  e dove corre con una linea *bebop*?
 
 - **Matteo Mancuso** — *Silkroad* (Mancuso), dall'album *The
   Journey* (The Players Club, 2023), con Stefano India al basso e
@@ -922,3 +1058,13 @@ Fonti
 .. [#bandcamp] NPR, `Bandcamp Will Forfeit Its Share Of Sales Friday <https://www.npr.org/2020/03/18/817740137/bandcamp-will-forfeit-its-share-of-sales-this-friday>`__, 18 marzo 2020. Rolling Stone, `Bandcamp Fridays Brought in $40 Million for Artists <https://www.rollingstone.com/pro/news/bandcamp-fridays-artists-music-covid-1103769/>`__.
 
 .. [#snarky] `We Like It Here <https://en.wikipedia.org/wiki/We_Like_It_Here>`__, per luogo, modalità di registrazione e organico.
+
+.. [#grasso] `Pasquale Grasso <https://en.wikipedia.org/wiki/Pasquale_Grasso>`__, per nascita, studi, il seminario di Barry Harris in Svizzera nel 1998 e Samara Joy; `biografia ufficiale <https://www.pasqualegrasso.com/bio>`__, per il trasferimento a New York nel 2012. Wikipedia indica il 2011 come inizio dell'attività.
+
+.. [#grasso-duke] Descrizione del video di *In a Mellow Tone* sul canale Pasquale Grasso (Topic), per data, organico e produzione.
+
+.. [#wilson] Guitar Player, `Dan Wilson: Things Eternal <https://www.guitarplayer.com/players/dan-wilson-things-eternal>`__, e ClassicRockHistory.com, `Dan Wilson: The ClassicRockHistory.com Interview <https://www.classicrockhistory.com/dan-wilson-the-classicrockhistory-com-interview/>`__, per Akron, l'inno del titolo, i lutti e il messaggio di DeFrancesco. Descrizione del video ufficiale sul canale Mack Avenue, per l'organico.
+
+.. [#alexander] Berklee, `Cecil Alexander <https://www.berklee.edu/faculty/cecil-alexander>`__, per Muskegon, studi, premi e insegnamento; Heartcore Records, `Introducing Cecil Alexander <https://heartcore-records.com/products/introducing-cecil-alexander>`__, per l'etichetta e la data. Descrizione del video di *Love You Madly*, per organico e studio.
+
+.. [#stryker-eight] `Dave Stryker <https://en.wikipedia.org/wiki/Dave_Stryker>`__, per Strikezone e i volumi successivi. Descrizione del video di *Pusherman/Superfly* sul canale Dave Stryker Official, per organico, studio e data di registrazione. Le fonti datano *Eight Track* al 2013 o al 2014.
