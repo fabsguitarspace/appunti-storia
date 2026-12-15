@@ -10,6 +10,13 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+15 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuovo capitolo: *La scena attuale* (dal 2010 al 2026), con la data dell'ultima verifica e le regole per aggiornarlo. Le generazioni precedenti ancora attive: Bill Frisell alla Blue Note, John Scofield fra il Grammy per *Country for Old Men* e il disco per chitarra sola, John Pizzarelli e la morte di Bucky Pizzarelli, Frank Vignola, la scuola in rete di Jimmy Bruno, Julian Lage con Frisell in *View with a Room*. I percorsi di Gilad Hekselman, Jeff Parker e International Anthem, Miles Okazaki e *Work* su Bandcamp, Camila Meza e la Nectar Orchestra, Tomorrow's Warriors e Nérija con Shirley Tetteh, Hedvig Mollestad e la commissione di Vossajazz, Jakob Bro, Julian Lage alla Blue Note, Mary Halvorson e le suite *Amaryllis* e *Belladonna*, Matteo Mancuso da Palermo a YouTube. Sezioni sulla pandemia, sui video e su strumenti e suono. Dieci ascolti guidati su YouTube e un glossario.
+- Immagini del capitolo: tredici da Wikimedia Commons (Bill Frisell, John Scofield, John Pizzarelli, Frank Vignola, Gilad Hekselman, Jeff Parker, Miles Okazaki, Camila Meza, Nubya Garcia, Hedvig Mollestad, Jakob Bro, Mary Halvorson, Matteo Mancuso) e le copertine o i fotogrammi degli ascolti, presi dalle anteprime dei video.
+- Revisione di *Post-bop, acustica e tradizioni rinnovate*. Nuova sezione sulla chitarra *mainstream* degli anni Ottanta e Novanta: Howard Alden e la sette corde con George Van Eps, Jimmy Bruno, Frank Vignola e l'Hot Club Quintet, il *Concord Jazz Guitar Collective* del 1995, John Pizzarelli fra chitarra e canto, Kevin Eubanks dai Jazz Messengers al *Tonight Show*.
+
 14 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

@@ -18,6 +18,7 @@ Appunti di Storia della Chitarra Jazz
   07-fuori-dalle-forme
   08-post-bop-acustica
   09-nuove-generazioni
+  10-scena-attuale
   note-di-rilascio
 
 .. rst-class:: ultimo-aggiornamento

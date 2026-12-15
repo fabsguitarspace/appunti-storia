@@ -672,6 +672,64 @@ cantante Rosemary Clooney. Un esempio è *Pure Desmond* (1975),
 un quartetto senza pianoforte. Bickert accompagna con accordi
 di poche note e usa una Telecaster a corpo pieno. [#canada]_
 
+La chitarra *mainstream*: Concord, sette corde e swing
+------------------------------------------------------
+
+Accanto a Remler, la Concord Jazz registra negli anni Ottanta e
+Novanta una generazione di chitarristi che riprende lo *swing*, il
+*bop* e il repertorio delle canzoni americane. È una linea meno
+visibile della *fusion* e della ECM, ma costante: dischi in trio e in
+quartetto, duetti fra chitarre, molti concerti nei club e nei
+festival. [#concord]_
+
+**Howard Alden** nasce a Newport Beach, in California, il 17 ottobre
+1958. Fra i suoi modelli cita Charlie Christian, Django Reinhardt,
+Barney Kessel e George Van Eps, il chitarrista che aveva aggiunto
+una settima corda grave alla chitarra. Alden incide
+per la Concord dalla seconda metà degli anni Ottanta e suona in duo
+con Van Eps in *13 Strings* (1991): sei corde più sette. Nel 1992
+passa anche lui alla sette corde. Per *Sweet and Lowdown* (1999) di
+Woody Allen registra le parti di chitarra del protagonista, un
+immaginario rivale di Django, e insegna all'attore Sean Penn come
+muovere le mani sulla tastiera. [#alden]_ [#alden-wiki]_
+
+**Jimmy Bruno**, nato a Filadelfia il 22 luglio 1953, entra a
+diciannove anni nell'orchestra del batterista Buddy Rich e per anni
+lavora nelle grandi orchestre e negli studi. Nel 1992 Carl Jefferson,
+il fondatore della Concord, gli offre un contratto: il primo disco da
+leader, *Sleight of Hand*, esce quell'anno. Nel 2007 Bruno aprirà
+una scuola di chitarra in rete (vedi il :ref:`capitolo sulla scena
+attuale <capitolo-scena-attuale>`). [#bruno-wiki]_
+
+**Frank Vignola**, nato a West Islip, sull'isola di Long Island, nel
+1965, impara dal padre e dai dischi di Reinhardt, Bucky Pizzarelli,
+Joe Pass e Johnny Smith; a dodici anni passa anche al banjo. Nel 1987
+fonda l'Hot Club Quintet, che già nel nome si rifà al quintetto di
+Django, e nei primi anni Novanta incide per la Concord. Nel 1995
+Alden, Bruno e Vignola registrano insieme il *Concord Jazz Guitar
+Collective*: tre chitarre sugli standard e sul *bebop*, con brani
+come *Ornithology*. [#vignola-wiki]_ [#collective]_
+
+**John Pizzarelli**, nato a Paterson, nel New Jersey, il 6 aprile
+1960, è figlio di Bucky Pizzarelli, chitarrista ritmico e solista
+dello *swing* e degli studi di registrazione di New York. Suona con il
+padre e nel 1983 incide il primo disco, *I'm Hip (Please Don't Tell
+My Father)*. Dal 1990 guida un proprio gruppo, in cui canta e suona la
+chitarra, e incide per Novus e RCA.
+Nell'estate del 1993 apre i concerti di Frank Sinatra. Nel suo caso
+voce e chitarra sono due parti dello stesso mestiere, come lo erano
+per molti chitarristi dello *swing*. [#pizzarelli-john]_
+
+**Kevin Eubanks** nasce a Filadelfia il 15 novembre 1957, in una
+famiglia di musicisti: la madre insegna musica, lo zio è il pianista
+Ray Bryant, il fratello Robin suona il trombone. Studia a Berklee e
+intorno al 1980 suona nei Jazz Messengers di Art Blakey. Il primo
+disco, *Guitarist*, esce per la Elektra/Musician; seguono sette
+album per la GRP e quattro per la Blue Note. Nel 1992 Branford Marsalis lo chiama come chitarrista
+nell'orchestra del *Tonight Show* di Jay Leno; dal 1995 al 2010 ne è
+il direttore. Per quindici anni un chitarrista jazz suona ogni sera
+davanti al pubblico della televisione americana. [#eubanks]_
+
 Ascolti guidati
 ---------------
 
@@ -1051,6 +1109,18 @@ Fonti
 .. [#canada] `Jazz Journal <https://jazzjournal.co.uk/2019/03/13/obituary-ed-bickert/>`__, per Bickert, e `Seven-string guitar <https://en.wikipedia.org/wiki/Seven-string_guitar>`__, per la corda acuta di Breau.
 
 .. [#alden] `Howard Alden <https://concord.com/artist/howard-alden/>`__, Concord, per i dischi con Van Eps e la sette corde nel jazz.
+
+.. [#alden-wiki] `Howard Alden <https://en.wikipedia.org/wiki/Howard_Alden>`__, per nascita, modelli, *13 Strings*, il passaggio alla sette corde e *Sweet and Lowdown*. Le fonti divergono sull'anno del contratto con la Concord (1985 o 1988).
+
+.. [#bruno-wiki] `Jimmy Bruno <https://en.wikipedia.org/wiki/Jimmy_Bruno>`__, per nascita e carriera. Jazz Philadelphia, `Hometown Hero: Jimmy Bruno <https://jazzphiladelphia.org/hometown-hero-jimmy-bruno/>`__, per Buddy Rich e il contratto con Carl Jefferson. Una fonte data la registrazione di *Sleight of Hand* al 1991.
+
+.. [#vignola-wiki] `Frank Vignola <https://en.wikipedia.org/wiki/Frank_Vignola>`__, per gli inizi, l'Hot Club Quintet e la discografia Concord.
+
+.. [#collective] `Concord Jazz Guitar Collective <https://www.qobuz.com/ca-en/album/concord-jazz-guitar-collective-howard-alden-frank-vignola-jimmy-bruno/0001343146722>`__, Qobuz, per anno e brani.
+
+.. [#pizzarelli-john] `John Pizzarelli <https://en.wikipedia.org/wiki/John_Pizzarelli>`__, per nascita, primo disco, etichette e i concerti con Sinatra. `Encyclopedia.com <https://www.encyclopedia.com/education/news-wires-white-papers-and-books/pizzarelli-john>`__.
+
+.. [#eubanks] `Kevin Eubanks <https://en.wikipedia.org/wiki/Kevin_Eubanks>`__, per famiglia, studi, etichette e *Tonight Show*. `Encyclopedia.com <https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/kevin-eubanks>`__, per Blakey. Blue Note, `Kevin Eubanks <https://www.bluenote.com/artist/kevin-eubanks/>`__. Le fonti datano *Guitarist* al 1982 o al 1983.
 
 .. note::
 
