@@ -5,24 +5,146 @@ Nuove generazioni e nuove reti
 
 *Dalla metà degli anni Novanta alla fine degli anni Duemila*
 
+Una sera qualsiasi della fine degli anni Novanta, nel seminterrato
+del 55 Bar, in Christopher Street, può suonare Mike Stern, che
+quindici anni prima era il chitarrista di Miles Davis. La sera dopo
+c'è Wayne Krantz con il suo trio, che in quella stanza registra un
+disco intero. Pochi isolati più in là, a Smalls, Kurt Rosenwinkel
+prova con Mark Turner brani che usciranno su Verve anni più tardi.
+
 Nel :ref:`capitolo sul post-bop <capitolo-post-bop>` la chitarra
 passava dal duo ai piccoli gruppi, dalla *fusion* al concerto in
 solitudine. Dalla metà degli anni Novanta quelle possibilità
-convivono e si sviluppano attraverso reti diverse. A New York un
-gruppo può affinare per anni i suoi brani nella stessa serata
-settimanale. Un'etichetta olandese porta in catalogo sia i quartetti
-di Peter Bernstein sia il quintetto del norvegese Lage Lund. A
-Parigi Nguyên Lê riunisce musicisti di jazz e interpreti della
-musica vietnamita intorno alle canzoni della sua infanzia.
+convivono, e per capire come si sviluppano conviene seguire tre
+luoghi che ritornano nelle biografie di questo capitolo e del
+successivo:
 
-Club, scuole ed etichette incidono sul modo in cui si suona:
-una serata fissa dà tempo per provare gli stessi brani,
-un'etichetta può farli circolare fuori dalla città in cui sono
-nati, uno studio domestico permette di comporli durante la
-registrazione. New York ricorre spesso, accanto a Los Angeles,
-Parigi e Bamako. Wayne Krantz e Nels Cline erano già attivi prima
-della metà degli anni Novanta; Mary Halvorson e Julian Lage
-pubblicano i loro primi album da leader nel 2008 e nel 2009.
+- **dove si impara**: le scuole, i corsi e i concorsi, da Berklee
+  alla New School, dall'Università di Miami al Thelonious Monk
+  Institute;
+- **dove si suona ogni settimana**: i club con una serata fissa, che
+  danno a un gruppo il tempo di tornare sugli stessi brani davanti a
+  un pubblico;
+- **come si arriva al pubblico**: le piccole etichette, spesso
+  europee, e poi lo studio di casa e la rete.
+
+New York ricorre spesso, ma non è l'unico centro. Bobby Broom lascia
+Manhattan per Chicago, Bruce Forman lavora fra San Francisco e Los
+Angeles, Nguyên Lê a Parigi, Leni Stern a Bamako. Wayne Krantz e Nels
+Cline erano già attivi prima della metà degli anni Novanta; Mary
+Halvorson e Julian Lage pubblicano i loro primi album da leader nel
+2008 e nel 2009. La storia del 55 Bar, che si apre qui, si chiuderà
+nel :ref:`capitolo sulla scena attuale <capitolo-scena-attuale>`.
+
+Il 55 Bar e Mike Stern
+----------------------
+
+Il **55 Bar**, al 55 di Christopher Street, nel Greenwich Village,
+ospita jazz dal 1983. È un locale piccolo, in un seminterrato, dove
+il pubblico sta a pochi passi dal palco. Nel corso degli anni vi
+suonano spesso Mike e Leni Stern, e dagli anni Novanta Wayne Krantz
+vi tiene una serata fissa. Il locale chiude nel maggio 2022.
+[#bar55]_
+
+.. figure:: immagini/capitolo-09/55-bar-2012.jpg
+   :width: 60%
+   :alt: Facciata di un edificio con l'insegna 55 e un cartello Live jazz and blues sul marciapiede
+
+   L'ingresso del 55 Bar in Christopher Street nel 2012. Foto di
+   Danny-w, `CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0/>`__,
+   via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:55_Bar,_Greenwich_Village_in_2012.jpeg>`__.
+
+**Mike Stern** arriva al 55 Bar con una lunga carriera alle spalle.
+Nasce a Boston il 10 gennaio 1953 e cresce a Washington. Comincia a
+suonare la chitarra a dodici anni imitando B.B. King, Eric Clapton e
+Jimi Hendrix, ma si dedica davvero allo strumento solo a Berklee. A
+ventidue anni entra nei Blood, Sweat & Tears, dove resta tre anni;
+nel 1979 passa al gruppo *fusion* del batterista Billy Cobham. Nel
+1981 Miles Davis torna in pubblico dopo anni di silenzio e lo vuole
+con sé: il primo concerto di Stern con Davis è registrato in *We
+Want Miles*. Resta nel gruppo fino al 1983, quando lo sostituisce
+John Scofield, e vi torna per una tournée nel 1985. [#stern]_
+
+Sono anche anni di alcol e di eroina. Stern ha raccontato che fu
+Davis stesso a spingerlo verso la disintossicazione. Dopo una
+tournée con Jaco Pastorius, lui e la moglie Leni entrano in un
+programma di recupero, aiutati anche dal sassofonista Michael
+Brecker. Nel 1986 esce il suo primo disco per la Atlantic, *Upside
+Downside*, con Pastorius, David Sanborn e Bob Berg; dal 1986 al 1988
+suona nel quintetto di Brecker. [#stern]_
+
+Negli anni Novanta Stern alterna i dischi in studio e le serate nei
+club. *Standards (and Other Songs)* (1992) gli vale nel 1993 il
+titolo di miglior chitarrista jazz dell'anno per i lettori e i
+critici di *Guitar Player*. Nel 1998 esce *55 Bar Sessions*, con
+Hiram Bullock, Leni Stern e il bassista Haru Takauchi: il titolo
+dice già dove la musica è nata. Il suo linguaggio unisce le linee
+del *bebop* al blues e al rock, con un suono reso più largo dal
+*chorus* e da due ritardi, uno dei quali regolato su una ripetizione
+lunga. [#stern]_
+
+Nello stesso seminterrato prende forma il trio elettrico di
+**Wayne Krantz**, con il basso del funk e l'attacco della chitarra
+rock. Il 55 Bar è anche il luogo in cui Krantz registra *2 Drink
+Minimum*, di cui si parla più avanti. [#twodrink]_
+
+Smalls: standard e brani originali
+----------------------------------
+
+**Smalls**, al 183 di West 10th Street, apre nel 1994 per
+iniziativa di Mitchell Borden. All'inizio il pubblico può portarsi
+da bere e restare fino al mattino. Peter Bernstein, Kurt
+Rosenwinkel e Mark Turner sono fra i musicisti che vi suonano.
+Nello stesso locale trovano spazio il repertorio bop, le jam
+session e gruppi che mettono alla prova composizioni originali.
+Le difficoltà economiche dei primi anni Duemila interrompono
+l'attività. Smalls torna a programmare jazz nel 2004 e, dal 2007,
+il pianista Spike Wilner entra nella gestione. [#smalls]_
+
+.. figure:: immagini/capitolo-09/smalls-2008.jpg
+   :width: 40%
+   :alt: Ingresso di Smalls con una tenda nera e la scritta smalls sopra una porta ad arco
+
+   L'ingresso di Smalls nel 2008. Foto di jimhofman1000, `CC BY-SA 3.0
+   <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
+   `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:NonDisclosure.JPG>`__.
+
+I locali di questo tipo offrono una continuità rara per gruppi
+giovani: il tempo di tornare sullo stesso brano davanti a un
+pubblico. A Smalls, nel 1996, Rosenwinkel suona *Zhivago* con Mark
+Turner, Ben Street, Jeff Ballard e Brad Mehldau. Nella versione di
+studio del 2000 suona con Turner, Street e Ballard. La registrazione
+dal vivo, pubblicata nel 2024, permette di seguire come cambia la
+distribuzione degli accordi quando c'è anche il pianoforte.
+[#nextstep]_ [#smalls-live]_
+
+La Bitter End e Oz Noy
+----------------------
+
+Il circuito delle serate fisse non riguarda solo il jazz acustico.
+**Oz Noy** nasce nel 1972 a Rishon LeZion, in Israele, e già da
+ragazzo suona a Tel Aviv. A vent'anni lavora regolarmente come
+musicista di studio e fa parte dell'orchestra di un popolare
+programma televisivo. Nel 1996 si trasferisce a New York, dove
+attira l'attenzione del bassista Will Lee e del batterista Anton
+Fig, la sezione ritmica dell'orchestra del *Late Show* della CBS.
+[#noy]_
+
+Noy tiene per anni una serata settimanale alla **Bitter End**, un
+locale storico del Greenwich Village, e diventa una presenza fissa
+del circuito strumentale del centro di Manhattan. Proprio lì
+registra in tre serate il suo primo disco, *Oz Live* (2003), con
+formazioni a rotazione: ai bassi Will Lee, James Genus e Reggie
+Washington, alle batterie Anton Fig e Keith Carlock. Il primo disco
+in studio, *Ha!* (2005), ha fra gli ospiti Mike Stern. [#noy]_
+
+La sua musica parte dalla *fusion* e la incrocia con il blues e il
+funk: *riff* corti, accordi spezzati, effetti che piegano il suono.
+Se il trio di Krantz trasforma una figura ritmica in una forma
+aperta, quello di Noy lavora spesso su brani brevi e riconoscibili,
+con un tema netto e un *groove* che il pubblico di un club può
+seguire. Ascolta :ref:`Haa! <ascolto-haa>` e confrontalo con
+:ref:`Whippersnapper <ascolto-whippersnapper>`.
 
 Scuole, concorsi e borse di studio
 ----------------------------------
@@ -37,6 +159,14 @@ Rutgers e la New School, incontra Kenny Barron, Ted Dunbar e Jim
 Hall. Nguyên Lê si forma invece da autodidatta alla chitarra e
 trova nell'Orchestre National de Jazz un altro tipo di apprendistato.
 [#loueke]_ [#bernstein]_ [#nguyenle]_
+
+Altre scuole contano quanto le due più citate. Jonathan Kreisberg
+studia all'Università di Miami dal 1990 al 1994. Adam Rogers passa
+cinque anni alla Mannes School of Music di New York per studiare
+chitarra classica, dopo aver preso lezioni da John Scofield e dal
+chitarrista di studio Barry Galbraith. Bobby Broom frequenta Berklee
+per un anno, fra il 1978 e il 1979, prima di tornare a New York.
+[#kreisberg]_ [#rogers]_ [#broom]_
 
 I concorsi offrono una possibilità di farsi ascoltare fuori dal
 proprio circuito. Il Thelonious Monk Institute of Jazz, oggi Herbie
@@ -66,63 +196,17 @@ concorso statunitense potesse dare visibilità internazionale a
 un musicista che continuava a incidere anche nei Paesi Bassi.
 [#vanruller]_
 
-Lo stesso istituto gestisce anche un corso biennale per pochi
+Anche in Europa i premi fanno da trampolino. Lo svedese Andreas
+Öberg, di cui si parla più avanti, vince nel 2004 il premio Hagström
+per la chitarra e nel 2006 il concorso internazionale di chitarra
+del Festival di Montreux. [#oberg]_
+
+Lo stesso istituto Monk gestisce anche un corso biennale per pochi
 allievi, scelti con un'audizione aperta a musicisti di tutto il
 mondo. Loueke vi entra nel 2001, quando il corso ha sede
 all'Università della California a Los Angeles. Fra i giudici ci
 sono Herbie Hancock, Terence Blanchard e Wayne Shorter, che
 diventeranno anche i suoi primi datori di lavoro. [#loueke]_
-
-I club di New York
-------------------
-
-A New York due locali del Greenwich Village permettono di
-capire come una serata ricorrente possa cambiare il lavoro di
-un gruppo. Al 55 Bar prende forma il trio elettrico di Wayne
-Krantz. Da Smalls escono sia dischi di standard sia progetti
-basati su composizioni originali.
-
-Il **55 Bar**, al 55 di Christopher Street, ospita jazz dal 1983.
-Nel seminterrato si esibiscono, fra gli altri, Mike e Leni Stern.
-Dagli anni Novanta Wayne Krantz vi tiene una serata fissa, con un
-trio in cui si sentono il basso elettrico del funk e l'attacco
-della chitarra rock. Il locale chiude nel maggio 2022. [#bar55]_
-[#twodrink]_
-
-.. figure:: immagini/capitolo-09/55-bar-2012.jpg
-   :width: 60%
-   :alt: Facciata di un edificio con l'insegna 55 e un cartello Live jazz and blues sul marciapiede
-
-   L'ingresso del 55 Bar in Christopher Street nel 2012. Foto di
-   Danny-w, `CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0/>`__,
-   via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:55_Bar,_Greenwich_Village_in_2012.jpeg>`__.
-
-**Smalls**, al 183 di West 10th Street, apre nel 1994 per
-iniziativa di Mitchell Borden. All'inizio il pubblico può portarsi
-da bere e restare fino al mattino. Peter Bernstein, Kurt
-Rosenwinkel e Mark Turner sono fra i musicisti che vi suonano.
-Nello stesso locale trovano spazio il repertorio bop, le jam
-session e gruppi che mettono alla prova composizioni originali.
-Le difficoltà economiche dei primi anni Duemila interrompono
-l'attività. Smalls torna a programmare jazz nel 2004 e, dal 2007,
-il pianista Spike Wilner entra nella gestione. [#smalls]_
-
-.. figure:: immagini/capitolo-09/smalls-2008.jpg
-   :width: 40%
-   :alt: Ingresso di Smalls con una tenda nera e la scritta smalls sopra una porta ad arco
-
-   L'ingresso di Smalls nel 2008. Foto di jimhofman1000, `CC BY-SA 3.0
-   <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
-   `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:NonDisclosure.JPG>`__.
-
-I due locali offrono una continuità rara per gruppi giovani: il
-tempo di tornare sullo stesso brano davanti a un pubblico. Il 55
-Bar è anche il luogo in cui Krantz registra *2 Drink Minimum*.
-A Smalls, nel 1996, Rosenwinkel suona *Zhivago* con Mark Turner,
-Ben Street, Jeff Ballard e Brad Mehldau. Nella versione di studio
-del 2000 suona con Turner, Street e Ballard. La registrazione
-dal vivo, pubblicata nel 2024, permette di seguire come cambia la
-distribuzione degli accordi quando c'è anche il pianoforte. [#twodrink]_ [#nextstep]_ [#smalls-live]_
 
 Le piccole etichette
 --------------------
@@ -138,9 +222,16 @@ fonda Gerry Teekens, batterista e docente di linguistica, dopo aver
 organizzato tournée per Jimmy Raney e Warne Marsh. Lascia ai
 musicisti libertà nella scelta del programma. Con *Somethin's
 Burnin'*, registrato nel 1992, Peter Bernstein debutta da leader
-nel suo catalogo. La stessa etichetta inciderà Jesse van Ruller e
-Lage Lund, legando così le scene olandese e newyorkese anche sul
-piano discografico. [#crisscross]_ [#earlysongs]_
+nel suo catalogo. [#crisscross]_ [#earlysongs]_
+
+Nel decennio successivo la Criss Cross diventa uno dei cataloghi
+più ricchi di chitarra jazz. Adam Rogers vi pubblica *Art of the
+Invisible* (2002), *Allegory* (2003), *Apparitions* (2005), *Time
+and the Infinite* (2007) e *Sight* (2009). Jonathan Kreisberg vi
+incide *Nine Stories Wide* (2003), *New for Now* (2005) e *Night
+Songs* (2009). La stessa etichetta inciderà Jesse van Ruller e Lage
+Lund, legando così le scene olandese e newyorkese anche sul piano
+discografico. [#rogers]_ [#kreisberg]_ [#crisscross]_
 
 A Barcellona, **Fresh Sound New Talent** pubblica nel 1996 il
 debutto da leader di Rosenwinkel, *East Coast Love Affair*.
@@ -151,13 +242,21 @@ Coltrane, sia il gruppo di *The Next Step*, centrato sui brani
 originali. [#freshsound]_ [#smalls-live]_
 
 Altre etichette sono legate a una città o a una scena. La tedesca
-**Enja** pubblica i primi trii di Krantz. Un'altra etichetta tedesca, la **ACT**, pubblica Nguyên Lê,
-il cui progetto fra Parigi e Amburgo coinvolge anche la radio
-tedesca NDR. A Los Angeles la **Cryptogramophone** pubblica i
-dischi di Nels Cline. A New Haven **Firehouse 12** riunisce un
-locale, uno studio e un'etichetta: lì Mary Halvorson registra
-il suo primo disco da leader.
-[#twodrink]_ [#tales]_ [#instrumentals]_ [#dragonshead]_
+**Enja** pubblica i primi trii di Krantz. Un'altra etichetta
+tedesca, la **ACT**, pubblica Nguyên Lê, il cui progetto fra Parigi
+e Amburgo coinvolge anche la radio tedesca NDR. A Los Angeles la
+**Cryptogramophone** pubblica i dischi di Nels Cline. A New Haven
+**Firehouse 12** riunisce un locale, uno studio e un'etichetta: lì
+Mary Halvorson registra il suo primo disco da leader. A Seattle la
+**Origin** pubblica i dischi in trio di Bobby Broom; in Norvegia la
+**Hot Club Records** del chitarrista Jon Larsen incide i primi dischi
+di Andreas Öberg.
+[#twodrink]_ [#tales]_ [#instrumentals]_ [#dragonshead]_ [#broom-monk]_ [#oberg]_
+
+Alcuni chitarristi fondano un'etichetta propria. Kreisberg pubblica
+già nel 2002 *Trioing* con la sua New for Now Music, che userà di
+nuovo negli anni Dieci. Il controllo sul catalogo passa così
+direttamente nelle mani del musicista. [#kreisberg]_
 
 Peter Bernstein: la continuità
 ------------------------------
@@ -195,6 +294,71 @@ confronta il rapporto fra chitarra e pianoforte con quello fra Wes
 Montgomery e Tommy Flanagan in :ref:`West Coast Blues
 <ascolto-west-coast>`.
 
+La tradizione fuori da New York: Bobby Broom e Bruce Forman
+-----------------------------------------------------------
+
+La linea di Wes Montgomery, George Benson e Pat Martino non vive
+solo a Manhattan. Due chitarristi della generazione di Bernstein, o
+poco più anziani, la portano a Chicago e in California, dove il
+lavoro nei club si intreccia con l'insegnamento.
+
+**Bobby Broom** nasce a Harlem il 18 gennaio 1961 e cresce
+nell'Upper West Side. Comincia la chitarra a dodici anni e un anno
+dopo prende lezioni settimanali dal chitarrista jazz Jimmy Carter.
+Al liceo di musica e arte, oggi LaGuardia, suona nell'orchestra
+jazz; ancora studente si esibisce nei club con due pianisti che
+avevano suonato con Charlie Parker, Al Haig e Walter Bishop Jr. Nel
+1977 suona alla Carnegie Hall in un concerto con Sonny Rollins e
+Donald Byrd. Dopo Berklee lavora con Art Blakey e i Jazz Messengers,
+Dave Grusin e Hugh Masekela, e firma un contratto con la GRP. [#broom]_
+
+A metà degli anni Ottanta Broom si trasferisce a **Chicago**, che da
+allora resta la sua città. Nel 1990 forma il Bobby Broom Trio e nel
+1999 il Deep Blue Organ Trio, con l'organista Chris Foreman e il
+batterista Greg Rockingham. Accanto ai concerti insegna:
+all'American Conservatory of Music, alla Roosevelt University, alla
+DePaul e, dal 2000, nel programma del Ravinia Festival per gli
+studenti delle scuole superiori di Chicago. Nel 2005 prende un
+master in didattica del jazz alla Northwestern University. Fra i
+suoi modelli cita Wes Montgomery, George Benson e Pat Martino, ma
+nella sua musica entrano anche il funk, il soul e il rhythm and
+blues. [#broom]_
+
+Nel gennaio 2009 il trio, con Dennis Carroll al contrabbasso e Kobie
+Watkins alla batteria, registra *Bobby Broom Plays for Monk*, uscito
+per la Origin. In copertina c'è un carretto rosso, lo stesso che
+Monk aveva usato per la copertina di *Monk's Music*. Il trio è il
+gruppo con cui Broom suona abitualmente: in :ref:`Evidence
+<ascolto-evidence>` si sente come la chitarra possa far suonare le
+spigolosità di Monk con un fraseggio più disteso. [#broom]_
+[#broom-monk]_
+
+**Bruce Forman** nasce nel 1956 e prende lezioni di pianoforte prima
+di passare alla chitarra a tredici anni. Nel 1971 la famiglia si
+trasferisce a **San Francisco**, dove guida i suoi gruppi e suona
+con musicisti locali come Eddie Duran e con nomi noti come Ray
+Brown, Joe Henderson, Freddie Hubbard, Bobby Hutcherson e Woody
+Shaw. È spesso ospite del Monterey Jazz Festival. Dal 1978 al 1982
+suona con il sassofonista Richie Cole, poi incide da leader per la
+Muse e per la Concord, l'etichetta del *mainstream* californiano
+incontrata nel :ref:`capitolo sul post-bop <capitolo-post-bop>`.
+[#forman]_
+
+Negli anni Novanta e Duemila Forman allarga il suo lavoro in due
+direzioni. Suona nelle colonne sonore dei film di Clint Eastwood,
+fra cui *Million Dollar Baby* (2004), e insegna alla USC Thornton
+School of Music di Los Angeles. Nel 2004 esce *Swingin' Out West*, il
+primo disco di **Cow Bop**, un gruppo che unisce il *bebop* al
+*western swing*, la musica da ballo del Texas e dell'Oklahoma degli
+anni Trenta e Quaranta. La chitarra di Forman passa così dalle
+linee di Charlie Parker ai violini e alle voci della musica
+*country*. [#forman]_ [#forman-usc]_ [#cowbop]_
+
+Broom e Forman mostrano che la tradizione si trasmette anche
+attraverso l'insegnamento universitario e i festival, fuori dai club
+di New York. Il lavoro di entrambi continua nel :ref:`capitolo
+successivo <capitolo-scena-attuale>`.
+
 Wayne Krantz: il trio come laboratorio
 --------------------------------------
 
@@ -230,6 +394,33 @@ mantiene una figura riconoscibile mentre cambia il modo di
 accentarla. Nel 1996 Krantz incide anche in duo con **Leni Stern**.
 In *Separate Cages* il dialogo passa fra due chitarre, senza il
 sostegno del basso e della batteria del trio. [#krantz]_ [#duo-stern]_
+
+Adam Rogers: da Hendrix alla Criss Cross
+----------------------------------------
+
+**Adam Rogers** è figlio di due interpreti di Broadway e comincia
+da bambino con il pianoforte e la batteria. Prende la chitarra a
+undici anni, ossessionato da Jimi Hendrix, di cui colleziona i
+dischi; a quattordici sa suonare nel suo stile. In quel periodo
+scopre Charlie Parker, John Coltrane, Miles Davis e Wes Montgomery,
+e comincia a studiare jazz. [#rogers]_
+
+Per più di dieci anni, dagli anni Novanta, Rogers fa parte dei
+**Lost Tribe**, un gruppo *fusion* con il sassofonista David Binney,
+il chitarrista David Gilmore, il bassista Fima Ephron e il
+batterista Ben Perowsky. Il primo disco del gruppo esce nel 1993.
+Suona per alcuni anni nei gruppi di Michael Brecker e lavora con
+musicisti molto diversi, da Kenny Barron e Christian McBride a
+Cassandra Wilson, Norah Jones, Paul Simon e John Zorn. [#rogers]_
+
+Con i dischi per la Criss Cross, dal 2002, Rogers si presenta da
+leader in quartetto. La chitarra classica studiata alla Mannes, il
+rock di Hendrix e il linguaggio del *bebop* convivono in linee lunghe
+e veloci, spesso su strutture armoniche complesse. Più tardi, con il
+trio DICE, Rogers tornerà in pieno al suono elettrico della sua
+giovinezza: è una storia che continua nel :ref:`capitolo
+successivo <capitolo-scena-attuale>`, sul palco del 55 Bar.
+[#rogers]_
 
 Kurt Rosenwinkel: la chitarra che canta
 ---------------------------------------
@@ -279,10 +470,11 @@ Ben Monder: accordi e voce
 
 **Ben Monder** nasce nel 1962 e studia al Westchester Conservatory,
 all'Università di Miami e al Queens College. Uno dei suoi primi
-lavori, nel 1986, è con l'organista Jack McDuff. Negli anni Novanta lavora anche con Lee Konitz, Paul Motian
-e Kenny Wheeler, e suona nell'orchestra di Maria Schneider.
-Come leader esplora il rapporto fra accordi, voce e timbri
-sostenuti in formazioni molto più piccole. [#monder]_
+lavori, nel 1986, è con l'organista Jack McDuff. Negli anni Novanta
+lavora anche con Lee Konitz, Paul Motian e Kenny Wheeler, e suona
+nell'orchestra di Maria Schneider. Come leader esplora il rapporto
+fra accordi, voce e timbri sostenuti in formazioni molto più
+piccole. [#monder]_
 
 .. figure:: immagini/capitolo-09/monder-2011.jpg
    :width: 60%
@@ -293,20 +485,42 @@ sostenuti in formazioni molto più piccole. [#monder]_
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Ben_Monder_2011.jpg>`__.
 
 Da leader Monder pubblica *Flux* nel 1995 e *Dust* nel 1997, due
-dischi con il trio al centro. *Excavation*, registrato nel 1999 e pubblicato
-dalla Arabesque nel 2000, aggiunge la voce di Theo Bleckmann al
-basso elettrico di Skúli Sverrisson e alla batteria di Jim Black.
-Alcuni brani superano il quarto d'ora. La chitarra suona spesso
-arpeggi continui su accordi molto larghi, mentre la voce si muove
-sopra come un secondo strumento. Nel 2016 Monder suonerà la chitarra
-in *Blackstar*, l'ultimo disco di David Bowie. [#excavation]_
-[#monder]_
+dischi con il trio al centro. *Excavation*, registrato nel 1999 e
+pubblicato dalla Arabesque nel 2000, aggiunge la voce di Theo
+Bleckmann al basso elettrico di Skúli Sverrisson e alla batteria di
+Jim Black. Alcuni brani superano il quarto d'ora. La chitarra suona
+spesso arpeggi continui su accordi molto larghi, mentre la voce si
+muove sopra come un secondo strumento. Nel 2016 Monder suonerà la
+chitarra in *Blackstar*, l'ultimo disco di David Bowie.
+[#excavation]_ [#monder]_
 
 In :ref:`Mistral <ascolto-mistral>` un pedale del basso di
 Sverrisson lascia alla chitarra il compito di far sentire i
 cambi d'accordo. In :ref:`Signs of Life <ascolto-signs-of-life>`
 Bernstein può affidare parte dello stesso lavoro a Mehldau
 mentre porta avanti la melodia.
+
+Jonathan Kreisberg: metri e accordi
+-----------------------------------
+
+**Jonathan Kreisberg** nasce a New York e si forma all'Università di
+Miami, dove studia dal 1990 al 1994. Tornato nella sua città, guida
+gruppi con musicisti come il contrabbassista Larry Grenadier, il
+batterista Bill Stewart, l'organista Gary Versace e il pianista
+Kevin Hays. Suona anche con Lee Konitz, con il vibrafonista Joe
+Locke e con il batterista Ari Hoenig, e interpreta musiche del
+Novecento con la New World Symphony diretta da Michael Tilson
+Thomas. [#kreisberg]_
+
+Nei dischi per la Criss Cross e per la Mel Bay, come *The South of
+Everywhere* (2007), Kreisberg lavora su due piani. Da un lato
+riprende gli standard, dall'altro scrive brani propri. Il ritmo è
+uno dei suoi campi di studio: più tardi dedicherà ai poliritmi una
+serie di video didattici. Anche quando suona uno standard può
+cambiarne il metro: è ciò che farà
+con *Nice Work If You Can Get It* di Gershwin, che si ascolta nel
+:ref:`capitolo successivo <ascolto-nice-work>`. [#kreisberg]_
+[#nicework]_
 
 Nels Cline: dal punk al jazz
 ----------------------------
@@ -344,15 +558,21 @@ usa un suono vicino a quello del rock. Prova a seguire il modo in
 cui la batteria e il contrabbasso cambiano peso a seconda di quanto
 suono riempie la chitarra.
 
+Hendrix ritorna in molte biografie di questo capitolo: Stern lo
+imitava da ragazzo, Rogers lo sapeva suonare a quattordici anni,
+Cline ha deciso di diventare chitarrista ascoltandolo. Krantz, Noy e
+Cline vengono dal rock quanto dal jazz. Il trio elettrico è il luogo
+in cui quelle due provenienze si incontrano.
+
 Nguyên Lê: Parigi e il Vietnam
 ------------------------------
 
 **Nguyên Lê** nasce a Parigi il 14 gennaio 1959, in una famiglia
-di origine vietnamita. Comincia dalla batteria a quindici anni, poi passa alla
-chitarra e al basso elettrico, da autodidatta. Si laurea in arti
-visive e studia filosofia. Nel 1983 fonda il gruppo multietnico
-Ultramarine e nel 1987 entra nell'Orchestre National de Jazz.
-[#nguyenle]_
+di origine vietnamita. Comincia dalla batteria a quindici anni, poi
+passa alla chitarra e al basso elettrico, da autodidatta. Si laurea
+in arti visive e studia filosofia. Nel 1983 fonda il gruppo
+multietnico Ultramarine e nel 1987 entra nell'Orchestre National de
+Jazz. [#nguyenle]_
 
 .. figure:: immagini/capitolo-09/nguyen-le-2013.jpg
    :width: 50%
@@ -366,14 +586,14 @@ Ultramarine e nel 1987 entra nell'Orchestre National de Jazz.
 registrato fra ottobre e novembre 1995, per lo più ai Gimmick
 Studios in Francia; due brani sono registrati alla radio NDR di
 Amburgo. Lê indica il 1996 come anno d'uscita per la ACT;
-la scheda dell'etichetta riporta il 1997. Quasi tutti i brani partono da canzoni
-tradizionali vietnamite. Accanto alla chitarra elettrica, acustica e
-*fretless* di Lê e alla sua chitarra sintetizzatore ci sono la
-cantante Huong Thanh e Hao Nhien, che suona la cetra, il *đàn bầu*
-(uno strumento a una sola corda), il flauto *sáo* e i *sapek*,
-piccoli legni percossi. Fra gli altri musicisti ci sono il
-trombettista Paolo Fresu e il percussionista Trilok Gurtu.
-[#tales]_
+la scheda dell'etichetta riporta il 1997. Quasi tutti i brani
+partono da canzoni tradizionali vietnamite. Accanto alla chitarra
+elettrica, acustica e *fretless* di Lê e alla sua chitarra
+sintetizzatore ci sono la cantante Huong Thanh e Hao Nhien, che
+suona la cetra, il *đàn bầu* (uno strumento a una sola corda), il
+flauto *sáo* e i *sapek*, piccoli legni percossi. Fra gli altri
+musicisti ci sono il trombettista Paolo Fresu e il percussionista
+Trilok Gurtu. [#tales]_
 
 Lê racconta che il progetto riprende le canzoni che sua madre gli
 cantava da bambino. La scrittura e gli arrangiamenti, messi a
@@ -384,12 +604,12 @@ della melodia offrono una chiave d'ascolto: segui come cambia
 l'altezza di una nota durante la sua durata. [#tales]_
 
 Nel percorso di **Leni Stern**, New York e l'Africa occidentale
-si incontrano in un altro modo. Nel 2006 suona al Festival au Désert in Mali e
-incontra i musicisti con cui realizza *Africa* (2007), inciso
-nello studio di Salif Keita a Bamako. Chitarra elettrica e voce
-entrano in un organico con *n'goni* e tamburo parlante. Il passaggio
-dal 55 Bar a Bamako allarga la rete di Stern e cambia il posto
-della chitarra nell'arrangiamento. [#africa-stern]_
+si incontrano in un altro modo. Nel 2006 suona al Festival au
+Désert in Mali e incontra i musicisti con cui realizza *Africa*
+(2007), inciso nello studio di Salif Keita a Bamako. Chitarra
+elettrica e voce entrano in un organico con *n'goni* e tamburo
+parlante. Il passaggio dal 55 Bar a Bamako allarga la rete di Stern
+e cambia il posto della chitarra nell'arrangiamento. [#africa-stern]_
 
 Lionel Loueke: dal Benin a Blue Note
 ------------------------------------
@@ -429,9 +649,9 @@ Loueke canta mentre suona. A volte usa i *click*, suoni
 prodotti con la lingua, come accenti del suo fraseggio vocale.
 I *click* possono scandire una figura indipendente dalla mano
 destra. Nelle parti di chitarra, figure ripetute e accenti
-ritmici convivono con accordi di più voci e metri irregolari. In :ref:`Karibu <ascolto-karibu>` cerca di
-distinguere che cosa fa la voce e che cosa fa la chitarra.
-[#loueke]_ [#npr-loueke]_
+ritmici convivono con accordi di più voci e metri irregolari. In
+:ref:`Karibu <ascolto-karibu>` cerca di distinguere che cosa fa la
+voce e che cosa fa la chitarra. [#loueke]_ [#npr-loueke]_
 
 Lage Lund: dalla Norvegia a New York
 ------------------------------------
@@ -471,13 +691,13 @@ tenore con organici diversi.
 Mary Halvorson e il trio di New Haven
 -------------------------------------
 
-**Mary Halvorson** nasce a Brookline, nel Massachusetts, il 16 ottobre 1980.
-Comincia dal violino e passa alla chitarra elettrica a undici anni,
-dopo aver scoperto Jimi Hendrix. Si iscrive alla Wesleyan University
-per studiare biologia, ma cambia strada dopo aver seguito un
-incontro con il sassofonista e compositore Anthony Braxton. Braxton la
-incoraggia a trovare un modo personale di suonare lo strumento.
-[#halvorson]_
+**Mary Halvorson** nasce a Brookline, nel Massachusetts, il 16
+ottobre 1980. Comincia dal violino e passa alla chitarra elettrica a
+undici anni, dopo aver scoperto Jimi Hendrix. Si iscrive alla
+Wesleyan University per studiare biologia, ma cambia strada dopo aver
+seguito un incontro con il sassofonista e compositore Anthony
+Braxton. Braxton la incoraggia a trovare un modo personale di
+suonare lo strumento. [#halvorson]_
 
 .. figure:: immagini/capitolo-09/halvorson-2011.jpg
    :width: 60%
@@ -570,11 +790,35 @@ Saint-Denis, vicino a Parigi, il 19 agosto 1962, comincia a suonare a
 otto anni e nel 1984 forma il suo primo quintetto. Al Birdland suona
 spesso accanto a Dorado Schmitt. [#dorado]_ [#debarre]_
 
-La tradizione si diffonde anche fuori dalle famiglie sinti.
-**Joscho Stephan**, nato a Mönchengladbach, in Germania, il 23
-giugno 1979, studia chitarra classica fino a quattordici anni e
-pubblica nel 1999 *Swinging Strings*, scelto come disco del mese
-dalla rivista statunitense *Guitar Player*. [#joscho]_
+La tradizione si diffonde anche fuori dalle famiglie sinti, fra
+chitarristi che arrivano al jazz manouche dopo una formazione
+diversa. **Joscho Stephan**, nato a Mönchengladbach, in Germania, il
+23 giugno 1979, comincia a sei anni, sotto l'influenza del padre,
+che suonava in un gruppo. Studia chitarra classica fino a
+quattordici anni e pubblica nel 1999 *Swinging Strings*, scelto come
+disco del mese dalla rivista statunitense *Guitar Player*. Negli
+anni successivi incide per la Acoustic Music Records *Swing News*
+(2001), *Django Forever* (2003) e *Django Nuevo* (2009), in cui
+standard del jazz, brani classici e canzoni pop passano attraverso
+lo stile di Django. [#joscho]_
+
+Lo svedese **Andreas Öberg** nasce a Stoccolma il 6 agosto 1978.
+Comincia a sette anni con la chitarra classica a scuola e passa alla
+chitarra elettrica a dodici, seguendo un insegnante di blues e di
+*fusion*; poi studia al Conservatorio reale di Stoccolma. A diciotto
+anni suona già con la cantante Viktoria Tolstoy. Fra il 2003 e il
+2006 incide sei dischi per la Hot Club Records, prodotti da Jon
+Larsen, con musicisti della scena manouche come Jimmy Rosenberg e il
+pianista Marian Petrescu. In :ref:`Coquette <ascolto-coquette>`
+suona con due chitarristi della tradizione, Ritary Gaguenetti e
+Yorgui Loeffler. [#oberg]_ [#coquette]_
+
+Nel 2006 Öberg firma con la statunitense Resonance Records e descrive
+la sua musica di quel periodo come una miscela di jazz, funk, soul e
+musiche latine e brasiliane. Il suo percorso mostra quanto il jazz
+manouche possa diventare un punto di partenza, più che un recinto:
+nel :ref:`capitolo successivo <capitolo-scena-attuale>` Öberg
+arriverà a scrivere canzoni per il pop coreano. [#oberg]_
 
 Nel 2008 cinque giovani chitarristi francesi, Adrien Moignard,
 Rocky Gresset, Richard Manetti, Noé Reinhardt e Sébastien Giniaux,
@@ -597,6 +841,11 @@ sovraincisioni, voci e sintetizzatori. Il disco porta in primo
 piano anche decisioni prese dopo aver suonato. [#twodrink]_
 [#heartcore]_
 
+Lo stesso vale per il club. *Oz Live* di Oz Noy e *55 Bar Sessions*
+di Mike Stern portano su disco il lavoro delle serate settimanali:
+il club non è più solo il luogo in cui si prova, ma anche quello in
+cui si registra. [#noy]_ [#stern]_
+
 Nel 2004 la compositrice Maria Schneider pubblica *Concert in the
 Garden* attraverso **ArtistShare**. Il pubblico contribuisce a
 finanziare la produzione e può seguire il progetto prima
@@ -606,6 +855,14 @@ uscire *The Remedy*, registrato dal vivo al Village Vanguard nel
 2006. La rete mette in circolazione anche la musica del club:
 registrazione dal vivo e distribuzione in rete possono far parte
 dello stesso progetto. [#schneider]_ [#remedy]_
+
+La rete diventa anche un luogo in cui si impara. Nel 2009 Andreas
+Öberg apre Andreas' Guitar Universe, un sito con lezioni in rete; due
+anni prima, a Filadelfia, era nato il Jimmy Bruno Guitar Institute,
+di cui si parla nel :ref:`capitolo successivo
+<capitolo-scena-attuale>`. Dei tre luoghi da cui è partito questo
+capitolo, la scuola è il primo a spostarsi in parte sullo schermo.
+[#oberg]_
 
 Strumenti e suono
 -----------------
@@ -617,6 +874,11 @@ Strumenti e suono
   successive di sovrapporsi. Nel caso di Halvorson, variare il
   tempo del ritardo permette anche di alterare l'altezza della
   ripetizione. [#halvorson-delay]_
+
+- **Il chorus.** L'effetto sovrappone al suono una sua copia
+  leggermente spostata d'altezza e di tempo, e lo rende più largo.
+  Nel suono di Mike Stern il *chorus*, diviso sui due canali
+  stereo, si unisce a due ritardi. [#stern]_
 
 - **Il loop.** Un pedale o un campionatore registra un frammento
   durante l'esecuzione e lo ripete. Nei Nels Cline Singers lo usa
@@ -644,24 +906,32 @@ Ascolti guidati
 ---------------
 
 Gli ascolti seguono le date di incisione. Per un primo passaggio
-puoi cominciare da questi tre confronti.
+puoi cominciare da questi quattro confronti.
 
 - **Che cosa resta della tradizione?** Ascolta :ref:`Signs of Life
   <ascolto-signs-of-life>` e poi :ref:`Celia <ascolto-celia>`.
   Nel primo brano segui lo scambio fra chitarra e pianoforte. Nel
   secondo, ascolta come il sassofono cambia il peso della linea
   melodica, poi confronta la lunghezza delle frasi dei due assoli.
+  Passa infine a :ref:`Evidence <ascolto-evidence>`, dove senza
+  pianoforte la chitarra di Broom deve tenere da sola melodia e
+  accordi.
 - **Chi tiene il tempo, nel trio?** In :ref:`Whippersnapper
   <ascolto-whippersnapper>`, :ref:`Cause for Concern
-  <ascolto-cause-for-concern>` e :ref:`Dragon's Head
-  <ascolto-dragons-head>` il trio ha lo stesso impianto di base:
-  chitarra, basso e batteria. Segui una figura del basso e ascolta
-  come cambia quando la chitarra passa dal riff alle note singole.
+  <ascolto-cause-for-concern>`, :ref:`Haa! <ascolto-haa>` e
+  :ref:`Dragon's Head <ascolto-dragons-head>` il trio ha lo stesso
+  impianto di base: chitarra, basso e batteria. Segui una figura del
+  basso e ascolta come cambia quando la chitarra passa dal riff alle
+  note singole.
 - **Da dove viene la melodia?** In :ref:`The Banyan Tree Song
   <ascolto-banyan-tree>`, :ref:`Karibu <ascolto-karibu>` e
   :ref:`Alameda <ascolto-alameda>` segui tre rapporti fra voce e
   chitarra: una canzone tradizionale cantata, un chitarrista che
   canta mentre suona e una canzone pop resa strumentale.
+- **Due generazioni manouche.** Ascolta :ref:`Miri Familia
+  <ascolto-miri-familia>` e poi :ref:`Coquette <ascolto-coquette>`.
+  Segui la chitarra ritmica nei due brani, poi confronta il modo in
+  cui Schmitt e Öberg costruiscono le frasi veloci.
 
 - **Peter Bernstein Quartet** — *Signs of Life* (Bernstein),
   dall'album *Signs of Life* (Criss Cross 1095, 1995), registrazione
@@ -820,6 +1090,48 @@ puoi cominciare da questi tre confronti.
   più distorta, ascolta se il basso mantiene la stessa figura o se
   cambia registro, densità o accenti.
 
+- **Andreas Öberg** — *Coquette* (Johnny Green, Carmen Lombardo e
+  Gus Kahn), dall'album *The Giant* (Hot Club Records, 2004), con i
+  chitarristi Ritary Gaguenetti e Yorgui Loeffler e con D.D. Pagquin,
+  prodotto da Jon Larsen e registrato da Jan Erik Kongshaug. Il
+  video indica come data d'uscita il 27 gennaio 2004. [#coquette]_
+
+  .. _ascolto-coquette:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=be9aIic5e9A>`__
+
+  .. image:: immagini/capitolo-09/oberg-coquette.jpg
+     :width: 200px
+     :alt: Copertina dell'album The Giant, con Andreas Öberg, Ritary Gaguenetti e Yorgui Loeffler in piedi con le chitarre
+
+  Copertina dell'album *The Giant* (Hot Club Records, 2004), mostrata nel video
+  del canale Andreas Öberg (Topic), ritagliata.
+
+  Riconosci le tre chitarre: chi suona la *pompe* e chi la melodia?
+  Durante gli assoli segui come cambia il ruolo di ciascuna. Nelle
+  frasi più veloci di Öberg ascolta se senti arpeggi alla maniera di
+  Django o linee più vicine al *bebop*.
+
+- **Oz Noy** — *Haa!* (Noy), dall'album *Ha!* (Magnatude Records,
+  2005). Il video indica come data d'uscita il 6 aprile 2005 e non
+  riporta l'organico del brano. [#haa]_
+
+  .. _ascolto-haa:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=k9HyTgB4BvU>`__
+
+  .. image:: immagini/capitolo-09/noy-ha.jpg
+     :width: 200px
+     :alt: Copertina dell'album Ha! di Oz Noy
+
+  Copertina dell'album *Ha!* (Magnatude Records, 2005), mostrata nel
+  video del canale Oz Noy (Topic), ritagliata.
+
+  Ascolta il tema: quante volte ritorna la stessa figura? Segui poi
+  il basso e la batteria e cerca il punto in cui il *groove* si
+  ferma o cambia. Confronta la lunghezza del brano e la forma con
+  :ref:`Whippersnapper <ascolto-whippersnapper>`.
+
 - **Lionel Loueke** — *Karibu* (Loueke), dall'album *Karibu* (Blue
   Note, 2008), registrazione del settembre 2007 ai Bennett Studios
   del New Jersey, con Massimo Biolcati al contrabbasso e Ferenc
@@ -907,23 +1219,56 @@ puoi cominciare da questi tre confronti.
   evidente. Ascolta se il compito passa a un altro strumento quando
   la chitarra prende la melodia.
 
+- **Bobby Broom Trio** — *Evidence* (Thelonious Monk), dall'album
+  *Bobby Broom Plays for Monk* (Origin 82534, 2009), registrazione
+  del gennaio 2009 ai Victorian Studios di Barrington, nell'Illinois,
+  con Dennis Carroll al contrabbasso e Kobie Watkins alla batteria.
+  [#broom-monk]_
+
+  .. _ascolto-evidence:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=Z11QOdyavPU>`__
+
+  .. image:: immagini/capitolo-09/broom-monk.jpg
+     :width: 200px
+     :alt: Copertina di Bobby Broom Plays for Monk, con un carretto rosso
+
+  Copertina dell'album *Bobby Broom Plays for Monk* (Origin, 2009),
+  mostrata nel video del canale Bobby Broom, ritagliata.
+
+  Il tema di Monk è fatto di note isolate e accenti fuori dal
+  tempo. Ascolta come il trio li fa cadere: la batteria li
+  sottolinea o li lascia alla chitarra? Nell'assolo segui quando
+  Broom torna a citare il tema e quando si allontana con frasi
+  più lunghe.
+
 Verso il capitolo successivo
 ----------------------------
 
-Nelle due versioni di *Zhivago* si sente il passaggio dal
-lavoro in un club alla scelta dell'organico in studio. Con
-*Heartcore* la registrazione diventa parte della composizione;
-con *The Remedy* la rete aiuta a portare fuori dal club ciò
-che il gruppo ha suonato dal vivo.
+I tre luoghi da cui è partito il capitolo cambiano peso. Le scuole
+moltiplicano i chitarristi preparati e i concorsi li fanno conoscere;
+i club con una serata fissa, come il 55 Bar, Smalls e la Bitter End,
+danno ai gruppi il tempo di maturare e diventano essi stessi studi di
+registrazione. Le piccole etichette, spesso europee, portano quella
+musica fuori da New York. Alla fine del decennio la rete comincia a
+fare tutte e tre le cose insieme: insegnare, far ascoltare, vendere.
 
-Nel :ref:`capitolo successivo <capitolo-scena-attuale>`
-ritornano entrambi i modi di lavorare. Jeff Parker costruisce
-basi campionate e sviluppa anche un quartetto attraverso serate
-regolari. Julian Lage e Mary Halvorson cambiano organico per
-esplorare nuove possibilità di scrittura.
+Nel :ref:`capitolo successivo <capitolo-scena-attuale>` ritornano
+molti dei protagonisti di queste pagine. Mike Stern deve reimparare
+a tenere il plettro dopo un incidente; Adam Rogers riporta Hendrix
+sul palco del 55 Bar; Bobby Broom e Bruce Forman continuano a
+insegnare e a incidere. Jeff Parker sviluppa un quartetto attraverso
+serate regolari, mentre Julian Lage e Mary Halvorson cambiano
+organico per esplorare nuove possibilità di scrittura. E il 55 Bar,
+nel 2022, chiude.
 
 Parole del capitolo
 -------------------
+
+*Chorus*
+   Effetto che sovrappone al suono una sua copia leggermente
+   spostata d'altezza e di tempo. Rende il suono più largo e
+   «ondeggiante».
 
 *Click*
    Suono prodotto con la lingua. È presente anche come consonante
@@ -948,7 +1293,7 @@ Concorso Monk
 Etichetta indipendente
    Casa discografica che non appartiene ai grandi gruppi
    internazionali. Nel capitolo: Criss Cross, Enja, ACT,
-   Cryptogramophone, Firehouse 12.
+   Cryptogramophone, Firehouse 12, Origin, Hot Club Records.
 
 *Fretless*
    Chitarra o basso senza tasti metallici sulla tastiera. Permette
@@ -967,6 +1312,15 @@ Riverbero
    La coda di suono che resta in una sala dopo che una nota è
    finita. Gli amplificatori e gli effetti lo simulano.
 
+Serata fissa
+   Concerto che un gruppo tiene ogni settimana nello stesso locale,
+   spesso per anni. In inglese si parla di *residency*.
+
+*Western swing*
+   Musica da ballo nata in Texas e in Oklahoma negli anni Trenta,
+   che unisce lo *swing* delle orchestre jazz al violino e alle
+   canzoni della musica *country*.
+
 Fonti
 -----
 
@@ -980,7 +1334,13 @@ Fonti
 
 .. [#npr-loueke] NPR, `In Lionel Loueke, African Pop Meets Jazz <https://www.npr.org/2008/03/25/88982394/in-lionel-loueke-african-pop-meets-jazz>`__, 25 marzo 2008.
 
-.. [#bar55] `55 Bar <https://en.wikipedia.org/wiki/55_Bar>`__, per la storia del locale, e WNYC, `Last call at the 55 Bar <https://wnyc.org/story/last-call-55-bar-west-village-jazz-club-closes-its-doors>`__, per la chiusura.
+.. [#bar55] `55 Bar <https://en.wikipedia.org/wiki/55_Bar>`__, per la storia del locale e i musicisti che vi suonavano, e WNYC, `Last call at the 55 Bar <https://wnyc.org/story/last-call-55-bar-west-village-jazz-club-closes-its-doors>`__, per la chiusura.
+
+.. [#stern] `Mike Stern <https://en.wikipedia.org/wiki/Mike_Stern>`__, per nascita, formazione, Blood, Sweat & Tears, Cobham, Miles Davis, la disintossicazione, i dischi Atlantic, il premio di *Guitar Player* e l'attrezzatura. Mike Stern, `discografia <https://mikestern.org/discography.htm>`__, per *55 Bar Sessions*.
+
+.. [#noy] `Oz Noy <https://en.wikipedia.org/wiki/Oz_Noy>`__, per gli inizi in Israele, il trasferimento a New York, la serata fissa alla Bitter End, *Oz Live* e *Ha!*.
+
+.. [#haa] Descrizione del video di *Haa!* sul canale Oz Noy (Topic), per etichetta e data d'uscita.
 
 .. [#smalls] SmallsLIVE, `About us <https://www.smallslive.com/about-us/>`__, per fondazione, musicisti, ripresa dell'attività nel 2004 e ingresso di Spike Wilner nella gestione.
 
@@ -989,6 +1349,22 @@ Fonti
 .. [#nextstep] Universal Music, `The Next Step <https://www.universalmusic.it/musica-jazz/album/the-next-step_20014267995/>`__, per scaletta e crediti. Glenn Astarita, `The Next Step <https://www.allaboutjazz.com/the-next-step-kurt-rosenwinkel-verve-music-group-review-by-glenn-astarita/>`__, *All About Jazz*, per il passaggio al pianoforte. `MusicBrainz <https://musicbrainz.org/release/378706a2-7fbd-4065-884d-cf7c6e5205fe>`__, per le date delle sessioni.
 
 .. [#crisscross] `Criss Cross Jazz <https://en.wikipedia.org/wiki/Criss_Cross_Jazz>`__, che riprende il *New Grove Dictionary of Jazz* per la storia dell'etichetta. `Somethin's Burnin' <https://www.peterbernsteinmusic.com/somethins-burnin>`__, scheda di Peter Bernstein, e `Criss Cross 1079 <https://crisscrossjazz.com/album/1079.html>`__ per data e organico.
+
+.. [#rogers] `Adam Rogers <https://en.wikipedia.org/wiki/Adam_Rogers_(musician)>`__, per la famiglia, Hendrix, gli studi con Scofield e Galbraith e alla Mannes, i Lost Tribe, le collaborazioni e la discografia.
+
+.. [#kreisberg] `Jonathan Kreisberg <https://en.wikipedia.org/wiki/Jonathan_Kreisberg>`__, per gli studi a Miami, i gruppi, le collaborazioni, le etichette e la discografia.
+
+.. [#nicework] Descrizione del video di *Nice Work If You Can Get It* sul canale Jonathan Kreisberg, per i metri misti, l'organico e il disco.
+
+.. [#broom] `Bobby Broom <https://en.wikipedia.org/wiki/Bobby_Broom>`__, per nascita, formazione, collaborazioni, il trasferimento a Chicago, i gruppi, l'insegnamento e i modelli.
+
+.. [#broom-monk] `Bobby Broom Plays for Monk <https://en.wikipedia.org/wiki/Bobby_Broom_Plays_for_Monk>`__, per etichetta, data, studio e organico. Descrizione del video di *Evidence* sul canale Bobby Broom, per l'organico e l'anno.
+
+.. [#forman] `Bruce Forman <https://en.wikipedia.org/wiki/Bruce_Forman>`__, per gli inizi, San Francisco, Richie Cole, la discografia Muse e Concord, le colonne sonore di Clint Eastwood e i dischi di Cow Bop.
+
+.. [#forman-usc] USC Thornton School of Music, `Bruce Forman releases new book of solo jazz guitar etudes <https://music.usc.edu/bruce-forman-solo-jazz-guitar-etudes-book/>`__, per l'insegnamento alla USC.
+
+.. [#cowbop] Gene Armstrong, `Wills Meets Reinhardt <https://www.tucsonweekly.com/music/wills-meets-reinhardt-4287818/>`__, *Tucson Weekly*, 22 maggio 2014, per l'unione di *bebop* e *western swing*.
 
 .. [#instrumentals] `Instrumentals <https://ncline.bandcamp.com/album/instrumentals>`__, scheda di Nels Cline con scaletta e crediti, e `catalogo Cryptogramophone CG113 <https://static.cryptogramophone.org/node/113.html>`__.
 
@@ -1044,19 +1420,6 @@ Fonti
 
 .. [#remedy] Ted Panken, `In Conversation with Kurt Rosenwinkel <https://www.jazz.com/features-and-interviews/2008-10-17-in-conversation-with-kurt-rosenwinkel>`__, per l'uscita su ArtistShare, e `The Remedy <https://kurtrosenwinkel.bandcamp.com/album/the-remedy-live-at-the-village-vanguard>`__, per la registrazione al Village Vanguard.
 
-.. note::
-
-   Il capitolo segue soprattutto i circuiti dei club, delle scuole e
-   delle etichette collegati a New York, con alcuni percorsi tra
-   Europa, Africa e Stati Uniti. Le scene latinoamericane e
-   asiatiche dello stesso periodo richiedono un quadro proprio:
-   l'incontro di Lê con la musica vietnamita, nato a Parigi, è
-   qui un caso di collaborazione fra musicisti di provenienze
-   diverse. Per Metheny, Scofield e Frisell, attivi anche in questi
-   anni, si vedano i capitoli precedenti. Della scena manouche il
-   capitolo segue solo alcuni percorsi: restano fuori, fra gli
-   altri, Romane, Jimmy Rosenberg e Gonzalo Bergara.
-
 .. [#birdland] *The New York Sun*, `This Year's Django Reinhardt Fest Is a Family Affair <https://www.nysun.com/article/this-years-django-reinhardt-fest-is-a-family-affair-and-its-tres-magnifique>`__, e All About Jazz, `Django Reinhardt New York Festival Celebrates Its 10th Year <https://www.allaboutjazz.com/news/django-reinhardt-new-york-festival-celebrates-its-10th-year>`__. Le fonti indicano come primo anno il 1999 o il 2000.
 
 .. [#djangofest] `DjangoFest <https://en.wikipedia.org/wiki/DjangoFest>`__, per la fondazione e Nicolas Lehr. Le fonti indicano come prima edizione il 2000 o il 2001.
@@ -1069,6 +1432,24 @@ Fonti
 
 .. [#debarre] `Angelo Debarre <https://en.wikipedia.org/wiki/Angelo_Debarre>`__, per nascita, inizi e primo quintetto.
 
-.. [#joscho] `Joscho Stephan <https://en.wikipedia.org/wiki/Joscho_Stephan>`__ e `biografia ufficiale <https://joscho-stephan.de/en/pages/biographie>`__. Le fonti datano la scelta di *Guitar Player* al 1999 o al luglio 2000.
+.. [#joscho] `Joscho Stephan <https://en.wikipedia.org/wiki/Joscho_Stephan>`__, per gli inizi e la discografia, e `biografia ufficiale <https://joscho-stephan.de/en/pages/biographie>`__. Le fonti datano la scelta di *Guitar Player* al 1999 o al luglio 2000.
+
+.. [#oberg] `Andreas Öberg <https://en.wikipedia.org/wiki/Andreas_%C3%96berg>`__, per nascita, formazione, i dischi Hot Club e Resonance, i premi, il sito di lezioni e il lavoro di autore.
+
+.. [#coquette] Descrizione del video di *Coquette* sul canale Andreas Öberg (Topic), per il titolo dell'album, l'etichetta, la data, i musicisti, il produttore e il tecnico del suono. Wikipedia elenca un disco Hot Club del 2004 con il titolo *Andreas Invites Yorgui & Ritary*; il ruolo di D.D. Pagquin non è indicato.
 
 .. [#selmer607] Djangobooks, `Selmer #607 <https://www.djangobooks.com/Item/selmer-607>`__, per i cinque chitarristi e la chitarra del 1946; `Selmer guitar <https://en.wikipedia.org/wiki/Selmer_guitar>`__, per la produzione delle chitarre Selmer. Le fonti datano il primo disco al 2008 o al 2009.
+
+.. note::
+
+   Il capitolo segue soprattutto i circuiti dei club, delle scuole e
+   delle etichette collegati a New York, con alcuni percorsi a
+   Chicago, in California, in Europa e in Africa. Le scene
+   latinoamericane e asiatiche dello stesso periodo richiedono un
+   quadro proprio: l'incontro di Lê con la musica vietnamita, nato a
+   Parigi, è qui un caso di collaborazione fra musicisti di
+   provenienze diverse. Per Metheny, Scofield e Frisell, attivi anche
+   in questi anni, si vedano i capitoli precedenti; gli anni di Mike
+   Stern con Miles Davis sono qui un antefatto. Della scena manouche
+   il capitolo segue solo alcuni percorsi: restano fuori, fra gli
+   altri, Romane, Jimmy Rosenberg e Gonzalo Bergara.

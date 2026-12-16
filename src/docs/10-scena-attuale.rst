@@ -7,7 +7,7 @@ La scena attuale
 
 .. rst-class:: ultimo-aggiornamento
 
-Quadro aggiornato al 15 dicembre 2026.
+Quadro aggiornato al 16 dicembre 2026.
 
 Nel :ref:`capitolo sulle nuove generazioni <capitolo-nuove-generazioni>`
 la chitarra jazz si muoveva fra club, scuole, piccole etichette e
@@ -27,8 +27,23 @@ permette a Hedvig Mollestad di scrivere per un organico diverso
 dal suo trio. Questi percorsi convivono con quelli di chi rinnova
 il *bebop*, il trio con organo e la chitarra sola.
 
+Il capitolo riprende i tre luoghi seguiti nel :ref:`capitolo
+precedente <capitolo-nuove-generazioni>`. **La scuola** resta
+decisiva, ma i chitarristi che vi si formano ne diventano presto
+docenti: Nir Felder insegna alla New School e a Berklee, Jocelyn
+Gould dirige il dipartimento di chitarra di un college di Toronto,
+Cecil Alexander insegna nella scuola in cui si è diplomato. **Il
+club** continua a far nascere gruppi, ma alcuni locali storici
+chiudono: il 55 Bar, da cui era partito il capitolo precedente,
+spegne le luci nel 2022. **La rete**, infine, fa ormai tutte e tre le
+cose: insegna, fa ascoltare e vende. Il capitolo segue questi
+passaggi attraverso le generazioni che convivono sulla scena, dai
+chitarristi nati negli anni Cinquanta a quelli nati negli anni
+Novanta.
+
 Le date degli ascolti si riferiscono all'uscita dell'album, salvo
-dove sono indicati un singolo o un'edizione specifica.
+dove sono indicati un singolo, un'edizione specifica o una
+registrazione dal vivo.
 
 Le generazioni precedenti, ancora in studio
 -------------------------------------------
@@ -75,6 +90,33 @@ nel percorso d'autore di Pratica. [#scofield]_ [#scofield-solo]_
    Tore Sætre,
    `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:John_Scofield_Kongsberg_Jazzfestival_2017_%28190550%29.jpg>`__.
+
+La storia di **Mike Stern**, che nel :ref:`capitolo precedente
+<capitolo-nuove-generazioni>` suonava ogni settimana al 55 Bar,
+mostra quanto il mestiere dipenda anche dal corpo. Il 3 luglio 2016,
+il giorno in cui doveva partire per una tournée europea, Stern
+inciampa nei detriti di un cantiere mentre ferma un taxi davanti a
+casa, a Manhattan. Si rompe entrambi gli omeri e riporta un danno ai
+nervi della mano destra che gli impedisce di tenere il plettro.
+[#stern-trip]_ [#stern-gp]_
+
+Dopo il primo intervento, a fine ottobre, torna a suonare come
+ospite di Chick Corea al Blue Note di New York, seduto e con un
+guanto nero munito di velcro che tiene fermo un plettro rivestito
+dello stesso materiale. A novembre è di nuovo in tournée in Europa,
+con il batterista Dave Weckl. Dopo un secondo intervento trova una
+soluzione più stabile: incolla le dita della mano destra al
+plettro. Fra gennaio e marzo 2017 registra allo Spin Studio di Long
+Island City il suo diciassettesimo disco da leader. Lo intitola
+*Trip*, cioè «inciampo» ma anche «viaggio», e fra i brani ci sono
+*Screws*, per le viti che gli hanno messo nel braccio, e *Scotch Tape
+and Glue*, per il nastro adesivo e la colla con cui tiene il
+plettro. [#stern-trip]_
+
+Ascolta :ref:`Trip <ascolto-trip>`: la velocità e la precisione
+della mano destra, su cui si basava il suo fraseggio, sono ancora
+lì. Nel 2024 Stern torna agli standard e alle canzoni con *Echoes
+(and Other Songs)*, uscito per la Mack Avenue. [#stern]_
 
 Anche la linea che continua lo *swing* e il *bop* della chitarra
 acustica e semiacustica resta viva. **John Pizzarelli**, figlio del
@@ -127,6 +169,127 @@ le possibilità dell'arrangiamento: può tenere una voce interna
 mentre l'altra espone la melodia, oppure muoversi in risposta.
 [#viewroom]_
 
+Gilad Hekselman: da Kfar Saba a New York
+----------------------------------------
+
+**Gilad Hekselman** nasce a Kfar Saba, in Israele, il 3 febbraio
+1983. Nel 2004 si trasferisce a New York con una borsa di studio
+per la New School e nel luglio del 2005 vince il concorso per
+chitarristi del Festival di Montreux, sponsorizzato da Gibson. A
+New York suona con la clarinettista Anat Cohen, con il batterista
+Ari Hoenig e, nel 2012, nel disco *Radio Music Society* di
+Esperanza Spalding. [#hekselman]_
+
+.. figure:: immagini/capitolo-10/hekselman-2015.jpg
+   :width: 60%
+   :alt: Gilad Hekselman con la chitarra durante una masterclass
+
+   Gilad Hekselman durante una masterclass all'Accademia reale di
+   musica di Aarhus, in Danimarca, nel settembre 2015. Foto di Hreinn
+   Gudlaugsson,
+   `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
+   via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gilad-hekselman.jpg>`__.
+
+In *Hearts Wide Open* (Le Chant du Monde, 2011) il nucleo
+è il trio di Hekselman con il contrabbassista Joe Martin e il
+batterista Marcus Gilmore. Il tenore di Mark Turner si aggiunge
+in quattro brani, fra cui quello che dà il titolo al disco.
+Il passaggio dal trio al quartetto permette di sentire come cambia
+il ruolo della chitarra quando un'altra voce può sostenere la
+melodia. [#heartswide]_
+
+Nir Felder: fra jazz, Broadway e televisione
+--------------------------------------------
+
+**Nir Felder** appartiene alla stessa generazione di Hekselman, ma il
+suo percorso mostra un'altra faccia del mestiere a New York. Nasce
+il 30 dicembre 1982 nel quartiere di Washington Heights, a
+Manhattan, e cresce nei sobborghi a nord della città, prima a
+Hartsdale e poi a Katonah. Dal 2001 al 2005 studia a Berklee, dove
+riceve fra l'altro il premio intitolato a Jimi Hendrix. Suona quasi
+sempre una Fender Stratocaster costruita in Messico nel 1995, che ha
+comprato a tredici anni. [#felder]_
+
+Nel settembre 2010 la radio pubblica statunitense NPR lo presenta
+come «il prossimo grande chitarrista jazz». A quel punto Felder ha
+già suonato con John Scofield, Joe Lovano e Jason Moran. Il suo primo
+disco, *Golden Age*, esce però solo nel gennaio 2014 per la Okeh,
+un marchio storico della Sony Masterworks: con lui ci sono il
+pianista Aaron Parks, il contrabbassista Matt Penman e il batterista
+Nate Smith. NPR ha usato il suo brano :ref:`Bandits
+<ascolto-bandits>` come sigla in alcuni programmi, fra cui *Fresh
+Air*. [#felder]_ [#felder-npr]_
+
+Accanto ai dischi a suo nome, *II* (2020) e *III* (2024), Felder
+lavora in ambienti molto diversi dal club jazz. Suona negli
+spettacoli di Broadway, fra cui *The Book of Mormon*, nelle
+orchestre di programmi televisivi e nei video della serie *Tiny
+Desk* di NPR accanto al pianista Robert Glasper. Nel 2013 vince un
+Grammy come chitarrista di *Money Jungle: Provocative in Blue* della
+batterista Terri Lyne Carrington. Dal 2016 insegna alla New School e
+dal 2020 a Berklee; nel 2021 e nel 2023 i critici di *DownBeat* lo
+votano come chitarrista emergente. Il suo caso mostra che, per molti
+musicisti, il jazz è una parte di un lavoro più ampio, fatto di
+studio, palco e insegnamento. [#felder]_
+
+Jonathan Kreisberg e l'organo di Lonnie Smith
+---------------------------------------------
+
+Nel :ref:`capitolo precedente <capitolo-nuove-generazioni>`
+**Jonathan Kreisberg** incideva per la Criss Cross. Negli anni Dieci
+torna alla sua etichetta, New for Now Music, con *Shadowless* (2011),
+*One* (2013), *Wave Upon Wave* (2014) e il disco dal vivo *Capturing
+Spirits: JKQ Live!* (2019). In :ref:`Nice Work If You Can Get It
+<ascolto-nice-work>`, da *Shadowless*, prende uno standard di
+Gershwin e ne cambia di continuo il metro. [#kreisberg]_ [#nicework]_
+
+Nello stesso periodo Kreisberg diventa il chitarrista
+dell'organista **Lonnie Smith**. Dopo *Spiral* (Palmetto, 2010) e *The
+Healer* (2012), di cui è anche produttore, suona nei tre dischi di
+Smith per la Blue Note: *Evolution* (2016), *All in My Mind* (2018) e
+*Breathe* (2021). Il trio con organo, che nei capitoli precedenti
+legava Grant Green, Pat Martino e Peter Bernstein, trova così una
+continuità diretta fra due generazioni. [#kreisberg]_
+
+Kreisberg insegna anche fuori dalle scuole. Nel 2017 pubblica
+*Offerings of Note*, un libro di sue composizioni e trascrizioni, e
+una serie di video didattici, *Polyrhythmic Guitar*. Ogni anno
+organizza a Brooklyn un corso intensivo con il nome della sua
+etichetta. [#kreisberg]_
+
+Il 55 Bar: gli ultimi anni
+--------------------------
+
+Il 55 Bar, dove nel capitolo precedente Mike Stern e Wayne Krantz
+tenevano le loro serate, resta negli anni Dieci un punto di
+riferimento per il jazz elettrico. **Adam Rogers** vi suona con
+**DICE**, un trio con il bassista Fima Ephron, già compagno dei Lost
+Tribe, e il batterista Nate Smith. Nel trio Rogers torna alla musica
+della sua adolescenza: in :ref:`Power of Soul <ascolto-power-of-soul>`,
+un brano di Jimi Hendrix registrato al 55 Bar nel febbraio 2016,
+la chitarra distorta e il basso elettrico prendono il posto del
+quartetto acustico dei dischi Criss Cross. Il primo disco del trio,
+*Dice*, esce nel 2017 per l'etichetta di Rogers, Adraj. Nel 2022
+Rogers è in tournée con gli Steely Dan. [#rogers]_ [#power-soul]_
+
+**Oz Noy**, che nel capitolo precedente teneva una serata fissa alla
+Bitter End, continua a incidere per la Abstract Logix dischi che
+uniscono *fusion*, blues e funk, da *Twisted Blues Vol. 1* (2011) a
+*Who Gives a Funk* (2016). *Triple Play* (2023) è registrato dal
+vivo in trio con il bassista Jimmy Haslip e il batterista Dennis
+Chambers. L'anno dopo Noy passa alla Criss Cross con *Fun One*
+(2024), in cui standard e brani originali sono arrangiati per un
+quartetto di jazz acustico. Il percorso va in senso opposto a quello
+di Rogers: dal trio elettrico al quartetto. [#noy]_
+
+Il 55 Bar chiude nel maggio 2022, dopo quasi quarant'anni. La
+chiusura arriva dopo i mesi di sospensione dei concerti dovuti alla
+pandemia, di cui si parla più avanti. Con il locale scompare uno dei
+luoghi in cui, per tre generazioni, il jazz elettrico di New York
+aveva provato i suoi brani ogni settimana davanti a un pubblico.
+[#bar55]_
+
+
 La tradizione come lingua viva
 ------------------------------
 
@@ -167,6 +330,26 @@ disco, *Introducing Cecil Alexander* (23 settembre 2022), esce per
 Heartcore, l'etichetta berlinese di Kurt Rosenwinkel: un trio con
 organo e batteria, con un arrangiamento di Ellington. [#alexander]_
 
+Lo stesso concorso del Wilson Center, l'anno dopo, premia la canadese
+**Jocelyn Gould**. Cresciuta a Winnipeg, Gould suona da ragazza la
+chitarra per accompagnare il proprio canto e si dedica al jazz solo a
+diciotto anni. Studia all'Università del Manitoba e poi alla Michigan
+State University, dove ha come insegnante il chitarrista Randy
+Napoleon e si diploma nel 2018, lo stesso anno del concorso. Fra i
+suoi modelli cita Wes Montgomery, Grant Green, Joe Pass e Kenny
+Burrell. [#gould]_ [#gould-bio]_ [#gould-juno]_
+
+Il suo primo disco, *Elegant Traveler*, esce il 20 marzo 2020 per la
+Posi-Tone, nelle settimane in cui i concerti vengono sospesi per la
+pandemia, e vince nel 2021 il Juno, il principale premio musicale
+canadese, come miglior album jazz solista. Dal 2019 al 2024 Gould
+dirige il dipartimento di chitarra dello Humber College di Toronto.
+Seguono, in proprio, *Golden Hour* (2022), *Sonic Bouquet* (2023),
+*Portrait of Right Now* (2024) e *So Delighted* (2026). In
+:ref:`Change of Plans <ascolto-change-of-plans>`, un suo brano, la
+chitarra prende l'assolo dopo la tromba e il trombone, come in un
+quintetto *hard bop*. [#gould]_ [#gould-bio]_ [#elegant]_
+
 Anche **Dave Stryker**, incontrato nel :ref:`capitolo sul post-bop
 <capitolo-post-bop>`, pubblica *Eight Track* (2014) per la propria
 etichetta, Strikezone. Riprende canzoni pop e soul degli anni
@@ -174,34 +357,32 @@ Settanta, quelle delle cartucce a otto piste, con il suo trio con
 organo e il vibrafono di Stefon Harris. Seguono
 altri due volumi con lo stesso titolo. [#stryker-eight]_
 
-Gilad Hekselman: da Kfar Saba a New York
-----------------------------------------
+Anche **Bobby Broom**, che nel :ref:`capitolo precedente
+<capitolo-nuove-generazioni>` aveva portato la tradizione a Chicago,
+continua a incidere e a insegnare. *Upper West Side Story* (2012),
+intitolato al quartiere di New York in cui è cresciuto, è il suo
+primo disco di sole composizioni originali e arriva al primo posto
+della classifica jazz delle radio universitarie statunitensi. Nel
+2014 forma un nuovo gruppo con organo, la Bobby Broom Organi-Sation,
+con cui pubblica nel 2024 il disco dal vivo *Jamalot*; nel 2022 era
+uscito *Keyed Up*, il suo quattordicesimo disco da leader.
+[#broom]_
 
-**Gilad Hekselman** nasce a Kfar Saba, in Israele, il 3 febbraio
-1983. Nel 2004 si trasferisce a New York con una borsa di studio
-per la New School e nel luglio del 2005 vince il concorso per
-chitarristi del Festival di Montreux, sponsorizzato da Gibson. A
-New York suona con la clarinettista Anat Cohen, con il batterista
-Ari Hoenig e, nel 2012, nel disco *Radio Music Society* di
-Esperanza Spalding. [#hekselman]_
+**Bruce Forman** prosegue invece con **Cow Bop** l'incontro fra
+*bebop* e *western swing*: *Route 66* (2008), *Too Hick for the Room*
+(2011) e *Cowlifornia Swing* (2012). Nel gruppo la chitarra di Forman
+divide lo spazio con il violino di Phil Salazar e la voce di Pinto
+Pammy. In :ref:`San Antonio Rose <ascolto-san-antonio-rose>`, un
+classico del *western swing*, si sente come le linee del *bebop*
+possano entrare in una musica da ballo nata lontano dai club di New
+York. [#forman]_ [#cowbop]_ [#san-antonio]_
 
-.. figure:: immagini/capitolo-10/hekselman-2015.jpg
-   :width: 60%
-   :alt: Gilad Hekselman con la chitarra durante una masterclass
-
-   Gilad Hekselman durante una masterclass all'Accademia reale di
-   musica di Aarhus, in Danimarca, nel settembre 2015. Foto di Hreinn
-   Gudlaugsson,
-   `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
-   via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Gilad-hekselman.jpg>`__.
-
-In *Hearts Wide Open* (Le Chant du Monde, 2011) il nucleo
-è il trio di Hekselman con il contrabbassista Joe Martin e il
-batterista Marcus Gilmore. Il tenore di Mark Turner si aggiunge
-in quattro brani, fra cui quello che dà il titolo al disco.
-Il passaggio dal trio al quartetto permette di sentire come cambia
-il ruolo della chitarra quando un'altra voce può sostenere la
-melodia. [#heartswide]_
+I chitarristi di questa sezione hanno età molto diverse: Broom e
+Forman sono nati fra gli anni Cinquanta e Sessanta; Grasso, Wilson,
+Alexander e Gould appartengono alla generazione successiva. Li unisce un
+repertorio comune, lo standard, il blues, il trio con organo, e
+spesso anche un ruolo da docente: la tradizione passa dall'uno
+all'altro in aula oltre che sul palco.
 
 Jeff Parker: Chicago, Los Angeles e il campionatore
 ---------------------------------------------------
@@ -542,6 +723,28 @@ chitarra manouche e quella flamenca si scambiano melodia e
 accompagnamento. Boyer è anche ospite di Matteo Mancuso in
 :ref:`Isla Feliz <ascolto-isla-feliz>`. [#boyer]_
 
+I due chitarristi venuti al jazz manouche da fuori, incontrati nel
+:ref:`capitolo precedente <capitolo-nuove-generazioni>`, prendono
+strade diverse. **Joscho Stephan** resta dentro lo stile e lo mette a
+confronto con altri mondi della chitarra acustica. In *Guitar
+Heroes* (2015) suona con l'australiano Tommy Emmanuel, con Stochelo
+Rosenberg e con Biréli Lagrène; seguono *Paris-Berlin* (2018) e
+*Transatlantic Guitar Trio* (2020), con i chitarristi Richard Smith e
+Rory Hoffman. [#joscho]_
+
+**Andreas Öberg** sposta invece il centro del suo lavoro. Dopo aver
+scritto la musica per uno spot della televisione svedese, comincia a
+comporre per la Universal Music e a scrivere anche testi. Diventa
+autore e produttore di canzoni pop per il mercato svedese, statunitense
+e giapponese, e lavora anche con il compositore Ludwig Göransson.
+Nel 2015 firma *Romance*, nell'album *Odd* del gruppo coreano Shinee;
+nel 2016 scrive e produce *Mint* della cantante giapponese Namie
+Amuro e firma *Stronger* nell'album *Ex'Act* degli Exo. Il
+chitarrista che incideva con Jimmy Rosenberg arriva così alle
+classifiche del pop asiatico. Il suo caso mostra come la formazione
+jazzistica, con la sua padronanza dell'armonia, possa diventare un
+mestiere anche fuori dal jazz. [#oberg]_
+
 La pandemia
 -----------
 
@@ -578,12 +781,47 @@ da un accordo al successivo. Lo stesso mezzo serve a
 documentare un'esecuzione e a studiare come è stata suonata.
 [#mancuso]_ [#bruno]_
 
+Insegnare in rete
+-----------------
+
+Nel :ref:`capitolo precedente <capitolo-nuove-generazioni>` la scuola
+era il primo dei tre luoghi a spostarsi in parte sullo schermo. Dopo
+il 2010 quella tendenza si consolida, e spesso sono gli stessi
+chitarristi a costruire i propri corsi, accanto o al posto di
+un'istituzione.
+
+Jimmy Bruno, come si è visto, passa dalla scuola in rete del 2007 a un
+proprio sito e ai video gratuiti. Andreas Öberg tiene dal 2009 le sue
+lezioni in Andreas' Guitar Universe. Jonathan Kreisberg affianca ai
+video *Polyrhythmic Guitar* un libro di composizioni e un corso
+intensivo dal vivo a Brooklyn. Bruce Forman, docente alla USC,
+pubblica un libro di studi per chitarra jazz sola. [#bruno]_
+[#oberg]_ [#kreisberg]_ [#forman-usc]_
+
+Il percorso inverso è altrettanto frequente: chi si è fatto conoscere
+in rete arriva poi alla scuola. Mancuso si diploma al conservatorio
+dopo che i suoi video hanno già fatto il giro del mondo. Felder,
+Gould e Alexander, invece, alternano i dischi all'insegnamento
+universitario. Per un chitarrista di oggi le tre attività, suonare,
+incidere e insegnare, non si succedono più in un ordine fisso.
+[#mancuso-wiki]_ [#felder]_ [#gould-bio]_ [#alexander]_
+
 Strumenti e suono
 -----------------
 
 - **Il looper.** Un pedale registra qualche battuta e la ripete,
   così il chitarrista può suonare sopra il proprio accompagnamento.
   Scofield lo usa nel suo disco per chitarra sola. [#scofield-solo]_
+
+- **Il plettro incollato.** Dopo l'incidente del 2016 Mike Stern
+  tiene il plettro prima con un guanto munito di velcro, poi
+  incollandolo alle dita della mano destra. Il suo suono, basato
+  sulla pennata alternata veloce, dipende da quel contatto.
+  [#stern-trip]_
+
+- **La Stratocaster.** Nir Felder suona soprattutto una Fender
+  Stratocaster a corpo pieno, lo strumento del rock e del blues, più
+  che una chitarra jazz con la cassa. [#felder]_
 
 - **Il campionatore.** In *The New Breed* Parker costruisce le basi
   con campionamenti e batteria programmata, poi ci suona sopra con il
@@ -616,7 +854,7 @@ Ascolti guidati
 ---------------
 
 Gli ascolti seguono l'ordine di pubblicazione. Puoi cominciare
-da uno di questi quattro confronti.
+da uno di questi sei confronti.
 
 - **Chi porta la melodia?** In :ref:`Hearts Wide Open
   <ascolto-hearts-wide-open>`, :ref:`Reconstructing a Dream
@@ -629,6 +867,19 @@ da uno di questi quattro confronti.
   cambiano gli strumenti in primo piano. In :ref:`Box in a Box
   <ascolto-box-in-a-box>` batti la pulsazione e cerca gli accenti
   che chitarra e piano spostano rispetto al basso e alla batteria.
+  In :ref:`Nice Work If You Can Get It <ascolto-nice-work>` conta i
+  tempi di ogni battuta: qui è il metro stesso a cambiare.
+- **Dal 55 Bar al disco.** Ascolta :ref:`Power of Soul
+  <ascolto-power-of-soul>`, registrato dal vivo nel club, e poi
+  :ref:`Trip <ascolto-trip>`, inciso in studio. Due chitarristi
+  passati dalla stessa sala: segui come cambiano il suono della
+  chitarra e lo spazio fra gli strumenti.
+- **La nuova tradizione.** In :ref:`In a Mellow Tone
+  <ascolto-mellow-tone>`, :ref:`Change of Plans
+  <ascolto-change-of-plans>` e :ref:`San Antonio Rose
+  <ascolto-san-antonio-rose>` il linguaggio del *bebop* incontra un
+  trio acustico, un quintetto con fiati e un gruppo di *western
+  swing*. Ascolta che cosa resta uguale nelle frasi della chitarra.
 - **La chitarra e l'organo.** Ascolta :ref:`Pusherman/Superfly
   <ascolto-pusherman>` e :ref:`Love You Madly <ascolto-love-you-madly>`.
   Segui la linea grave dell'organo. Nel brano di Stryker,
@@ -661,6 +912,49 @@ da uno di questi quattro confronti.
   contrabbasso: resta sul tempo regolare o risponde alle frasi della
   chitarra?
 
+- **Jonathan Kreisberg** — *Nice Work If You Can Get It* (George e
+  Ira Gershwin), dall'album *Shadowless* (New for Now Music, 2011),
+  con Matt Penman al contrabbasso e Mark Ferber alla batteria.
+  [#nicework]_
+
+  .. _ascolto-nice-work:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=1jMmTCfZxNs>`__
+
+  .. image:: immagini/capitolo-10/kreisberg-shadowless.jpg
+     :width: 200px
+     :alt: Copertina dell'album Shadowless, con un occhio dipinto su un mosaico blu
+
+  Copertina dell'album *Shadowless* (New for Now Music, 2011), mostrata
+  nel video del canale Jonathan Kreisberg, ritagliata.
+
+  Kreisberg cambia il metro di uno standard molto noto. Prova a
+  contare i tempi di ogni battuta durante il tema: dove la frase si
+  accorcia o si allunga? Segui poi la batteria e ascolta come aiuta a
+  ritrovare l'inizio di ogni giro.
+
+- **Bruce Forman e Cow Bop** — *San Antonio Rose* (Bob Wills),
+  brano dell'album *Too Hick for the Room* (B4Man Music, 2011), con
+  Pinto Pammy alla voce, Phil Salazar al violino, Alex King al
+  contrabbasso e Jake Reed alla batteria. Il video, dal canale di
+  Bruce Forman, mostra il gruppo che suona il brano. [#san-antonio]_
+
+  .. _ascolto-san-antonio-rose:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=4ryGpP8b9a8>`__
+
+  .. image:: immagini/capitolo-10/forman-cowbop.jpg
+     :width: 200px
+     :alt: Il gruppo Cow Bop sul palco in abiti da cowboy, con Bruce Forman alla chitarra
+
+  Fotogramma del video del canale Bruce Forman, ritagliato per togliere
+  le bande nere.
+
+  Distingui il ruolo del violino e quello della chitarra quando
+  accompagnano la voce. Nell'assolo di Forman cerca le frasi che
+  vengono dal *bebop*: senti dove escono dalla semplicità armonica
+  della canzone per poi rientrarvi?
+
 - **Adrien Moignard e Rocky Gresset** — *Entre actes* (Moignard),
   dall'album *Entre actes* (Dreyfus Jazz, 2012), due chitarre senza
   altri strumenti. Pubblicato il 2 luglio 2012. [#entre-actes]_
@@ -680,6 +974,27 @@ da uno di questi quattro confronti.
   accompagna e ascolta quando passa dalla *pompe* ad accordi più
   liberi. Prova a riconoscere il momento in cui i due chitarristi si
   scambiano i ruoli.
+
+- **Nir Felder** — *Bandits* (Felder), dall'album *Golden Age*
+  (Okeh/Sony Masterworks, 2014), con Aaron Parks al pianoforte, Matt
+  Penman al contrabbasso e Nate Smith alla batteria. Il video indica
+  come data d'uscita il 20 gennaio 2014. [#bandits]_
+
+  .. _ascolto-bandits:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=gyQjHNen3IY>`__
+
+  .. image:: immagini/capitolo-10/felder-golden-age.jpg
+     :width: 200px
+     :alt: Copertina dell'album Golden Age di Nir Felder
+
+  Copertina dell'album *Golden Age* (Okeh, 2014), mostrata nel video
+  del canale Nir Felder (Topic), ritagliata.
+
+  Ascolta il suono della Stratocaster nel tema: è più vicino al jazz
+  o al rock? Segui la batteria di Nate Smith e cerca i momenti in cui
+  il *groove* si fa più fitto. Nell'assolo osserva come Felder
+  alterna frasi brevi e note tenute.
 
 - **Dave Stryker** — *Pusherman/Superfly* (Curtis Mayfield), dall'album
   *Eight Track* (Strikezone, 2014), registrazione del 16 dicembre 2013
@@ -702,6 +1017,27 @@ da uno di questi quattro confronti.
   film del 1972. Ascolta come il trio tiene il *groove* della canzone
   e dove la chitarra lo lascia per improvvisare. Segui il passaggio
   da un brano all'altro.
+
+- **Adam Rogers DICE** — *Power of Soul* (Jimi Hendrix), registrazione
+  dal vivo al 55 Bar di New York del 12 febbraio 2016, con Fima
+  Ephron al basso elettrico e Nate Smith alla batteria. Il video è
+  pubblicato sul canale di Adam Rogers; il primo disco del trio,
+  *Dice*, esce nel 2017. [#power-soul]_
+
+  .. _ascolto-power-of-soul:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=Nx4R8XrTp_0>`__
+
+  .. image:: immagini/capitolo-10/rogers-dice.jpg
+     :width: 200px
+     :alt: Adam Rogers suona la chitarra elettrica nella sala del 55 Bar, con il batterista alle spalle
+
+  Fotogramma del video del canale Adam Rogers.
+
+  Ascolta come la chitarra passa dal *riff* all'assolo. Quanto spazio
+  lascia il trio fra una frase e l'altra? Confronta il suono di Rogers
+  con quello di Krantz in :ref:`Whippersnapper <ascolto-whippersnapper>`,
+  registrato nella stessa sala ventun anni prima.
 
 - **Jeff Parker** — *Executive Life* (Parker), dall'album *The New
   Breed* (International Anthem, 2016), con Josh Johnson al sax alto,
@@ -746,6 +1082,29 @@ da uno di questi quattro confronti.
   Prova a battere il tempo con il piede all'inizio del brano. Dove
   ti sembra di perderlo? Ascolta se chitarra e pianoforte suonano la
   stessa figura e quando si separano.
+
+- **Mike Stern** — *Trip* (Stern), dall'album *Trip* (Heads Up,
+  2017), registrato fra gennaio e marzo 2017 allo Spin Studio di Long
+  Island City, con Bob Franceschini al sax tenore, Jim Beard alle
+  tastiere e Dennis Chambers alla batteria. Le fonti divergono sul
+  bassista del brano. L'album esce nel settembre 2017. [#stern-trip]_
+  [#trip-crediti]_
+
+  .. _ascolto-trip:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=tKXRHxktGVE>`__
+
+  .. image:: immagini/capitolo-10/stern-trip.jpg
+     :width: 200px
+     :alt: Copertina dell'album Trip, con Mike Stern in una strada notturna
+
+  Copertina dell'album *Trip* (Heads Up, 2017), mostrata nel video del
+  canale Concord Records.
+
+  Il brano è stato inciso pochi mesi dopo l'incidente. Segui le frasi
+  più veloci di Stern: senti la pennata alternata, nota per nota?
+  Ascolta poi come il tema passa fra chitarra e sax e dove i due
+  strumenti suonano all'unisono.
 
 - **Camila Meza & The Nectar Orchestra** — *Kallfu* (Meza),
   dall'album *Ámbar* (Sony Masterworks, 2019), con Eden Ladin al
@@ -812,6 +1171,29 @@ da uno di questi quattro confronti.
   della chitarra manouche, metallico e brillante, da quello della
   chitarra flamenca. Ascolta poi gli accenti: dove senti la *guajira*,
   una forma del flamenco, e dove lo *swing*?
+
+- **Jocelyn Gould** — *Change of Plans* (Gould), dall'album *Elegant
+  Traveler* (Posi-Tone PR8207, 2020), con Anthony Stanco alla
+  tromba, Michael Dease al trombone, Addison Frei al pianoforte,
+  George DeLancey al contrabbasso e Quincy Davis alla batteria.
+  Pubblicato il 20 marzo 2020. [#elegant]_
+
+  .. _ascolto-change-of-plans:
+
+  `Ascolta su YouTube <https://www.youtube.com/watch?v=qD33J1MX1vU>`__
+
+  .. image:: immagini/capitolo-10/gould-elegant.jpg
+     :width: 200px
+     :alt: Copertina dell'album Elegant Traveler di Jocelyn Gould
+
+  Copertina dell'album *Elegant Traveler* (Posi-Tone, 2020), mostrata
+  nel video del canale Jocelyn Gould (Topic), ritagliata.
+
+  Nel tema i due fiati cominciano insieme. Ascolta dove si separano.
+  Quando arriva l'assolo di chitarra, confronta il suono e la
+  lunghezza delle frasi con quelli della tromba e del trombone.
+  Poi passa a :ref:`Love You Madly <ascolto-love-you-madly>`: Gould e
+  Alexander hanno vinto lo stesso concorso a un anno di distanza.
 
 - **Hedvig Mollestad** — *Ekhidna* (Mollestad), dall'album
   *Ekhidna* (Rune Grammofon RCD2215, 2020), con Susana Santos Silva
@@ -1015,7 +1397,8 @@ La scelta privilegia percorsi documentati da schede di etichette,
 interviste e recensioni, e mostra approcci diversi più che una
 gerarchia. Restano fuori, o compaiono solo di passaggio, molti
 percorsi possibili, fra cui quelli di Ava Mendoza, Chico
-Pinheiro e Kevin Eubanks dopo il *Tonight Show*. Della scena
+Pinheiro, Kevin Eubanks dopo il *Tonight Show* e Wayne Krantz
+dopo gli anni del 55 Bar. Della scena
 manouche restano fuori, fra gli altri, Sébastien Giniaux, Noé
 Reinhardt e i chitarristi delle famiglie Schmitt e Rosenberg dopo
 il 2010. Anche il
@@ -1027,6 +1410,13 @@ dell'America Latina richiedono fonti e ascolti propri.
 
 Verso la chiusura
 -----------------
+
+Il capitolo precedente si era aperto in una sera qualsiasi al 55
+Bar; questo si chiude con il locale ormai chiuso. Nel frattempo i
+tre luoghi della chitarra jazz, la scuola, il club e la rete, si sono
+avvicinati fino a sovrapporsi: lo stesso musicista può insegnare in
+un'università, suonare ogni settimana in un locale e pubblicare in
+rete i video di una serata.
 
 Una chitarra può tenere la melodia sopra l'organo, partecipare
 alla scrittura per archi o improvvisare sopra una base campionata.
@@ -1049,6 +1439,10 @@ Parole del capitolo
    ascolta. Nel capitolo indica soprattutto la figura ritmica tenuta
    da basso e batteria.
 
+Metro misto
+   Successione di battute di lunghezza diversa nello stesso brano,
+   per esempio una battuta in cinque tempi seguita da una in sette.
+
 *Looper*
    Pedale o dispositivo che registra un frammento suonato e lo
    ripete di continuo, permettendo di suonarci sopra.
@@ -1066,6 +1460,11 @@ Quartetto d'archi
 
 Sette corde
    Chitarra con una corda grave in più rispetto alle sei abituali.
+
+*Western swing*
+   Musica da ballo nata in Texas e in Oklahoma negli anni Trenta,
+   che unisce lo *swing* delle orchestre jazz al violino e alle
+   canzoni della musica *country*.
 
 *Trickster*
    Figura delle mitologie che inganna, cambia forma e confonde le
@@ -1175,3 +1574,51 @@ Fonti
 .. [#selmer-vol3] Couleurs Jazz, `Selmer #607 Vol. III: Anniversary Songs <https://couleursjazz.fr/selmer-607-vol-iii-anniversary-songs/>`__, per i partecipanti. Descrizione dei video sul canale Selmer #607 (Topic), per la data del 10 febbraio 2017.
 
 .. [#boyer] Savarez, `Antoine Boyer <https://www.savarez.com/node/828>`__, per i maestri, *Sita* e il premio di *Guitarist Acoustic*; Guitar Kutná Hora, `Antoine Boyer <https://www.guitarkutnahora.cz/en/boyer-antoine/>`__, per il Conservatorio di Parigi e l'incontro con Samuelito. Le fonti datano l'European Guitar Award al 2016 o al 2017. Descrizione del video di *Guajira do Brasil* sul canale Antoine Boyer (Topic), per etichetta, data e autore.
+
+.. [#stern] `Mike Stern <https://en.wikipedia.org/wiki/Mike_Stern>`__, per la carriera e la discografia, compreso *Echoes (and Other Songs)*.
+
+.. [#stern-trip] Descrizione del video di *Trip* sul canale Concord Records, per l'incidente del 3 luglio 2016, gli interventi, il guanto con il velcro, i concerti con Chick Corea e Dave Weckl, il plettro incollato, lo studio, le date di registrazione e i titoli dei brani.
+
+.. [#stern-gp] *Guitar Player*, `"I'm feeling like Frankenstern…" Mike Stern reveals how he perseveres one gig at a time <https://www.guitarplayer.com/players/im-feeling-like-frankenstern-kind-of-rewired-and-half-bionic-mike-stern-reveals-how-he-perseveres-one-gig-at-a-time>`__, per l'incidente e le sue conseguenze.
+
+.. [#trip-crediti] James Nadal, `Trip <https://www.allaboutjazz.com/trip-mike-stern-heads-up-international-review-by-james-nadal>`__, *All About Jazz*, per l'organico. Per il basso del brano le fonti indicano Victor Wooten, Tom Kennedy o entrambi.
+
+.. [#felder] `Nir Felder <https://en.wikipedia.org/wiki/Nir_Felder>`__, per nascita, studi, la chitarra, i dischi, Broadway, la televisione, il Grammy, l'insegnamento e i premi di *DownBeat*.
+
+.. [#felder-npr] NPR, `Nir Felder: Introducing The Next Big Jazz Guitarist <https://www.npr.org/2010/09/02/129601883/nir-felder-introducing-the-next-big-jazz-guitarist>`__, 2 settembre 2010, per la presentazione e le collaborazioni.
+
+.. [#bandits] Descrizione del video di *Bandits* sul canale Nir Felder (Topic), per etichetta, data e organico. Altre fonti indicano come data d'uscita il 21 o il 27 gennaio 2014.
+
+.. [#kreisberg] `Jonathan Kreisberg <https://en.wikipedia.org/wiki/Jonathan_Kreisberg>`__, per la discografia, le etichette, il lavoro con Lonnie Smith, il libro, i video e il corso a Brooklyn.
+
+.. [#nicework] Descrizione del video di *Nice Work If You Can Get It* sul canale Jonathan Kreisberg, per i metri misti, l'organico e il disco.
+
+.. [#rogers] `Adam Rogers <https://en.wikipedia.org/wiki/Adam_Rogers_(musician)>`__, per DICE, la discografia e la tournée con gli Steely Dan.
+
+.. [#power-soul] Titolo e descrizione del video di *Power of Soul* sul canale Adam Rogers, per il luogo, la data e l'organico.
+
+.. [#noy] `Oz Noy <https://en.wikipedia.org/wiki/Oz_Noy>`__, per i dischi Abstract Logix, *Triple Play* e *Fun One*.
+
+.. [#bar55] `55 Bar <https://en.wikipedia.org/wiki/55_Bar>`__, per la storia del locale, e WNYC, `Last call at the 55 Bar <https://wnyc.org/story/last-call-55-bar-west-village-jazz-club-closes-its-doors>`__, per la chiusura.
+
+.. [#gould] `Jocelyn Gould <https://en.wikipedia.org/wiki/Jocelyn_Gould>`__, per gli studi, il concorso del Wilson Centre e la discografia.
+
+.. [#gould-bio] Jocelyn Gould, `biografia <https://jocelyngould.com/bio>`__, per i modelli, il Juno e l'insegnamento allo Humber College dal 2019 al 2024.
+
+.. [#gould-juno] The JUNO Awards, `2021 Jazz Album of the Year: Solo <https://junoawards.ca/nomination/2021-jazz-album-of-the-year-solo-jocelyn-gould/>`__, per gli inizi a Winnipeg e l'avvicinamento al jazz a diciotto anni.
+
+.. [#elegant] Descrizione del video di *Change of Plans* sul canale Jocelyn Gould (Topic), per etichetta, data e musicisti. *Making a Scene*, `Jocelyn Gould: Elegant Traveler <https://www.makingascene.org/jocelyn-gould-elegant-traveler/>`__, per gli strumenti, l'ordine degli assoli e l'arrivo allo Humber College. Una discografia indica il 2019 come anno del disco.
+
+.. [#broom] `Bobby Broom <https://en.wikipedia.org/wiki/Bobby_Broom>`__, per *Upper West Side Story*, la Organi-Sation, *Keyed Up* e *Jamalot*.
+
+.. [#forman] `Bruce Forman <https://en.wikipedia.org/wiki/Bruce_Forman>`__, per la discografia di Cow Bop.
+
+.. [#forman-usc] USC Thornton School of Music, `Bruce Forman releases new book of solo jazz guitar etudes <https://music.usc.edu/bruce-forman-solo-jazz-guitar-etudes-book/>`__, per l'insegnamento e il libro di studi.
+
+.. [#cowbop] Gene Armstrong, `Wills Meets Reinhardt <https://www.tucsonweekly.com/music/wills-meets-reinhardt-4287818/>`__, *Tucson Weekly*, 22 maggio 2014, per l'unione di *bebop* e *western swing*.
+
+.. [#san-antonio] Descrizione del video di *San Antonio Rose* sul canale Bruce Forman, per l'organico e il disco.
+
+.. [#joscho] `Joscho Stephan <https://en.wikipedia.org/wiki/Joscho_Stephan>`__, per la discografia dopo il 2010.
+
+.. [#oberg] `Andreas Öberg <https://en.wikipedia.org/wiki/Andreas_%C3%96berg>`__, per il sito di lezioni, il lavoro di autore e produttore e le canzoni per Shinee, Namie Amuro ed Exo.

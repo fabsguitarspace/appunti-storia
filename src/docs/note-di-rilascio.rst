@@ -10,6 +10,14 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+16 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova struttura per *Nuove generazioni e nuove reti* e *La scena attuale*, ora i due capitoli più lunghi del volume. Un filo narrativo li attraversa: tre luoghi che ritornano nelle biografie, la scuola, il club con la serata fissa e la rete, e la storia del 55 Bar, che apre il capitolo 9 e si chiude con la chiusura del locale nel 2022.
+- Revisione di *Nuove generazioni e nuove reti*. Nuove sezioni: il 55 Bar e Mike Stern, dagli anni con Miles Davis a *55 Bar Sessions*; la Bitter End e Oz Noy; la tradizione fuori da New York con Bobby Broom a Chicago e Bruce Forman fra San Francisco, la Concord, Cow Bop e la USC; Adam Rogers, dai Lost Tribe alla Criss Cross; Jonathan Kreisberg. Ampliate le sezioni su scuole, etichette (Criss Cross, Origin, Hot Club Records) e scena manouche, con Joscho Stephan e Andreas Öberg. Tre nuovi ascolti: Öberg, *Coquette*; Oz Noy, *Haa!*; Bobby Broom Trio, *Evidence*.
+- Revisione di *La scena attuale*. Mike Stern dopo l'incidente del 2016 e *Trip*; nuove sezioni su Nir Felder, su Jonathan Kreisberg con l'organo di Lonnie Smith e sugli ultimi anni del 55 Bar, con il trio DICE di Adam Rogers e Oz Noy alla Criss Cross; nella tradizione come lingua viva, Jocelyn Gould, Bobby Broom e Cow Bop di Bruce Forman; Joscho Stephan e Andreas Öberg, dal jazz manouche al pop coreano; una sezione sull'insegnamento in rete. Sei nuovi ascolti: Kreisberg, *Nice Work If You Can Get It*; Cow Bop, *San Antonio Rose*; Felder, *Bandits*; DICE, *Power of Soul* dal vivo al 55 Bar; Stern, *Trip*; Gould, *Change of Plans*.
+- Immagini dei nuovi ascolti: copertine e fotogrammi presi dalle anteprime dei video.
+
 15 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
