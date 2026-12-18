@@ -10,6 +10,12 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+18 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuovo capitolo: *La chitarra acquista una voce solista* (dai primi anni Venti alla metà degli anni Trenta). Il passaggio dal banjo alla chitarra nelle orchestre, con Johnny St. Cyr e Bud Scott; la registrazione elettrica del 1925; la Gibson L-5 e la *Nick Lucas Special*; Nick Lucas e *Picking the Guitar*; Eddie Lang, dai duetti con Joe Venuti all'orchestra di Paul Whiteman; Lonnie Johnson con Armstrong ed Ellington; i duetti di Johnson e Lang sotto lo pseudonimo Blind Willie Dunn; Carl Kress, Dick McDonough, Snoozer Quinn, Roy Smeck e George Van Eps fra studio, radio e cinema; Django Reinhardt al banjo-chitarra e Oscar Alemán con Les Loups. Nove ascolti guidati su YouTube, dal 1922 al 1934, e un glossario.
+- Immagini del capitolo: nove da Wikimedia Commons (Johnny St. Cyr, la Gibson L-5 di Maybelle Carter, Nick Lucas, Eddie Lang, una pubblicità OKeh del 1927, Lonnie Johnson, Carl Kress, gli strumenti di Snoozer Quinn, Roy Smeck in *His Pastimes*) e le etichette o le copertine degli ascolti, prese dalle anteprime dei video.
+
 16 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
