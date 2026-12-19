@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+19 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Revisione di *La chitarra acquista una voce solista*. Le accordature di Carl Kress descritte con più precisione, dalla chitarra tenore alla sei corde, sulle testimonianze di Frank Victor e George Van Eps; il duetto di Kress con Eddie Lang del 1932, *Pickin' My Way* e *Feeling My Way*, come precedente dei duetti con Dick McDonough; nuove fonti per Nick Lucas, George Van Eps e Django Reinhardt.
+
 18 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
