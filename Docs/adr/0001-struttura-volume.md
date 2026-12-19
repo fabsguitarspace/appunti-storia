@@ -90,10 +90,11 @@ Prima di pubblicare ogni capitolo, controllare che:
 
 8. il capitolo occupi almeno 12 pagine piene nel PDF.
 
-Questioni aperte: frequenza di revisione del capitolo 10; bibliografia di base per ogni capitolo.
+Questioni aperte: frequenza di revisione del capitolo 10; bibliografia di base per ogni capitolo (chiusa il 2026-12-20 dall'[ADR 0002](0002-chiusura-apparati.md): la bibliografia di base sta nella chiusura, con una sezione per capitolo).
 
 ## Collegamenti
 
 - Analisi collegata: [Struttura del volume sulla chitarra jazz](../analisi/001-struttura-volume-chitarra-jazz.md).
 - Regole sugli ascolti: ADR 0002 di Repertorio, *Nessuna melodia degli standard; ascolti tramite YouTube* (`../appunti-repertorio/Docs/adr/0002-nessuna-melodia-ascolti-youtube.md`).
+- Forma della chiusura e degli apparati: [ADR 0002](0002-chiusura-apparati.md).
 - Indice documentale: [Docs README](../README.md).
