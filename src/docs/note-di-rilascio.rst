@@ -13,6 +13,8 @@ Il volume è in costruzione.
 19 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Nuovo capitolo: *Tra banjo e chitarra: le premesse* (dagli ultimi anni dell'Ottocento al 1920). Le *string band* di New Orleans, Charlie Galloway e la fotografia della banda di Buddy Bolden; il Clef Club di James Reese Europe e il concerto alla Carnegie Hall del 1912; Vess Ossman e Fred Van Eps, il banjo del ragtime su disco; la moda della chitarra hawaiana dopo l'Esposizione di San Francisco del 1915, con Helen Louise e Frank Ferera; i limiti della registrazione acustica; corde di metallo, il brevetto di Orville Gibson e il banjo tenore; il movimento dei club di banjo, mandolino e chitarra e le musiciste; il primo disco di jazz e la Louisiana Five. Cinque ascolti guidati su YouTube, dal 1906 al 1919, e un glossario. Con questo capitolo sono scritti tutti e dieci i capitoli del volume.
+- Immagini del capitolo: dieci da Wikimedia Commons (la banda di Bolden, l'orchestra del Clef Club, Vernon e Irene Castle, Vess Ossman, il Kailimai Hawaiian Quintet, Frank Ferera, un mandolino di Orville Gibson, Vahdah Olcott-Bickford, una pubblicità Victor del 1917, la Louisiana Five) e le etichette Victor degli ascolti, prese dalle anteprime dei video.
 - Revisione di *La chitarra acquista una voce solista*. Le accordature di Carl Kress descritte con più precisione, dalla chitarra tenore alla sei corde, sulle testimonianze di Frank Victor e George Van Eps; il duetto di Kress con Eddie Lang del 1932, *Pickin' My Way* e *Feeling My Way*, come precedente dei duetti con Dick McDonough; nuove fonti per Nick Lucas, George Van Eps e Django Reinhardt.
 
 18 dicembre 2026

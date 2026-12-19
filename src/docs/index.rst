@@ -11,6 +11,7 @@ Appunti di Storia della Chitarra Jazz
 
   1-introduzione
   come-leggere
+  01-banjo-chitarra
   02-voce-solista
   03-swing-amplificazione
   04-bebop-dopoguerra
