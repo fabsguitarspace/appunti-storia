@@ -188,7 +188,7 @@ scambiano i ruoli: mentre uno suona la melodia, l'altro accompagna, poi
 si invertono. Il violino e la chitarra, due strumenti che nelle orchestre
 stanno di solito sullo sfondo, reggono da soli un intero disco. Otto anni
 prima del Quintette du Hot Club de France, il duo mostra che un gruppo di
-soli archi può suonare jazz. Venuti e Lang allargano poi il gruppo con
+soli strumenti a corda può suonare jazz. Venuti e Lang allargano poi il gruppo con
 altri musicisti, come Blue Four e come All Star Orchestra.
 
 Lang suona anche come accompagnatore in moltissime incisioni di altri.
@@ -297,13 +297,25 @@ chitarra.
 metà degli anni Venti, nell'orchestra di Ross Gorman, passa
 gradualmente alla chitarra. **Carl Kress**, nato a Newark nel 1907,
 comincia con il pianoforte e poi suona il banjo. Quando passa alla
-chitarra, conserva l'accordatura per quinte del banjo tenore e abbassa
-di un'ottava la corda più acuta: ottiene accordi più ampi e linee di
-basso più profonde. Tutti e due suonano in decine di orchestre, da
+chitarra, sperimenta accordature diverse da quella tradizionale. Sulla
+chitarra tenore modifica l'accordatura Do–Sol–Re–La abbassando il La
+e alzando il Do di un'ottava, secondo la testimonianza di Frank Victor:
+il Re diventa la corda più acuta. Sulla chitarra a sei corde adotta
+un'accordatura derivata dalle quinte, Si♭–Fa–Do–Sol–Re–La (dalla
+sesta alla prima corda), con il La abbassato di un'ottava rispetto
+alla successione regolare di quinte. Come ricorda George Van Eps,
+la disposizione delle voci gli permette di ottenere accordi ricchi,
+oltre a disporre di bassi più profondi. Tutti e due suonano in decine di orchestre, da
 Whiteman ai Dorsey Brothers, e accompagnano cantanti come le Boswell
 Sisters. [#kressmcdonough]_
 
-Dopo la morte di Lang, nel 1934, Kress e McDonough incidono per la
+Già nel 1932 Kress registra con Eddie Lang *Pickin' My Way* e
+*Feeling My Way*, pubblicati sulle due facciate del Brunswick 6254.
+Le parti delle due chitarre hanno un ruolo melodico e armonico più
+equilibrato rispetto ai duetti blues di Lang e Johnson: un precedente
+diretto dei successivi arrangiamenti per due chitarre. [#langkress]_
+
+Nel 1934, dopo la morte di Lang, Kress e McDonough incidono per la
 Brunswick due duetti per chitarre, *Danzon* e *Stage Fright*.
 [#danzon]_ In :ref:`Danzon <ascolto-danzon>` le due chitarre si
 alternano fra melodia e accompagnamento, con parti scritte e incastrate.
@@ -546,7 +558,7 @@ con Johnson, chiude il disco.
      :width: 200px
      :alt: Etichetta del disco OKeh 8623
 
-     Etichetta del 78 giri OKeh 8623, con la matrice 401175, mostrata nel video di The78Prof. Il collegamento porta a un altro trasferimento della stessa incisione, pubblicato da Atticus Jazz con l'organico.
+     Etichetta del 78 giri OKeh 8623, con la matrice 401175, mostrata nel `video di The78Prof <https://www.youtube.com/watch?v=BPJ5vNmVL3I>`__. Il collegamento porta a un altro trasferimento della stessa incisione, pubblicato da Atticus Jazz con l'organico.
 
   Cerca il momento in cui la chitarra di Johnson dialoga con la voce di
   Baby Cox. Intanto prova a seguire il banjo di Fred Guy, che continua a
@@ -625,7 +637,7 @@ Registrazione elettrica
 
 Accordatura per quinte
    Accordatura in cui ogni corda è una quinta sopra la precedente, come
-   nel violino e nel banjo tenore. Carl Kress la porta sulla chitarra.
+   nel violino e nel banjo tenore. Carl Kress ne adatta il principio alla chitarra con modifiche di ottava.
 
 *Crooner*
    Cantante che canta a voce bassa e vicino al microfono, uno stile reso
@@ -649,7 +661,7 @@ Fonti
 .. [#scott] Voce `Bud Scott <https://en.wikipedia.org/wiki/Bud_Scott>`__ di Wikipedia in inglese.
 .. [#elettrica] DAHR, `Columbia Corporate History: Electrical Recording and the Late 1920s <https://adp.library.ucsb.edu/index.php/resources/detail/114>`__.
 .. [#l5] Le fonti divergono sull'anno di presentazione della L-5 (1922 per il Metropolitan Museum of Art, 1923 per *Guitar Player*). Metropolitan Museum of Art, `Archtop Guitar, L-5 model, 1928 <https://blog.metmuseum.org/guitarheroes/archtop-guitar-l5-model-1928>`__ e `Archtop Guitars and Mandolins <https://www.metmuseum.org/en/essays/archtop-guitars-and-mandolins>`__; *Guitar Player*, `The History of the Gibson L-5 <https://www.guitarplayer.com/gear/gibson-l5>`__.
-.. [#lucas] Voce `Nick Lucas <https://en.wikipedia.org/wiki/Nick_Lucas>`__ di Wikipedia in inglese; *Vintage Guitar*, `Gibson Nick Lucas <https://vintageguitar.com/3285/gibson-nick-lucas>`__. Le fonti datano la *Nick Lucas Special* fra il 1926 e il 1928; qui si segue *Vintage Guitar*, che indica il 1928 per il primo modello in catalogo.
+.. [#lucas] `Intervista a Nick Lucas del 1980 <https://www.nicklucas.com/biography-interview1980.html>`__; voce `Nick Lucas <https://en.wikipedia.org/wiki/Nick_Lucas>`__ di Wikipedia in inglese; *Vintage Guitar*, `Gibson Nick Lucas <https://vintageguitar.com/3285/gibson-nick-lucas>`__. Le fonti datano la *Nick Lucas Special* fra il 1926 e il 1928; qui si segue *Vintage Guitar*, che indica il 1928 per il primo modello in catalogo.
 .. [#lucasdischi] La descrizione del video indica luglio 1922 e il disco Pathé Actuelle 020794, con Phil Boutelje al pianoforte; 45worlds data le due matrici (N69727 e N69732) a giugno 1922. Per i rifacimenti Brunswick del 20 ottobre 1923, la matrice `11673-11676 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000217905>`__ della DAHR.
 .. [#lang] Encyclopedia.com, `Lang, Eddie <https://encyclopedia.com/education/news-wires-white-papers-and-books/lang-eddie>`__, che riporta l'operazione alle tonsille; Wikipedia in inglese, `Eddie Lang <https://en.wikipedia.org/wiki/Eddie_Lang>`__, che considera incerta la causa della morte; *The Syncopated Times*, `Eddie Lang: Profiles in Jazz <https://syncopatedtimes.com/eddie-lang-profiles-in-jazz/>`__.
 .. [#singin] DAHR, matrice `W80393 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000207030>`__. Mosaic Records, nella discografia di `Bix Beiderbecke <https://www.mosaicrecords.com/the-great-jazz-artists/bix-beiderbecke/>`__, indica che in questo brano Lang sostituisce Quicksell e segnala che sulla matrice metallica compare la take C, mentre molte discografie, e la descrizione del video, riportano la take B. La Library of Congress racconta la storia del disco in `From the National Recording Registry: "Singin' the Blues" <https://blogs.loc.gov/now-see-hear/2022/02/from-the-national-recording-registry-singin-the-blues-1927/>`__.
@@ -658,12 +670,13 @@ Fonti
 .. [#hotter] DAHR, matrice `W82055 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000208714>`__, con l'organico completo; la descrizione del video di Tim Gracyk riporta disco, data e organico.
 .. [#mooche] DAHR, matrice `W401175 <https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000210002>`__ e disco `OKeh 8623 <https://adp.library.ucsb.edu/index.php/objects/refer/255110>`__. Alcune descrizioni di video indicano altri numeri di disco o di matrice; qui si segue la DAHR. L'organico, con Johnson e Guy, è nella descrizione del video di Atticus Jazz e nella scheda del 78 giri Parlophone R 1615 della `Fitt Collection <https://fittcollection.macewan.ca/node/6999>`__ della MacEwan University.
 .. [#duetti] DAHR, matrici `W401338 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000210179>`__ (*Two Tone Stomp*, 17 novembre 1928, OKeh 8637), con la nota sullo pseudonimo di Lang, e `W401865 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000210700>`__ (*Guitar Blues*, OKeh 8711). Il video ufficiale (canale Lonnie Johnson - Topic) viene dalla raccolta Columbia *Steppin' on the Blues*. Per la spiegazione dello pseudonimo, NPR, `Saluting Lonnie Johnson <https://www.npr.org/2008/03/28/89186801/saluting-lonnie-johnson-original-guitar-hero>`__.
-.. [#kressmcdonough] Voci `Dick McDonough <https://en.wikipedia.org/wiki/Dick_McDonough>`__ e `Carl Kress <https://en.wikipedia.org/wiki/Carl_Kress>`__ di Wikipedia in inglese; *The Syncopated Times*, `Three Great Jazz Guitarists: Carl Kress, Dick McDonough and George Barnes <https://syncopatedtimes.com/three-great-jazz-guitarists-carl-kress-dick-mcdonough-and-george-barnes/>`__. Wikipedia e *The Syncopated Times* danno a McDonough, alla morte, rispettivamente 34 e 33 anni.
+.. [#kressmcdonough] Voci `Dick McDonough <https://en.wikipedia.org/wiki/Dick_McDonough>`__ e `Carl Kress <https://en.wikipedia.org/wiki/Carl_Kress>`__ di Wikipedia in inglese; *The Syncopated Times*, `Three Great Jazz Guitarists: Carl Kress, Dick McDonough and George Barnes <https://syncopatedtimes.com/three-great-jazz-guitarists-carl-kress-dick-mcdonough-and-george-barnes/>`__. Per le accordature, Frank Victor, `The Metronome Profiles <https://www.venutilang.com/frank-victor/the-metronome-profiles>`__, e la `trascrizione dell’intervista di Ted Greene a George Van Eps <https://www.tedgreene.com/images/pdf/GeorgeVanEpsInterviewByTedGreene_TranscriptOfAudio.pdf>`__, p. 14. Wikipedia e *The Syncopated Times* danno a McDonough, alla morte, rispettivamente 34 e 33 anni.
+.. [#langkress] Bibliothèque nationale de France, `Picking my way ; Feeling my way <https://catalogue.bnf.fr/ark:/12148/cb38570471d>`__ (edizione Brunswick 500177, matrici 11134 e 11135); UCSB Library, `Digitized Test Pressings from the Michael Brooks Collection <https://www.library.ucsb.edu/digitized-test-pressings-michael-brooks-collection>`__; discografia `Carl Kress – Essentials <https://venuti-lang.squarespace.com/carl-kress/essentials>`__ (Brunswick 6254). Quest'ultima riporta il 17 febbraio per *Feeling My Way*, mentre BnF e UCSB indicano il 15 gennaio 1932 per entrambe le matrici.
 .. [#danzon] Matrice, disco e data nella descrizione del trasferimento di Hot Jazz 78rpms. Per *Stage Fright*, sull'altro lato dello stesso disco, il trasferimento dello stesso canale indica la take C del 2 aprile 1934, mentre altre fonti indicano il 31 gennaio 1934. *The Syncopated Times*, `Carl Kress and Dick McDonough <https://syncopatedtimes.com/carl-kress-and-dick-mcdonough>`__.
 .. [#quinn] Tulane University, `Late Guitarist Snoozer Quinn Celebrated at Louisiana State Museum <https://news.tulane.edu/pr/late-guitarist-snoozer-quinn-celebrated-louisiana-state-museum>`__; *The Syncopated Times*, `Restoring Edward 'Snoozer' Quinn to the Jazz Guitar Pantheon <https://syncopatedtimes.com/restoring-edward-snoozer-quinn-to-the-jazz-guitar-pantheon/>`__. Le fonti divergono sul luogo di nascita (McComb, nel Mississippi, o Bogalusa) e sui mesi trascorsi a New York.
 .. [#smeck] Silent Era, `His Pastimes (1926) <https://about.silentera.com/PSFL/data/H/HisPastimes1926.html>`__; voce `Roy Smeck <https://en.wikipedia.org/wiki/Roy_Smeck>`__ di Wikipedia in inglese.
-.. [#vaneps] Voce `George Van Eps <https://en.wikipedia.org/wiki/George_Van_Eps>`__ di Wikipedia in inglese.
-.. [#django] Voce `Django Reinhardt <https://en.wikipedia.org/wiki/Django_Reinhardt>`__ di Wikipedia in inglese, che riporta le prime incisioni con Vaissade per l'etichetta Ideal. Le fonti datano l'incendio al 26 ottobre o al 2 novembre 1928.
+.. [#vaneps] `Van Eps, George (Abel) <https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/van-eps-george-abel>`__, Encyclopedia.com; voce `George Van Eps <https://en.wikipedia.org/wiki/George_Van_Eps>`__ di Wikipedia in inglese.
+.. [#django] Bibliothèques de Paris, `dossier Django Reinhardt <https://bibliotheques.paris.fr/userfiles/Django2%281%29.pdf>`__; voce `Django Reinhardt <https://en.wikipedia.org/wiki/Django_Reinhardt>`__ di Wikipedia in inglese, che riporta le prime incisioni con Vaissade per l'etichetta Ideal. Le fonti datano l'incendio al 26 ottobre o al 2 novembre 1928.
 .. [#aleman] Tomás Mooney, `Oscar Alemán, swing guitarist <https://jazzjournal.co.uk/2022/04/28/jj-04-82-oscar-aleman-swing-guitarist-1/>`__, *Jazz Journal*; DAHR, matrice `BAVE-1588, Hawayanita <https://adp.library.ucsb.edu/index.php/matrix/refer/600005845>`__. Le fonti datano la nascita del duo al 1924 o al 1925.
 .. [#musiciste] Per la documentazione sulle strumentiste, il *Journal of Jazz Studies*, `Lil Hardin Armstrong's Secret Ambition <https://jjs.libraries.rutgers.edu/index.php/jjs/article/download/345/322?inline=1>`__. Per Memphis Minnie e le chitarriste afroamericane, NPR, `Celebrating The Black Women Guitarists Who Made Music History <https://www.npr.org/2021/02/07/965014045/celebrating-the-black-women-guitarists-who-made-music-history>`__.
 .. [#stringing] DAHR, matrice `W142697 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000032458>`__, che indica come pubblicate le take 8 e 11. Il trasferimento del 78 giri di Hot Jazz 78rpms riporta il 29 settembre 1926, data dell'altro lato del disco (*Black and Blue Bottom*). Il video ufficiale (canale Joe Venuti - Topic, Legacy Recordings) presenta la take 8.
