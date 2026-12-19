@@ -5,8 +5,9 @@ Tra banjo e chitarra: le premesse
 
 *Dagli ultimi anni dell'Ottocento al 1920*
 
-Quando il jazz arriva per la prima volta su disco, nel 1917, nessuno dei
-cinque musicisti in studio suona uno strumento a corde. Eppure nei
+Nel 1917, quando esce il disco comunemente considerato il primo del
+jazz, nessuno dei cinque musicisti della Original Dixieland Jass Band
+suona uno strumento a corde pizzicate. Eppure nei
 vent'anni precedenti banjo, mandolini e chitarre sono ovunque: nelle
 orchestre da ballo di New Orleans e di New York, nei club di dilettanti,
 nel vaudeville, nei salotti delle famiglie che comprano uno strumento
@@ -17,12 +18,34 @@ Questo capitolo racconta che cosa sappiamo degli strumenti a corde negli
 anni in cui il jazz prende forma, e soprattutto da dove lo sappiamo. Le
 registrazioni sono poche e quasi mai documentano i musicisti che ci
 interessano di più. Per New Orleans abbiamo soprattutto fotografie,
-testimonianze raccolte decenni dopo e qualche documento d'archivio. Il
-capitolo parte dalle *string band* di New Orleans, passa alle orchestre
-di New York, al banjo registrato del ragtime, alla moda della chitarra
-hawaiana e agli strumenti, e chiude con una riflessione su che cosa si
-può affermare e che cosa resta da documentare. Alla fine trovi cinque
-ascolti guidati e un piccolo glossario.
+testimonianze raccolte decenni dopo e qualche documento d'archivio.
+Il percorso non è lineare: a New Orleans la chitarra svolge una funzione
+ritmica prima che il banjo si imponga negli anni Dieci. Nello stesso
+periodo ha già un ruolo melodico nella musica hawaiana e accompagna il
+canto nel blues. Alla fine trovi cinque ascolti guidati e un glossario.
+
+Prima del jazz: due storie dello strumento
+------------------------------------------------
+
+Il banjo nasce nelle comunità africane ridotte in schiavitù e dei loro
+discendenti nei Caraibi e nel Nord America coloniale. Non è semplicemente
+uno strumento africano importato: nelle Americhe prendono forma strumenti
+con cassa ricavata da una zucca, membrana e corde di lunghezza diversa,
+che combinano tecniche costruttive di più tradizioni. Nell'Ottocento il
+banjo entra anche negli spettacoli dei *minstrel*, nei quali artisti
+bianchi si esibiscono in caricature razziste degli afroamericani, e
+successivamente nei salotti, nelle sale da concerto e nelle orchestre.
+[#originibanjo]_
+
+La chitarra, di origine europea, circola invece in ambienti diversi:
+musica domestica, teatro, canto popolare, tradizioni latinoamericane.
+Nel Sud degli Stati Uniti i musicisti afroamericani la impiegano anche
+nel blues, la cui presenza è attestata già alla fine dell'Ottocento,
+ben prima dei dischi che ne documenteranno il linguaggio. Il canto e lo
+strumento possono dialogare: la chitarra sostiene il ritmo, risponde
+alle frasi vocali e ne riprende le inflessioni. Il blues non è
+semplicemente un genere che precede il jazz: le due tradizioni si
+sviluppano in parte negli stessi luoghi e negli stessi anni. [#blues]_
 
 New Orleans: le *string band*
 -----------------------------
@@ -33,31 +56,32 @@ mandolino, contrabbasso. In città li chiamano *string band*. Suonano
 alle feste private, nei parchi, nelle sale da ballo, con un repertorio
 di valzer, mazurke, quadriglie e canzoni popolari.
 
-Intorno al 1895 il chitarrista **Charlie Galloway**, che è anche
+Fra la fine degli anni Ottanta e la metà degli anni Novanta dell'Ottocento,
+secondo ricostruzioni diverse, il chitarrista **Charlie Galloway**, che è anche
 barbiere, guida una di queste *string band* afroamericane. Le fonti
 raccontano che vi aggiunge alcuni ottoni e che nel gruppo entra un
 giovane cornettista, **Buddy Bolden**, che presto ne prende la guida.
-[#galloway]_ Nella banda di Bolden gli archi e la chitarra diventano la
-sezione ritmica, sotto cornetta, clarinetti e trombone. È un
-cambiamento che le storie del jazz considerano decisivo: la musica da
-ballo si avvicina al blues e il gruppo suona più forte, per le sale
-affollate del quartiere.
+[#galloway]_ Nella formazione di Bolden documentata dalla fotografia più nota,
+chitarra e contrabbasso affiancano cornetta, clarinetti e trombone.
+Le testimonianze descrivono un repertorio di musica da ballo nel quale
+i blues e l'improvvisazione acquistano spazio. La fotografia non
+permette, da sola, di ricostruire il volume o l'articolazione ritmica.
 
-Di Bolden non esiste nessuna registrazione. Esiste invece una
-fotografia, la sola conosciuta della sua banda. Di solito viene datata
+Di Bolden non è sopravvissuta alcuna registrazione conosciuta:
+esistono testimonianze di un possibile cilindro, mai ritrovato. Esiste invece una fotografia, la sola conosciuta della sua banda. Di solito viene datata
 al 1905; uno studio propone un intervallo fra il 1899 e il 1905, e
 un altro ne mette in dubbio l'autenticità, sostenendo che si tratti di
 un fotomontaggio. Seduto in primo piano c'è un chitarrista, indicato
 come Brock Mumford o Jefferson Mumford a seconda delle fonti. [#bolden]_
-È probabilmente la testimonianza più antica di una chitarra in un
-gruppo che le storie del jazz considerano parte delle origini. Ma è una
-testimonianza muta: sappiamo che la chitarra c'era, non come suonava.
+È una delle testimonianze iconografiche più antiche della presenza
+della chitarra in un gruppo associato alle origini del jazz. Ma è una
+testimonianza muta: non ci dice come venisse suonata.
 
 .. figure:: immagini/capitolo-01/bolden-band.jpg
    :width: 60%
    :alt: Fotografia di gruppo della banda di Buddy Bolden con un chitarrista seduto in primo piano
 
-   La banda di Buddy Bolden, in una fotografia datata fra il 1899 e il 1906, dalla collezione del trombonista Willie Cornish, pubblicata nel 1938 nel libro *Jazzmen*. Seduto a sinistra, con la chitarra, Brock (o Jefferson) Mumford. Autore sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Bolden_band.gif>`__.
+   La banda di Buddy Bolden, in una fotografia datata fra il 1899 e il 1906, dalla collezione del trombonista Willie Cornish, prestata per la riproduzione nel 1938 e pubblicata nel 1939 nel libro *Jazzmen*. Seduto in primo piano, con la chitarra, Brock (o Jefferson) Mumford. Autore sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Bolden_band.gif>`__.
 
 Molti chitarristi e banjoisti di New Orleans che inizieranno a
 registrare negli anni Venti, come Johnny St. Cyr e Bud Scott, cominciano
@@ -67,6 +91,34 @@ fonti principali per questo periodo. Hanno però i limiti della memoria:
 raccontano fatti di molti anni prima, e spesso li rileggono alla luce
 di ciò che il jazz è diventato nel frattempo.
 
+Dalla chitarra al banjo
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Una di queste testimonianze aiuta a capire perché nei primi dischi
+degli anni Venti troveremo spesso un banjo dove ci aspetteremmo una
+chitarra. In un'intervista del 27 agosto 1958, conservata alla Tulane
+University, **Johnny St. Cyr** ricorda di aver suonato la chitarra
+nell'orchestra di A. J. Piron e di aver costruito, su suggerimento
+del direttore, uno strumento con la cassa di un banjo e un manico a
+sei corde. Lo usa, secondo il suo ricordo, nel 1917 con Piron e dal
+1918 con Fate Marable sui battelli del Mississippi. [#stcyr]_
+
+Quello strumento è un banjo-chitarra: mantiene l'accordatura e le
+diteggiature della chitarra, ma la membrana del banjo rende l'attacco
+più incisivo. Un chitarrista può così cambiare timbro e proiezione
+senza imparare da capo la tastiera. È un caso documentato di
+adattamento alle richieste delle orchestre e del pubblico, non soltanto
+alle esigenze della registrazione: il lavoro di St. Cyr sui battelli
+precede le sue incisioni con King Oliver nel 1923.
+
+Lo stesso St. Cyr considera la chitarra, il contrabbasso e la batteria
+una buona combinazione ritmica per la musica da ballo. È una
+testimonianza raccolta molti anni dopo, non la prova che tutte le
+orchestre di New Orleans seguissero lo stesso percorso. Ma restituisce
+un passaggio spesso trascurato: prima del ritorno alla chitarra negli
+anni Venti e Trenta c'è, negli anni Dieci, un passaggio dalla chitarra
+al banjo.
+
 New York: il Clef Club e le orchestre da ballo
 ----------------------------------------------
 
@@ -75,17 +127,19 @@ fonda il **Clef Club**, un'associazione di musicisti afroamericani che
 funziona anche come agenzia di collocamento: chi vuole un'orchestra per
 un ballo o una festa la prenota lì. Il 2 maggio 1912 l'orchestra del
 Clef Club tiene un concerto alla Carnegie Hall, con un programma
-dedicato alla musica afroamericana. Sul palco suona un organico enorme,
-circa centoventicinque musicisti, che affianca agli strumenti
+dedicato a compositori afroamericani. Sul palco suona un organico enorme,
+fra un centinaio e centoventicinque musicisti, che affianca agli strumenti
 dell'orchestra tradizionale una grande sezione di mandolini, chitarre e
 banjo. [#clefclub]_ Un resoconto parla di una trentina di strumenti a
 pizzico, fra cui una rara chitarra-arpa.
 
-Questi strumenti non sono una stranezza. Per i musicisti afroamericani
-di New York sono gli strumenti del lavoro quotidiano: si trovano
-facilmente, costano meno di un pianoforte e si portano da una festa
-all'altra. Suonati insieme, mandolini e banjo producono una pulsazione
-fitta e brillante, adatta ai balli nuovi di quegli anni.
+Il concerto, a beneficio della Music School Settlement for Colored
+People, porta in una sala prestigiosa musicisti e compositori
+afroamericani in un'epoca di segregazione. Non si tratta ancora della
+tipica formazione jazz degli anni Venti: il programma comprende
+musiche di carattere diverso e l'orchestra unisce strumenti da
+concerto e da ballo. Mandolini, banjo e chitarre vi hanno
+un peso che non si ritroverà nelle successive big band jazz.
 
 .. figure:: immagini/capitolo-01/clef-club-1911.jpg
    :width: 80%
@@ -99,8 +153,7 @@ nome di Europe's Society Orchestra registra per la Victor fra il
 dicembre 1913 e il 1914. I registri della casa discografica descrivono
 l'organico: cinque banjo-mandolini, tre violini, clarinetto, cornetta,
 batteria e due pianoforti. [#europe]_ In :ref:`Down Home Rag
-<ascolto-down-home>` i banjo-mandolini fanno insieme da sezione ritmica
-e da sezione melodica, con un attacco che taglia il suono dell'insieme.
+<ascolto-down-home>` i banjo-mandolini contribuiscono alla trama ritmica e melodica, con un attacco che taglia il suono dell'insieme.
 È una delle prime incisioni di un'orchestra afroamericana da ballo, e
 una delle poche in cui si sente come suonavano gli strumenti a pizzico
 in questo contesto.
@@ -111,10 +164,9 @@ in questo contesto.
 
    I ballerini Vernon e Irene Castle, fra il 1910 e il 1918. Foto di Frances Benjamin Johnston, pubblico dominio, Library of Congress, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Vernon_and_Irene_Castle2.jpg>`__.
 
-Europe partirà per la guerra in Francia nel 1917 alla guida della banda
-militare del 369º reggimento di fanteria, gli *Harlem Hellfighters*,
-e morirà nel 1919. La sua orchestra del 1913 resta la testimonianza più
-chiara di un mondo musicale in cui gli strumenti a corde erano al centro
+Europe partirà per la Francia alla fine del 1917 con la banda
+militare del reggimento poi denominato 369º fanteria, gli *Harlem Hellfighters*,
+e morirà nel 1919. La sua orchestra del 1913 resta una testimonianza preziosa di un mondo musicale in cui gli strumenti a corde erano al centro
 dell'organico.
 
 Il banjo del ragtime su disco
@@ -152,8 +204,8 @@ proprio trio, con sassofono e pianoforte. Il 20 dicembre 1916 registra
 per la Victor *Teasing the Cat*, un brano veloce pubblicato nel marzo
 1917. [#vaneps]_ In :ref:`Teasing the Cat <ascolto-teasing>` il banjo
 corre sopra un accompagnamento di pianoforte che spinge sul tempo. Il
-ragtime si sta trasformando in musica per i nuovi balli e si avvicina
-a quello che l'anno successivo il pubblico conoscerà come jazz. Il figlio
+brano è un *one-step*: mostra come il repertorio sincopato del ragtime
+conviva con la musica per i nuovi balli. Non va però confuso con il jazz. Il figlio
 di Fred, George Van Eps, passerà dal banjo alla chitarra negli anni
 Venti; lo ritroveremo nel capitolo 2.
 
@@ -176,11 +228,21 @@ dischi hawaiani vendono più di qualsiasi altro genere del suo
 catalogo. [#hawaii]_ Gli spartiti, i metodi e le chitarre per
 principianti si vendono per corrispondenza.
 
+La circolazione di questa musica ha anche una dimensione politica e
+culturale. Dopo il rovesciamento della monarchia hawaiana nel 1893 e
+l'annessione agli Stati Uniti nel 1898, molti artisti lavorano nel
+vaudeville sul continente americano e in Europa. Lo Smithsonian
+documenta come alcune compagnie continuino a cantare in lingua
+hawaiana anche nei circuiti commerciali del continente. La popolarità
+della *steel guitar* non coincide quindi soltanto con una moda
+americana: è anche la storia di musicisti hawaiani che portano la
+propria tradizione fuori dalle isole.
+
 .. figure:: immagini/capitolo-01/kailimai-quintet-1915.jpg
    :width: 45%
    :alt: Cinque musicisti hawaiani con chitarre e ukulele all'Esposizione di San Francisco
 
-   Il Kailimai Hawaiian Quintet all'Esposizione Panama-Pacifico di San Francisco, nel 1915. Henry Kailimai è il compositore del medley inciso dai Ferera. Autore sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Kailimai_Hawaiian_Quintet_at_the_Panama%E2%80%93Pacific_International_Exposition.png>`__.
+   Il Kailimai Hawaiian Quintet all'Esposizione Panama-Pacifico di San Francisco, nel 1915. Henry Kailimai è il compositore del brano che dà il titolo al medley inciso dai Ferera, arrangiato da Sonny Cunha. Autore sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Kailimai_Hawaiian_Quintet_at_the_Panama%E2%80%93Pacific_International_Exposition.png>`__.
 
 Fra i musicisti più registrati c'è un duo: **Helen Louise e Frank
 Ferera**. Frank è hawaiano; Helen Louise Greenus, sua moglie, è
@@ -213,24 +275,26 @@ chitarra, bisogna immaginare come si registra un disco prima del 1925.
 I musicisti si stringono davanti a una grande tromba di metallo. Le
 vibrazioni dell'aria percorrono la tromba e muovono una membrana
 collegata a una puntina, che incide il solco sulla cera. Non ci sono
-microfoni né amplificatori: sul disco arriva solo il suono che ha
-abbastanza energia per muovere la membrana.
+microfoni né amplificatori: il sistema ha una risposta in frequenza
+limitata, che la Library of Congress stima approssimativamente fra
+100 e 2500 Hz, con differenze fra i vari apparati. [#acustica]_
 
 Il tecnico dispone i musicisti secondo il volume del loro strumento. Le
 voci e gli strumenti deboli stanno vicino alla tromba, gli ottoni più
 lontano. Il contrabbasso si registra male e viene spesso sostituito dal
-basso tuba; la grancassa può far saltare la puntina e viene limitata o
-tolta. Il banjo, con il suo attacco forte e breve, è uno degli strumenti
-che la tromba cattura meglio. Una chitarra acustica, invece, si perde
-appena accanto a un violino o a un clarinetto: nel trio di Ossman, la
-chitarra-arpa si intuisce più di quanto si senta.
+basso tuba; la grancassa è difficile da incidere e spesso viene limitata o
+sostituita con percussioni più adatte. Il banjo, con il suo attacco forte e breve, è uno degli strumenti
+che la tromba cattura meglio. Una chitarra acustica rischia invece di essere coperta dagli altri
+strumenti. Nel trio di Ossman, cerca soprattutto i bassi e prova a
+distinguerli dall'attacco del banjo.
 
 Questo significa che i dischi del periodo non sono una fotografia
 fedele di ciò che si suonava. Un gruppo che nella sala da ballo usava la
 chitarra poteva lasciarla a casa, o sostituirla con il banjo, quando
 entrava in studio. E le case discografiche sceglievano chi registrare
 secondo ciò che pensavano di vendere: le bande afroamericane
-di New Orleans arriveranno su disco solo negli anni Venti. Quando ascoltiamo questi dischi,
+di New Orleans sono ancora scarsamente rappresentate nei cataloghi
+di quegli anni. Quando ascoltiamo questi dischi,
 ascoltiamo anche i limiti della tecnica e del mercato che li hanno
 prodotti.
 
@@ -252,7 +316,7 @@ anni Venti.
   scrive che lo stesso principio si può applicare alla chitarra. Nel 1902
   un gruppo di imprenditori di Kalamazoo fonda la Gibson
   Mandolin-Guitar Manufacturing Company per costruire strumenti sul suo
-  modello. [#gibson]_ Da questa linea nascerà, nel 1922, la Gibson L-5,
+  modello. [#gibson]_ Da questa linea nascerà, fra il 1922 e il 1923, la Gibson L-5,
   di cui si parla nel capitolo 2.
 - **Il banjo a quattro corde.** Intorno al 1908 la ditta Vega mette in
   vendita uno dei primi banjo tenore, a quattro corde, da suonare con il
@@ -281,17 +345,19 @@ chitarra classica. [#bmg]_
    :width: 30%
    :alt: Ritratto di Vahdah Olcott-Bickford con la chitarra
 
-   Vahdah Olcott-Bickford in una fotografia pubblicata nel suo metodo per chitarra. `CC0 <https://creativecommons.org/publicdomain/zero/1.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Vahdah_Olcott-Bickford_en_el_seu_m%C3%A9tode.png>`__.
+   Vahdah Olcott-Bickford in una fotografia pubblicata nel suo metodo per chitarra. Fotografo non indicato, `CC0 <https://creativecommons.org/publicdomain/zero/1.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Vahdah_Olcott-Bickford_en_el_seu_m%C3%A9tode.png>`__.
 
 Il primo jazz su disco
 ----------------------
 
 Il 26 febbraio 1917 la Original Dixieland Jass Band, un gruppo di
 musicisti bianchi di New Orleans, registra a New York per la Victor
-*Livery Stable Blues* e *Dixieland Jass Band One-Step*. Il disco esce
-nella primavera dello stesso anno ed è il primo a portare la parola
-*jass* sull'etichetta. L'organico è di cornetta, trombone, clarinetto,
-pianoforte e batteria. [#odjb]_ Non c'è nessuno strumento a corde.
+*Livery Stable Blues* e *Dixieland Jass Band One-Step*. Il disco Victor 18255
+esce nella primavera dello stesso anno; il
+supplemento ufficiale Victor del maggio 1917 ne annuncia l'uscita.
+È comunemente considerato il primo disco jazz pubblicato, non
+l'inizio del jazz come pratica musicale. L'organico è di cornetta, trombone, clarinetto,
+pianoforte e batteria. [#odjb]_ Non c'è nessuno strumento a corde pizzicate.
 
 .. figure:: immagini/capitolo-01/odjb-pubblicita-1917.jpg
    :width: 40%
@@ -300,15 +366,34 @@ pianoforte e batteria. [#odjb]_ Non c'è nessuno strumento a corde.
    Pubblicità del primo disco della Original Dixieland Jass Band sul *New Orleans Item* dell'11 maggio 1917. Victor Talking Machine Company, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Original_Dixieland_Jass_Band_-_A_Brass_Band_Gone_Crazy_1917.jpg>`__.
 
 Nei due anni successivi altri gruppi di New Orleans e di New York
-registrano jazz, e in alcuni compare il banjo. La **Louisiana Five**,
-guidata dal batterista Anton Lada, incide dal 1918 per diverse etichette
+registrano jazz, e in alcuni compare il banjo: già nel 1917 il
+Frisco Jazz Band ne documenta l'uso in questa musica. [#originibanjo]_
+
+La **Louisiana Five**, guidata dal batterista Anton Lada, incide dal
+1918 per diverse etichette
 con il clarinettista Alcide Nunez, il trombonista Charlie Panelli, il
 pianista Joe Cawley e il banjoista Karl Berger. [#louisiana]_ In
-:ref:`Lead Me to It <ascolto-lead-me>` il banjo di Berger tiene il
-tempo sotto il clarinetto e il trombone, con accordi brevi su ogni
-movimento. È un compito che negli anni Venti passerà a molti banjoisti
+:ref:`Lead Me to It <ascolto-lead-me>` il banjo di Berger partecipa alla
+pulsazione ritmica sotto il clarinetto e il trombone. È un compito che negli anni Venti passerà a molti banjoisti
 delle jazz band, e poi, con il microfono e i nuovi strumenti, alla
 chitarra.
+
+Attraverso l'Atlantico
+----------------------------
+
+Nell'estate del 1919 arriva a Londra la **Southern Syncopated
+Orchestra** di Will Marion Cook, con Sidney Bechet fra i musicisti.
+L'organico include, oltre a fiati e pianoforte, violini, mandolini,
+banjo e chitarre; il repertorio comprende spiritual, musica da
+concerto e musica sincopata. Non sono note registrazioni dell'orchestra,
+ma la documentazione delle sue tournée mostra che gli strumenti a corda
+accompagnano la diffusione della musica afroamericana anche fuori
+dagli Stati Uniti. [#sso]_
+
+Il caso è vicino a quello del Clef Club: per un pubblico europeo
+il jazz delle origini non arriva soltanto attraverso i dischi o
+le piccole formazioni da ballo, ma anche attraverso orchestre più
+grandi e programmi musicali eterogenei.
 
 Le musiciste
 ------------
@@ -322,23 +407,23 @@ strumento: in quel mondo la chitarra non è considerata uno strumento
 maschile. [#bmg]_ Questa differenza dice qualcosa sulle condizioni del
 lavoro musicale: suonare nelle sale da ballo e nei locali notturni era
 un mestiere che le convenzioni dell'epoca rendevano difficile per una
-donna, mentre il club e la lezione privata erano spazi più accessibili.
+donna, mentre il club e l'insegnamento privato erano spazi più accessibili.
 
 Che cosa si può affermare
 -------------------------
 
 Le fonti di questo periodo permettono di affermare alcune cose con
-sicurezza. Banjo, mandolini e chitarre sono strumenti comuni nella
-musica da ballo afroamericana di New Orleans e di New York fra il 1890 e
-il 1920. Nelle *string band* di New Orleans la chitarra fa parte della
-sezione ritmica, e lo resta quando entrano gli ottoni. Il banjo è uno
-degli strumenti più registrati del periodo, perché la registrazione
-acustica ne cattura bene il suono. La chitarra hawaiana diffonde fra il
+sicurezza. Banjo, mandolini e chitarre sono documentati in diverse
+formazioni da ballo afroamericane di New Orleans e di New York.
+In alcune *string band* di New Orleans la chitarra rimane presente
+quando entrano gli ottoni; negli anni Dieci il banjo acquista spazio
+nelle orchestre. Il banjo compare spesso nei dischi del periodo, anche perché la
+registrazione acustica ne cattura bene il suono. La chitarra hawaiana diffonde fra il
 grande pubblico l'idea di una chitarra solista.
 
 Altre cose restano da documentare. Non sappiamo come suonassero i
-chitarristi delle *string band* e della banda di Bolden: nessuno di loro
-è stato registrato in quegli anni. Non sappiamo quanto la chitarra fosse
+chitarristi delle *string band* e della banda di Bolden: non disponiamo di incisioni
+che ne documentino il lavoro in quelle formazioni. Non sappiamo quanto la chitarra fosse
 diffusa nei gruppi che suonavano jazz prima del 1917, perché le
 testimonianze sono poche e tarde. E non sappiamo quanto la scelta del
 banjo nei primi dischi dipenda dal gusto dei musicisti e quanto dalle
@@ -349,11 +434,13 @@ divergenze compaiono nelle note.
 Ascolti guidati
 ---------------
 
-Gli ascolti seguono l'ordine di registrazione. Nessuno documenta una
-chitarra jazz: per questo periodo non ce ne sono. Fanno sentire invece
+Gli ascolti seguono l'ordine di registrazione. Nessuno dei cinque
+documenta una chitarra jazz: nelle fonti consultate non è stata individuata un'incisione che ne attesti
+con certezza l'impiego entro il 1920. Fanno sentire invece
 gli strumenti a corde nei contesti da cui il jazz prende forma: il trio
-di ragtime, l'orchestra da ballo afroamericana, il duo hawaiano, la prima
-jazz band con il banjo.
+di ragtime, l'orchestra da ballo afroamericana, il duo hawaiano, il trio
+di banjo, sassofono e pianoforte e una delle prime jazz band registrate
+con il banjo.
 
 - **Ossman-Dudley Trio** — *St. Louis Tickle* (Victor 4624, matrice
   B-3037, take 2), registrazione del 24 gennaio 1906, probabilmente a
@@ -368,11 +455,12 @@ jazz band con il banjo.
      :width: 200px
      :alt: Etichetta del disco Victor 16092
 
-     Etichetta della ristampa Victor 16092, con la stessa incisione, mostrata nel video di Dallape30. L'etichetta indica gli strumenti: «Banjo, Mandolin, Harp-Guitar».
+     Etichetta della ristampa Victor 16092-B, con la stessa incisione, Victor Talking Machine Company, riprodotta nel video di Dallape30. L'etichetta indica gli strumenti: «Banjo, Mandolin, Harp-Guitar».
 
-  Distingui i tre strumenti: il banjo con la melodia, il mandolino che la
-  segue, la chitarra-arpa con i bassi. Ascolta quanto si sente poco la
-  chitarra rispetto al banjo, davanti alla tromba di registrazione.
+  Prova a distinguere il banjo in primo piano e gli attacchi più acuti
+  del mandolino. Cerca il movimento dei bassi della chitarra-arpa: quanto
+  è riconoscibile rispetto agli altri due strumenti? Ricorda che il
+  bilanciamento del disco dipende anche dalla tromba di registrazione.
 
 - **Europe's Society Orchestra** — *Down Home Rag* (Victor 35359,
   matrice C-14247, take 2), registrazione del 29 dicembre 1913 a New
@@ -387,11 +475,12 @@ jazz band con il banjo.
      :width: 200px
      :alt: Etichetta del disco Victor 35359
 
-     Etichetta del disco Victor 35359, mostrata nel video di Tim Gracyk.
+     Etichetta del disco Victor 35359-B, Victor Talking Machine Company, riprodotta nel video di Tim Gracyk.
 
-  Cerca il suono dei banjo-mandolini, il tremolo fitto che si sente sotto
-  i violini e i fiati. Segui come la batteria e gli strumenti a pizzico
-  spingono insieme il tempo.
+  Cerca la trama degli strumenti a pizzico e prova a distinguerne gli
+  attacchi da quelli dei violini e dei fiati. Segui la pulsazione e
+  confrontala con quella del trio di Ossman: qui il suono deve emergere
+  in un organico molto più numeroso.
 
 - **Helen Louise e Frank Ferera** — *On the Beach at Waikiki Medley*
   (Victor 17880, matrice B-16633), registrazione dell'11 ottobre 1915 a
@@ -405,7 +494,7 @@ jazz band con il banjo.
      :width: 200px
      :alt: Etichetta del disco Victor 17880
 
-     Etichetta del disco Victor 17880, mostrata nel video di Tim Gracyk. L'etichetta indica «Hawaiian Guitars».
+     Etichetta del disco Victor 17880-A, Victor Talking Machine Company, riprodotta nel video di Tim Gracyk. L'etichetta indica «Hawaiian Guitars».
 
   Ascolta la chitarra che suona la melodia con la barra: come passa da
   una nota all'altra? Confronta le note tenute con quelle brevi del banjo
@@ -424,7 +513,7 @@ jazz band con il banjo.
      :width: 200px
      :alt: Etichetta del disco Victor 18226
 
-     Etichetta del disco Victor 18226, mostrata nel video di Dallape30.
+     Etichetta del disco Victor 18226-A, Victor Talking Machine Company, riprodotta nel video di Dallape30.
 
   Segui la velocità del banjo nei passaggi rapidi e il pianoforte che
   tiene il tempo. Confronta l'energia del brano con *St. Louis Tickle*,
@@ -446,14 +535,15 @@ jazz band con il banjo.
      La Louisiana Five in una foto promozionale del 1919, con Anton Lada alla batteria e Karl Berger al banjo. Fotografo non indicato, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Louisiana_Five_Jazz_Band_famous_publicity_photo.jpg>`__.
 
   Lascia sullo sfondo il clarinetto e cerca il banjo: suona accordi su
-  ogni movimento? Confronta il suo compito con quello del banjo di
-  *Dipper Mouth Blues*, il primo ascolto del capitolo 2.
+  ogni movimento? Confronta il suo compito con quello del banjo in
+  :ref:`Dipper Mouth Blues <ascolto-dipper>`, nel capitolo 2.
 
 Verso il capitolo successivo
 ----------------------------
 
-Nel 1920 il banjo è lo strumento a corde delle jazz band, e la chitarra
-vive soprattutto fuori dal jazz: nella musica hawaiana, nei club di
+Intorno al 1920 il banjo è lo strumento a corde pizzicate
+prevalente nelle jazz band registrate; la chitarra continua a vivere
+anche in altri contesti: nella musica hawaiana, nei club di
 dilettanti, nelle *string band*, nel blues dei cantanti del Sud che
 cominceranno a registrare pochi anni dopo. Il prossimo capitolo racconta
 come, nel giro di un decennio, la registrazione elettrica, nuovi
@@ -477,7 +567,12 @@ Banjo tenore
    nato per le orchestre da ballo intorno al 1908.
 
 Banjo-mandolino
-   Banjo con le corde doppie e l'accordatura del mandolino.
+   Strumento con la cassa a membrana del banjo e, normalmente, quattro
+   coppie di corde accordate come un mandolino.
+
+Banjo-chitarra
+   Strumento con cassa a membrana e accordatura della chitarra a sei
+   corde, che conserva le diteggiature della chitarra.
 
 Chitarra-arpa
    Chitarra con corde aggiuntive non tastate, che suonano a vuoto per
@@ -504,29 +599,32 @@ Fonti
 - Per New York, la Carnegie Hall, `When Jazz Arrived at Carnegie Hall <https://www.carnegiehall.org/Explore/Articles/2021/03/31/When-Jazz-Arrived-at-Carnegie-Hall>`__ e il `programma del concerto del 2 maggio 1912 <https://collections.carnegiehall.org/archive/Complete-program-of-Clef-Club-Orchestra--Concert-of-Negro-Music--May-2--1912-2RRM1TRL1ZRL.html>`__.
 - Per gli strumenti, il Metropolitan Museum of Art, `Archtop Guitars and Mandolins <https://www.metmuseum.org/en/essays/archtop-guitars-and-mandolins>`__.
 
+.. [#originibanjo] Smithsonian Institution, `Banjos <https://www.si.edu/spotlight/banjos-smithsonian>`__; `The Banjo on Record <https://adp-assets.library.ucsb.edu/Banjo_on_Record.pdf>`__, disponibile presso la UCSB Library, per la tradizione fingerstyle e il banjo nelle prime registrazioni di jazz.
+.. [#blues] Library of Congress, `Blues <https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/blues/>`__, sulle origini e sulle inflessioni vocali e strumentali.
+.. [#stcyr] Hogan Jazz Archive, Tulane University, `Johnny St. Cyr, intervista del 27 agosto 1958 <https://musicrising.tulane.edu/wp-content/uploads/sites/3/2018/07/J.-ST.CYR-8-27-1958.pdf>`__, trascrizione riassuntiva, p. 1; Duke University, progetto `Banjology: Banjo and Jazz <https://sites.duke.edu/banjology/banjo-and-jazz/>`__, per il passaggio dalla chitarra al banjo.
+.. [#acustica] Library of Congress, `Acoustical Recording <https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/>`__, e Don Rayno, `Whispering <https://loc.gov/static/programs/national-recording-preservation-board/documents/Whispering_Rayno.pdf>`__, per il caso delle orchestre da ballo del 1920 e le sostituzioni strumentali.
+.. [#sso] Catherine Parsonage, `A critical reassessment of the reception of early jazz in Britain <https://oro.open.ac.uk/19402/2/A4B150D8.pdf>`__, *Popular Music*, 2003, sezione sulla Southern Syncopated Orchestra.
 .. [#galloway] Library of Congress, `The Elusive Buddy Bolden <https://blogs.loc.gov/now-see-hear/2014/11/the-elusive-buddy-bolden/>`__, che descrive la *string band* come la tipica orchestra da ballo ridotta di New Orleans; Paul Merry, `King Bolden and the earliest known African-American guitarists <https://www.paulmerryblues.com/?p=194>`__. Le fonti datano la banda di Galloway al 1889 o intorno al 1895.
 .. [#bolden] Per la datazione e l'autenticità della fotografia, il *Journal of Jazz Studies*, `Buddy Bolden's Photo <https://jjs.libraries.rutgers.edu/index.php/jjs/article/download/227/186?inline=1>`__, che riporta anche la tesi del fotomontaggio di Gerhard Kubik; per le identificazioni, *64 Parishes*, `Buddy Bolden <https://64parishes.org/entry/buddy-bolden>`__, e la voce `Buddy Bolden <https://en.wikipedia.org/wiki/Buddy_Bolden>`__ di Wikipedia in inglese, che segue la biografia di Donald Marquis.
 .. [#clefclub] Carnegie Hall, `When Jazz Arrived at Carnegie Hall <https://www.carnegiehall.org/Explore/Articles/2021/03/31/When-Jazz-Arrived-at-Carnegie-Hall>`__; voce `Clef Club <https://en.wikipedia.org/wiki/Clef_Club>`__ di Wikipedia in inglese, che riporta il resoconto sulla trentina di strumenti a pizzico. Le fonti divergono sul numero dei musicisti (circa cento o centoventicinque).
-.. [#europe] DAHR, matrice `C-14247 <https://adp.library.ucsb.edu/index.php/matrix/refer/200014515>`__, con l'organico dai registri Victor; la descrizione del video di Tim Gracyk riporta disco, data e organico. Per il rapporto con i Castle, la Library of Congress, `They Start the Victrola and Go Dancing Around <https://blogs.loc.gov/now-see-hear/2022/06/they-start-the-victrola-and-go-dancing-around/>`__, e la voce `James Reese Europe <https://en.wikipedia.org/wiki/James_Reese_Europe>`__ di Wikipedia in inglese.
+.. [#europe] DAHR, matrice `C-14247 <https://adp.library.ucsb.edu/index.php/matrix/refer/200014515>`__, con l'organico dai registri Victor; `Ragtime on Record, 5ª edizione <https://adp-assets.library.ucsb.edu/RagtimeOnRecord-5th-edition.pdf>`__, p. 164, conferma la take 2; la descrizione del video di Tim Gracyk riporta disco, data e organico. Per il rapporto con i Castle, la Library of Congress, `They Start the Victrola and Go Dancing Around <https://blogs.loc.gov/now-see-hear/2022/06/they-start-the-victrola-and-go-dancing-around/>`__, e la voce `James Reese Europe <https://en.wikipedia.org/wiki/James_Reese_Europe>`__ di Wikipedia in inglese.
 .. [#ossman] Voce `Vess Ossman <https://en.wikipedia.org/wiki/Vess_Ossman>`__ di Wikipedia in inglese; Encyclopedia.com, `Ossman, Vess L. <https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/ossman-vess-l-actually-sylvester-louis>`__.
 .. [#vaneps] DAHR, disco `Victor 18226 <https://adp.library.ucsb.edu/index.php/objects/refer/13069>`__, con la matrice B-18860, la data e l'uscita nel marzo 1917; l'organico è nella descrizione del video di Dallape30. *The Syncopated Times*, `Fred and George Van Eps: Profiles in Jazz <https://syncopatedtimes.com/fred-and-george-van-eps-profiles-in-jazz/>`__.
-.. [#hawaii] Smithsonian Magazine, `How Hawaiian Steel Guitar Changed American Music <https://www.smithsonianmag.com/smithsonian-institution/how-hawaiian-steel-guitar-changed-american-music-180972028/>`__; Library of Congress, `School's Out <https://blogs.loc.gov/now-see-hear/2014/06/schools-out/>`__, per le vendite dei dischi hawaiani della Victor; New York Public Library, `Hawaiian Steel Guitar as Resistance Music <https://live-legacy-admin.nypl.org/blog/2020/08/12/hawaiian-steel-guitar-resistance-hidden-history>`__. Le fonti divergono sulla data dell'invenzione della tecnica (fine degli anni Ottanta dell'Ottocento o intorno al 1890) e sul suo inventore.
+.. [#hawaii] Smithsonian Magazine, `How Hawaiian Steel Guitar Changed American Music <https://www.smithsonianmag.com/smithsonian-institution/how-hawaiian-steel-guitar-changed-american-music-180972028/>`__; Library of Congress, `School's Out <https://blogs.loc.gov/now-see-hear/2014/06/schools-out/>`__, per le vendite dei dischi hawaiani della Victor; New York Public Library, `Hawaiian Steel Guitar as Resistance Music <https://live-legacy-admin.nypl.org/blog/2020/08/12/hawaiian-steel-guitar-resistance-hidden-history>`__. Smithsonian Folkways, `guida sulla steel guitar hawaiana <https://folkways-media.si.edu/docs/folkways/lessons/SFLN077_teacher_guide.pdf>`__, per il contesto delle tournée e la lingua hawaiana. Le fonti divergono sulla data dell'invenzione della tecnica (fine degli anni Ottanta dell'Ottocento o intorno al 1890) e sul suo inventore.
 .. [#ferera] DAHR, matrice `B-16633 <https://adp.library.ucsb.edu/index.php/matrix/refer/700001631>`__, con data, disco (uscito nel novembre 1915) e arrangiamento di Sonny Cunha; voce `Frank Ferera <https://en.wikipedia.org/wiki/Frank_Ferera>`__ di Wikipedia in inglese; Northwest Music Archives, `Helen Louise Ferera <https://nwmusicarchives.com/artist/ferrera-helen-louise/>`__. Le fonti divergono sulla data del matrimonio dei Ferera.
 .. [#gibson] Il `brevetto US 598,245 <https://patents.google.com/patent/US598245>`__ del 1° febbraio 1898; Metropolitan Museum of Art, `Archtop Guitars and Mandolins <https://www.metmuseum.org/en/essays/archtop-guitars-and-mandolins>`__; voce `Orville Gibson <https://en.wikipedia.org/wiki/Orville_Gibson>`__ di Wikipedia in inglese. Le fonti divergono sul rapporto di Gibson con la società: vendita del brevetto e del nome o compensi come consulente.
 .. [#tenore] Deering Banjos, `Understanding Tenor Banjos <https://www.deeringbanjos.com/en-ca/pages/understanding-tenor-banjos>`__; Banjo Hangout, `articolo sulla storia del banjo tenore <https://www.banjohangout.org/article/7>`__. La data del primo banjo tenore Vega viene da fonti secondarie ed è approssimativa.
 .. [#bmg] Voce `BMG movement <https://en.wikipedia.org/wiki/BMG_movement>`__ di Wikipedia in inglese; Jeffrey J. Noonan, *The Guitar in America: Victorian Era to Jazz Age*, University Press of Mississippi, recensito su `Project MUSE <https://muse.jhu.edu/article/419665>`__.
-.. [#odjb] Smithsonian Magazine, `The First Jazz Record Introduced Millions to Jass <https://www.smithsonianmag.com/arts-culture/first-jazz-record-introduced-millions-records-jass-180961427/>`__; National Geographic Education, `First Jazz Record Released <https://education.nationalgeographic.org/resource/first-jazz-record-released>`__. Le fonti datano l'uscita del disco Victor 18255 a marzo o a maggio 1917.
-.. [#louisiana] Per l'organico, la DAHR, matrice `OKeh 649 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000199016>`__ (*Laughing Blues*, aprile 1919 circa), e la descrizione del video di Tim Gracyk; per disco, matrice e data di *Lead Me to It*, *The Syncopated Times*, `Louisiana Five <https://syncopatedtimes.com/louisiana-five>`__, e la scheda di `45worlds <https://mail.45worlds.com/78rpm/record/nc515706us>`__. Le due fonti riportano take diverse (4367-1 e 4367-3) sullo stesso disco; la DAHR non ha una scheda di questa matrice.
+.. [#odjb] Smithsonian Magazine, `The First Jazz Record Introduced Millions to Jass <https://www.smithsonianmag.com/arts-culture/first-jazz-record-introduced-millions-records-jass-180961427/>`__; National Geographic Education, `First Jazz Record Released <https://education.nationalgeographic.org/resource/first-jazz-record-released>`__. Library of Congress, `The First Jazz Recording: One Hundred Years Later <https://blogs.loc.gov/now-see-hear/2017/03/the-first-jazz-recording-one-hundred-years-later/>`__, che distingue la seduta dall'annuncio ufficiale nel supplemento Victor di maggio. Le fonti datano l'uscita del disco Victor 18255 a marzo o a maggio 1917.
+.. [#louisiana] Per l'organico, la DAHR, matrice `OKeh 649 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000199016>`__ (*Laughing Blues*, aprile 1919 circa), e la descrizione del video di Tim Gracyk; per disco, matrice e data di *Lead Me to It*, *The Syncopated Times*, `Louisiana Five <https://syncopatedtimes.com/louisiana-five>`__, e la scheda di `45worlds <https://mail.45worlds.com/78rpm/record/nc515706us>`__. La DAHR non ha una scheda di questa matrice; Brian Rust, `Jazz and Ragtime Records (1897–1942), 6ª edizione <https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf>`__, p. 1058, e Allan Sutton, `Emerson Records: The Complete Discography <https://mainspringpress.org/wp-content/uploads/2026/05/EMERSON_ed2-v3.pdf>`__, p. 46, confermano le tre take 4367-1, -2 e -3; Sutton indica dicembre 1919 per la pubblicazione. Non è identificata la take del trasferimento collegato.
 .. [#stlouis] DAHR, matrice `B-3037 <https://adp.library.ucsb.edu/index.php/matrix/refer/200004544>`__, che indica Filadelfia come luogo non confermato e attribuisce il brano a Theron C. Bennett, firmato sul disco con lo pseudonimo «Barney and Seymore». La DAHR elenca George N. Dudley alla chitarra-arpa; Audley Dudley al mandolino è indicato dalla scheda di `45worlds <https://mail.45worlds.com/78rpm/record/4624>`__ e dalle altre incisioni del trio nella DAHR. La data è anche nella descrizione del video di Dallape30.
 
 .. note::
 
-   Come prevede l'ADR, questo capitolo si basa soprattutto sulle fonti
-   scritte e iconografiche, perché le registrazioni di chitarra legate
-   alle origini del jazz mancano. Gli ascolti documentano gli strumenti a
+   Il capitolo si basa soprattutto sulle fonti scritte e iconografiche:
+   le registrazioni delle prime formazioni con la chitarra a New
+   Orleans sono assenti o non identificate. Gli ascolti documentano gli strumenti a
    corde nei contesti vicini al jazz. Restano fuori, o compaiono solo di
-   passaggio, la chitarra blues dei cantanti del Sud, che comincia a
-   essere registrata negli anni Venti, le orchestre di mandolini e
-   chitarre fuori dagli Stati Uniti, la musica dei Caraibi e
+   passaggio, la storia della chitarra blues solista, le tradizioni a plettro europee, la musica dei Caraibi e
    dell'America Latina, e le altre incisioni di James Reese Europe con
    la banda del 369º reggimento.
