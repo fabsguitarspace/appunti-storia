@@ -10,6 +10,11 @@ Qui trovi che cosa è stato aggiunto o cambiato in ogni versione degli Appunti d
 
 Il volume è in costruzione.
 
+20 dicembre 2026
+~~~~~~~~~~~~~~~~
+
+- Nuova pagina: :doc:`glossario`, il primo apparato della chiusura del volume. Riunisce in ordine alfabetico le parole spiegate alla fine dei dieci capitoli, 91 termini dal banjo tenore allo *streaming*, ciascuno con una definizione generale e il rimando al capitolo che lo usa. I capitoli restano invariati.
+
 19 dicembre 2026
 ~~~~~~~~~~~~~~~~
 

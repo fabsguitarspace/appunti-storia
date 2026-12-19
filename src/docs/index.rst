@@ -21,6 +21,7 @@ Appunti di Storia della Chitarra Jazz
   08-post-bop-acustica
   09-nuove-generazioni
   10-scena-attuale
+  glossario
   note-di-rilascio
 
 .. rst-class:: ultimo-aggiornamento
