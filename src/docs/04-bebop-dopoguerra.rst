@@ -419,6 +419,7 @@ L'Europa e l'ultimo Django
 
 .. index::
    single: Fol, Hubert
+   single: Grappelli, Stéphane
    single: Reinhardt, Django
 
 Nel 1946 Django Reinhardt va negli Stati Uniti per una tournée con
@@ -461,11 +462,19 @@ autodidatta che aveva imparato suonando. Esordisce come
 contrabbassista, in complessi di jazz e nelle orchestre di musica
 leggera, fra cui quella di Gorni Kramer; dalla fine degli anni
 Cinquanta, secondo la Treccani, si dedica soltanto alla
-chitarra. [#cerri]_ Le discografie lo trovano però ancora al
-contrabbasso accanto ai musicisti americani di passaggio in Italia:
-fra settembre e ottobre 1959, a Milano, nel gruppo con cui Chet Baker
-incide agli studi Gurtler, e nel 1964, a Roma, in un quintetto di
-Baker in cui la chitarra è quella di René Thomas. [#cerribaker]_ Una
+chitarra. [#cerri]_ Fra la fine del 1948 e l'inizio del 1949, quando
+Django Reinhardt e Stéphane Grappelli sono ingaggiati all'Astoria, un
+locale notturno di Milano, Cerri suona nel loro gruppo. L'ingaggio
+doveva durare due mesi, ma secondo Cerri finì dopo quindici giorni,
+perché il locale voleva «canzoni dolci». [#cerridjango]_ Più tardi,
+accanto ai musicisti americani di passaggio in Italia, lo si trova
+ancora al contrabbasso. Nel novembre 1958, dopo le serate contestate
+al Teatro Smeraldo, accompagna Billie Holiday al Teatro Gerolamo di
+Milano, con il pianista Mal Waldron e il batterista Gene
+Victory. [#cerriholiday]_ Fra settembre e ottobre 1959, a Milano, suona
+nel gruppo con cui Chet Baker incide agli studi Gurtler, e nel 1964, a
+Roma, in un quintetto di Baker in cui la chitarra è quella di René
+Thomas. [#cerribaker]_ Una
 lunga attività didattica lo porta a collaborare anche con la RAI, e
 Cerri sarà tra i fondatori della Scuola Civica di Jazz di Milano.
 Muore a Milano il 18 ottobre 2021. [#cerri]_
@@ -753,6 +762,8 @@ Fonti
 .. [#django] Personale e data nel catalogo della `Bibliothèque nationale de France <https://catalogue.bnf.fr/ark:/12148/cb37878981d>`__ e nella raccolta `The Last Studio Sessions 1951–1953 <https://freshsoundrecords.com/django-reinhardt-albums/6056-the-last-studio-sessions-1951-1953.html>`__ di Fresh Sound Records. Per il numero del Decca e la matrice, vedi la `scheda di Anouman <https://manouke.com/grilles/songs/anouman>`__. Per la tournée con Ellington, il dossier della Cité de la musique `Django Reinhardt, Paris swing <https://drop.philharmoniedeparis.fr/CMDE/CMDE000002800/pdf/Itinerance-Exposition-django-Reinhardt-anglais.pdf>`__.
 .. [#thomas] Jazz Journal, `Remembering René Thomas <https://jazzjournal.co.uk/2020/10/04/rene-thomas-remembering-rene-thomas/>`__.
 .. [#cerri] Treccani, Enciclopedia on line, `Cèrri, Franco <https://www.treccani.it/enciclopedia/franco-cerri/>`__, per l'esordio al contrabbasso, le orchestre di Zeme e Kramer, il passaggio alla chitarra e l'attività didattica; Ministero della cultura, `comunicato del 18 ottobre 2021 <https://cultura.gov.it/comunicato/21460>`__, per la definizione di autodidatta, la Scuola Civica di Jazz di Milano e la data della morte.
+.. [#cerridjango] Franco Cerri in Antonio Lodetti, `«Il segreto del mio jazz? Suono piano e non disturbo» <https://www.ilgiornale.it/news/spettacoli/segreto-mio-jazz-suono-piano-e-non-disturbo-lintervista-963849.html>`__, *il Giornale*, 2 novembre 2013, per l'Astoria, Grappelli, i due mesi previsti e i quindici giorni. Fabio Lossani, *Django Reinhardt in Italy*, conosciuto attraverso Musicoff, `Franco Cerri, il chitarrista italiano che suonò con Django Reinhardt e Billie Holiday <https://www.musicoff.com/strumenti/chitarra-artisti/franco-cerri-il-chitarrista-italiano-che-suono-con-django-reinhardt-e-billie-holiday/>`__, data l'inizio alla fine di dicembre del 1948 e parla di dodici giorni; un `estratto discusso sul forum di DjangoBooks <https://www.djangobooks.com/forum/discussion/13681/excerpt-from-django-reinhardt-in-italy>`__ elenca Cerri fra i chitarristi del quintetto. La voce `Franco Cerri <https://it.wikipedia.org/wiki/Uomo_in_ammollo>`__ di Wikipedia in italiano colloca l'ingaggio nel 1949.
+.. [#cerriholiday] Franco Cerri nell'intervista del *Giornale* citata sopra, per le serate allo Smeraldo e quelle successive al Gerolamo, «in cui io suonai il contrabbasso». Saint Louis College of Music, archivio del jazz, `Franco Cerri <https://saintlouis.eu/archivio_del_jazz/franco-cerri/>`__, per il novembre 1958, il Teatro Gerolamo, Mal Waldron e Gene Victory.
 .. [#cerribaker] Jazz Discography Project, `discografia di Chet Baker <https://www.jazzdisco.org/chet-baker/discography/>`__: sedute del 25 e 26 settembre e del 6 ottobre 1959 agli studi Gurtler di Milano, dove Cerri compare come «Franco Serri», e quintetto di Roma del 1964 con René Thomas alla chitarra. Le due sedute, con Cerri al contrabbasso, non concordano con la data che la Treccani dà per il passaggio alla sola chitarra.
 .. [#lp] Library of Congress, `Inside the Archival Box: The First Long-Playing Disc <https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/>`__. Per *Jazz at NBC*, la voce `Moonlight in Vermont (album) <https://en.wikipedia.org/wiki/Moonlight_in_Vermont_(album)>`__ di Wikipedia.
 

@@ -150,6 +150,9 @@ Prima del 1900
 - **1948** — A giugno Columbia presenta l'LP a 33 giri e un terzo; Les Paul
   sovrappone più parti di chitarra in *Lover*
   (:doc:`capitolo 4 <04-bebop-dopoguerra>`).
+- **1948–1949** — Fra la fine del 1948 e l'inizio del 1949 Franco Cerri
+  suona con Django Reinhardt e Stéphane Grappelli all'Astoria di Milano
+  (:doc:`capitolo 4 <04-bebop-dopoguerra>`).
 - **1949** — Gibson presenta la ES-175 e la ES-5
   (:doc:`capitolo 4 <04-bebop-dopoguerra>`).
 - **1949** — Il quintetto di George Shearing, con Chuck Wayne alla chitarra,
@@ -177,6 +180,9 @@ Prima del 1900
   Seth Lover (:doc:`capitolo 5 <05-modernita-plurali>`).
 - **1958** — Il 10 luglio João Gilberto incide a Rio de Janeiro *Chega de
   Saudade* (:doc:`capitolo 5 <05-modernita-plurali>`).
+- **1958** — A novembre Franco Cerri accompagna al contrabbasso Billie
+  Holiday al Teatro Gerolamo di Milano
+  (:doc:`capitolo 4 <04-bebop-dopoguerra>`).
 - **1959** — A luglio Rudy Van Gelder apre il suo studio di Englewood
   Cliffs (:doc:`capitolo 5 <05-modernita-plurali>`).
 - **1959** — Fra settembre e ottobre, a Milano, Franco Cerri suona il
