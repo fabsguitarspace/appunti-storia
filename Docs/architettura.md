@@ -19,6 +19,7 @@ src/docs/
   come-leggere.rst        Apertura (ADR 0001)
   NN-titolo.rst           capitoli 1–10 dell'ADR 0001, numero a due cifre, da 01-banjo-chitarra.rst a 10-scena-attuale.rst
   linea-del-tempo.rst     apparato dell'ADR 0002: elenco per decennio, voci «anno — evento (capitolo)» ricavate solo dai capitoli
+  guida-ascolto.rst       apparato dell'ADR 0002: 30 ascolti in ordine di registrazione, con :ref: agli ascolti dei capitoli
   glossario.rst           apparato dell'ADR 0002: lista di definizioni in ordine alfabetico fissato a mano (non la direttiva glossary)
   note-di-rilascio.rst
   immagini/capitolo-NN/    immagini dei capitoli, ridotte a 800 px o meno (ADR 0001: autore e fonte in didascalia)

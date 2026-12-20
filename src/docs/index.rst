@@ -22,6 +22,7 @@ Appunti di Storia della Chitarra Jazz
   09-nuove-generazioni
   10-scena-attuale
   linea-del-tempo
+  guida-ascolto
   glossario
   note-di-rilascio
 
