@@ -21,6 +21,7 @@ src/docs/
   linea-del-tempo.rst     apparato dell'ADR 0002: elenco per decennio, voci «anno — evento (capitolo)» ricavate solo dai capitoli
   guida-ascolto.rst       apparato dell'ADR 0002: 30 ascolti in ordine di registrazione, con :ref: agli ascolti dei capitoli
   glossario.rst           apparato dell'ADR 0002: lista di definizioni in ordine alfabetico fissato a mano (non la direttiva glossary)
+  bibliografia.rst        apparato dell'ADR 0002: opere di riferimento, discografie e archivi, fonti principali per capitolo; solo fonti già citate nei capitoli
   note-di-rilascio.rst
   immagini/capitolo-NN/    immagini dei capitoli, ridotte a 800 px o meno (ADR 0001: autore e fonte in didascalia)
   _static/                logo.png, logo_128.png, logo_256.png (comuni), custom.css, menu-laterale.js,

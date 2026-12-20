@@ -24,6 +24,7 @@ Appunti di Storia della Chitarra Jazz
   linea-del-tempo
   guida-ascolto
   glossario
+  bibliografia
   genindex
   note-di-rilascio
 
