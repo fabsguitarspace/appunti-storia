@@ -452,6 +452,24 @@ statunitensi, prima di tornare in Europa. [#thomas]_ Il suo percorso
 mostra come, già negli anni Cinquanta, il linguaggio chitarristico del
 bebop circoli in entrambe le direzioni dell'Atlantico.
 
+.. index::
+   single: Cerri, Franco
+
+Anche in Italia il jazz del dopoguerra cresce accanto alla musica
+leggera. Il milanese **Franco Cerri**, nato nel 1926, si definiva un
+autodidatta che aveva imparato suonando. Esordisce come
+contrabbassista, in complessi di jazz e nelle orchestre di musica
+leggera, fra cui quella di Gorni Kramer; dalla fine degli anni
+Cinquanta, secondo la Treccani, si dedica soltanto alla
+chitarra. [#cerri]_ Le discografie lo trovano però ancora al
+contrabbasso accanto ai musicisti americani di passaggio in Italia:
+fra settembre e ottobre 1959, a Milano, nel gruppo con cui Chet Baker
+incide agli studi Gurtler, e nel 1964, a Roma, in un quintetto di
+Baker in cui la chitarra è quella di René Thomas. [#cerribaker]_ Una
+lunga attività didattica lo porta a collaborare anche con la RAI, e
+Cerri sarà tra i fondatori della Scuola Civica di Jazz di Milano.
+Muore a Milano il 18 ottobre 2021. [#cerri]_
+
 Dal 78 giri al disco a lunga durata
 -----------------------------------
 
@@ -734,6 +752,8 @@ Fonti
 .. [#smith] DownBeat, `Guitarist Johnny Smith Dies at 90 <https://downbeat.com/news/detail/guitarist-johnny-smith-dies-at-90>`__; All About Jazz, `Moonlight in Vermont <https://www.allaboutjazz.com/moonlight-in-vermont-johnny-smith-roulette-jazz-review-by-chris-may>`__. Il numero del 78 giri è nella scheda della `matrice Roost 1108 <https://adp.library.ucsb.edu/index.php/matrix/refer/2000727754>`__ della Discography of American Historical Recordings, che indica la data come approssimativa; altre fonti indicano l'11 marzo 1952.
 .. [#django] Personale e data nel catalogo della `Bibliothèque nationale de France <https://catalogue.bnf.fr/ark:/12148/cb37878981d>`__ e nella raccolta `The Last Studio Sessions 1951–1953 <https://freshsoundrecords.com/django-reinhardt-albums/6056-the-last-studio-sessions-1951-1953.html>`__ di Fresh Sound Records. Per il numero del Decca e la matrice, vedi la `scheda di Anouman <https://manouke.com/grilles/songs/anouman>`__. Per la tournée con Ellington, il dossier della Cité de la musique `Django Reinhardt, Paris swing <https://drop.philharmoniedeparis.fr/CMDE/CMDE000002800/pdf/Itinerance-Exposition-django-Reinhardt-anglais.pdf>`__.
 .. [#thomas] Jazz Journal, `Remembering René Thomas <https://jazzjournal.co.uk/2020/10/04/rene-thomas-remembering-rene-thomas/>`__.
+.. [#cerri] Treccani, Enciclopedia on line, `Cèrri, Franco <https://www.treccani.it/enciclopedia/franco-cerri/>`__, per l'esordio al contrabbasso, le orchestre di Zeme e Kramer, il passaggio alla chitarra e l'attività didattica; Ministero della cultura, `comunicato del 18 ottobre 2021 <https://cultura.gov.it/comunicato/21460>`__, per la definizione di autodidatta, la Scuola Civica di Jazz di Milano e la data della morte.
+.. [#cerribaker] Jazz Discography Project, `discografia di Chet Baker <https://www.jazzdisco.org/chet-baker/discography/>`__: sedute del 25 e 26 settembre e del 6 ottobre 1959 agli studi Gurtler di Milano, dove Cerri compare come «Franco Serri», e quintetto di Roma del 1964 con René Thomas alla chitarra. Le due sedute, con Cerri al contrabbasso, non concordano con la data che la Treccani dà per il passaggio alla sola chitarra.
 .. [#lp] Library of Congress, `Inside the Archival Box: The First Long-Playing Disc <https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/>`__. Per *Jazz at NBC*, la voce `Moonlight in Vermont (album) <https://en.wikipedia.org/wiki/Moonlight_in_Vermont_(album)>`__ di Wikipedia.
 
 .. note::
@@ -745,5 +765,5 @@ Fonti
    a incidere negli anni Cinquanta, sono nel capitolo successivo.
    Per ragioni di spazio restano fuori molti chitarristi attivi in
    questi anni, come Bill DeArango. Per l'Europa il racconto segue
-   Parigi e il percorso di René Thomas, due esempi della circolazione
-   del bebop attraverso l'Atlantico.
+   Parigi, il percorso di René Thomas e, in Italia, quello di Franco
+   Cerri, esempi della circolazione del bebop attraverso l'Atlantico.

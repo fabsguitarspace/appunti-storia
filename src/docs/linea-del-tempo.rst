@@ -179,6 +179,9 @@ Prima del 1900
   Saudade* (:doc:`capitolo 5 <05-modernita-plurali>`).
 - **1959** — A luglio Rudy Van Gelder apre il suo studio di Englewood
   Cliffs (:doc:`capitolo 5 <05-modernita-plurali>`).
+- **1959** — Fra settembre e ottobre, a Milano, Franco Cerri suona il
+  contrabbasso nei dischi che Chet Baker incide agli studi Gurtler
+  (:doc:`capitolo 4 <04-bebop-dopoguerra>`).
 - **1959** — Il 5 e 6 ottobre Wes Montgomery registra il suo primo disco
   per la Riverside, in trio con l'organo di Melvin Rhyne
   (:doc:`capitolo 5 <05-modernita-plurali>`).
