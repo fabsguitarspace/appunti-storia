@@ -13,6 +13,7 @@ Il volume è in costruzione.
 20 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Nuova pagina: :doc:`linea-del-tempo`. Le date dei dieci capitoli in un unico elenco, decennio per decennio, dalle prime incisioni di banjo di Vess Ossman nel 1893 alla scena del 2026: incisioni, strumenti, etichette, locali, scuole e rete, ciascuno con il rimando al capitolo che lo racconta. Dove le fonti non concordano su una data, la voce lo dice.
 - Nuova pagina: :doc:`glossario`, il primo apparato della chiusura del volume. Riunisce in ordine alfabetico le parole spiegate alla fine dei dieci capitoli, 91 termini dal banjo tenore allo *streaming*, ciascuno con una definizione generale e il rimando al capitolo che lo usa. I capitoli restano invariati.
 
 19 dicembre 2026
