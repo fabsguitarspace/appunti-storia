@@ -5,6 +5,9 @@ Post-bop, acustica e tradizioni rinnovate
 
 *Dalla fine degli anni Sessanta alla fine degli anni Novanta*
 
+.. index::
+   single: Hall, Jim
+
 Negli stessi anni in cui la chitarra entrava nei gruppi di
 :ref:`jazz-rock e funk <capitolo-elettricita>` e si trasformava
 nell':ref:`improvvisazione libera <capitolo-fuori-dalle-forme>`,
@@ -15,6 +18,9 @@ si passano il sostegno ritmico e armonico. Joe Pass, da solo, fa
 sentire la forma alternando una linea, un basso e pochi accordi.
 Ralph Towner, pure da solo in studio, può far dialogare chitarra e
 pianoforte grazie alla sovraincisione.
+
+.. index::
+   single: McLaughlin, John
 
 Il post-bop è una delle strade del capitolo. Si sente nel modo in
 cui il quartetto di John Abercrombie distribuisce lo spazio fra
@@ -30,6 +36,10 @@ quando la chitarra lascia una pausa.
 
 Un mestiere che continua
 ------------------------
+
+.. index::
+   single: Fitzgerald, Ella
+   single: Peterson, Oscar
 
 Negli anni Settanta la crescita della *fusion* convive con il jazz
 dei piccoli gruppi. Club, festival e case discografiche sostengono
@@ -59,6 +69,12 @@ con alcune sale e figure di produzione in comune. [#ecm]_ [#danca]_
 
 Pat Martino: la linea lunga
 ---------------------------
+
+.. index::
+   single: Coltrane, John
+   single: Martino, Pat
+   single: McDuff, Jack
+   single: Smith, Jimmy
 
 **Pat Martino** nasce a Filadelfia il 25 agosto 1944, con il nome di
 Patrick Carmen Azzara. Il padre canta nei club della città e lo
@@ -115,6 +131,11 @@ dalla Muse nel 1987, e continua a suonare in pubblico fino al
 Jim Hall e Ron Carter: il duo
 -----------------------------
 
+.. index::
+   single: Carter, Ron
+   single: Davis, Miles
+   single: Rollins, Sonny
+
 Nel :ref:`capitolo sulle modernità plurali <capitolo-modernita>`
 Jim Hall suonava nel trio di Jimmy Giuffre e nel quartetto di Sonny
 Rollins. Negli anni Settanta lo si ritrova in duo con il
@@ -144,11 +165,17 @@ o riportare in primo piano la pulsazione.
    <https://creativecommons.org/licenses/by/2.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Guitarist_jim_hall.jpg>`__.
 
+.. index::
+   single: Burton, Gary
+
 Hall e Carter tornano a incidere insieme negli anni Ottanta, per la
 Concord. Il duo diventa una formula frequente nel jazz chitarristico
 del periodo: Joe Pass con Ella Fitzgerald, Ralph Towner con Gary
 Burton e con John Abercrombie, Larry Coryell con Philip Catherine.
 Più il gruppo è piccolo, più si sente ogni scelta della chitarra.
+
+.. index::
+   single: Evans, Bill
 
 .. tip::
 
@@ -160,6 +187,9 @@ Più il gruppo è piccolo, più si sente ogni scelta della chitarra.
 
 Joe Pass e la chitarra sola
 ---------------------------
+
+.. index::
+   single: Pass, Joe
 
 **Joe Pass** nasce a New Brunswick, nel New Jersey, il 13 gennaio
 1929, con il nome di Joseph Anthony Jacobi Passalacqua. Cresce a
@@ -195,6 +225,9 @@ appena suonato. [#virtuoso]_
    <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Ella_Fitzgerald_%26_Joe_Pass_1974.JPG>`__.
 
+.. index::
+   single: Pedersen, Niels-Henning Ørsted
+
 Per la Pablo Pass suona anche in trio con Oscar Peterson e
 Niels-Henning Ørsted Pedersen: *The Trio* vince il Grammy nel 1975.
 Con Ella Fitzgerald incide sei dischi in duo, da *Take Love Easy*,
@@ -216,6 +249,9 @@ l'accompagnamento quando la melodia è affidata a un'altra persona. [#pass]_
 Ralph Towner: la dodici corde e lo studio
 -----------------------------------------
 
+.. index::
+   single: Towner, Ralph
+
 **Ralph Towner** nasce a Chehalis, nello stato di Washington, il 1°
 marzo 1940. La madre insegna pianoforte, il padre suona la tromba.
 Towner comincia come pianista di formazione classica e studia
@@ -224,6 +260,10 @@ chitarra classica a Vienna con Karl Scheit, fra il 1963 e il 1964
 e poi fra il 1967 e il 1968. A New York, alla fine
 degli anni Sessanta, suona jazz al pianoforte, sotto l'influenza di
 Bill Evans. [#towner]_
+
+.. index::
+   single: Oregon
+   single: Winter Consort
 
 Nel gruppo di Paul Winter, il Winter Consort, Towner incontra Paul
 McCandless, Glen Moore e Collin Walcott. Nel 1970 i quattro formano
@@ -270,6 +310,12 @@ gennaio 2026. [#towner]_
 John Abercrombie: post-bop alla ECM
 -----------------------------------
 
+.. index::
+   single: Abercrombie, John
+   single: Benson, George
+   single: DeJohnette, Jack
+   single: Montgomery, Wes
+
 Nel :ref:`capitolo sull'elettricità espansa <capitolo-elettricita>`
 **John Abercrombie** incideva *Timeless* con Jan Hammer e Jack
 DeJohnette. Abercrombie nasce a Port Chester, nello stato di New
@@ -277,6 +323,9 @@ York, il 16 dicembre 1944, e studia al Berklee College of Music di
 Boston. Fra i suoi modelli cita Jim Hall, Wes Montgomery, George
 Benson e Pat Martino. Dopo gli anni del *jazz-rock* con i Dreams e
 con Billy Cobham, cerca un gruppo più vicino al jazz. [#abercrombie]_
+
+.. index::
+   single: Gateway
 
 Nel 1975 forma con Dave Holland al contrabbasso e Jack DeJohnette
 alla batteria il trio **Gateway**. Il repertorio comprende composizioni dei membri del trio. In parallelo
@@ -319,6 +368,9 @@ chitarra e piano scelgono di suonare o di lasciare in sospeso.
 Il Brasile e le corde in più
 ----------------------------
 
+.. index::
+   single: Gismonti, Egberto
+
 Nel :ref:`capitolo sulle modernità plurali <capitolo-modernita>`
 la bossa nova incontrava il jazz attraverso i dischi di João
 Gilberto, Charlie Byrd e Stan Getz. Negli anni Settanta dal Brasile
@@ -342,6 +394,9 @@ ascolta ha l'impressione di sentire più chitarristi. [#gismonti]_
    Egberto Gismonti a Buenos Aires nel luglio 1980. Foto di Hernán
    Roibón, pubblico dominio, via `Wikimedia Commons
    <https://commons.wikimedia.org/wiki/File:EgbertoGismontiBA.jpg>`__.
+
+.. index::
+   single: Vasconcelos, Naná
 
 Nel novembre 1976 Gismonti incide al Talent Studio di Oslo il suo
 primo disco per la ECM, *Dança das Cabeças*, in duo con il
@@ -368,6 +423,9 @@ quando Gismonti suona la chitarra, può appoggiarsi a un
 contrabbasso. Nel duo con Vasconcelos parte di quel registro è
 affidata alle corde aggiunte. [#magico]_
 
+.. index::
+   single: Horta, Toninho
+
 A Belo Horizonte **Toninho Horta** sviluppa un'altra strada. Nei
 dischi di Milton Nascimento e nell'ambiente del *Clube da Esquina*
 la chitarra partecipa alla scrittura della canzone. Nel suo *Terra
@@ -375,6 +433,9 @@ dos Pássaros* (1980), prova a seguire in *Beijo Partido* la nota
 più acuta degli accordi sotto la parte cantata. È un modo di
 sentire insieme il movimento delle voci e il cambio di accordo.
 [#horta]_
+
+.. index::
+   single: Cooling, Joyce
 
 Negli anni Ottanta la musica brasiliana circola anche nei club
 della baia di San Francisco. La chitarrista **Joyce Cooling** e il
@@ -387,6 +448,9 @@ locali, fra canzone brasiliana, jazz e musica da ballo. [#cooling]_
 
 Europa: Philip Catherine e il duo acustico
 ------------------------------------------
+
+.. index::
+   single: Catherine, Philip
 
 **Philip Catherine** nasce a Londra il 27 ottobre 1942, da madre
 inglese e padre belga, e cresce a Bruxelles. A diciassette anni
@@ -402,6 +466,10 @@ Mick Goodrick e con il teorico George Russell. [#catherine]_
    Mooney, `CC BY-SA 3.0
    <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Philip_Catherine_Montreux_1980.jpg>`__.
+
+.. index::
+   single: Coryell, Larry
+   single: Grappelli, Stéphane
 
 Nel 1976 Catherine forma un duo con **Larry Coryell**, il
 chitarrista del quartetto di Gary Burton che hai incontrato nel
@@ -423,6 +491,10 @@ Chet Baker e accompagna Stéphane Grappelli. [#catherine]_
    <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Stephane_Grapelli,_Philip_Catherine,_Larry_Corryel...jpg>`__.
 
+.. index::
+   single: Quintette du Hot Club de France
+   single: Reinhardt, Django
+
 La foto mette insieme due generazioni. Grappelli aveva suonato con
 Django Reinhardt nel Quintette du Hot Club de France, nel
 :ref:`capitolo sullo swing <capitolo-swing>`. Il contrabbassista
@@ -432,6 +504,10 @@ spesso, in modo esplicito, alla memoria di Django.
 
 Chitarre acustiche e flamenco: il trio di San Francisco
 -------------------------------------------------------
+
+.. index::
+   single: Di Meola, Al
+   single: Lucía, Paco de
 
 **Paco de Lucía**, nato ad Algeciras il 21 dicembre 1947, diventa negli anni
 Settanta il chitarrista di flamenco più noto fuori dalla Spagna. Il
@@ -489,6 +565,9 @@ cambia anche il flamenco. [#delucia]_
 Biréli Lagrène e la tradizione di Django
 ----------------------------------------
 
+.. index::
+   single: Lagrène, Biréli
+
 **Biréli Lagrène** nasce il 4 settembre 1966 a Soufflenheim, in
 Alsazia, in una famiglia rom. Il padre e il nonno suonano la
 chitarra. Comincia a quattro o cinque anni, e a sette improvvisa già
@@ -517,6 +596,9 @@ quarto anche quando il solista lo scavalca con la frase.
    <https://creativecommons.org/licenses/by/3.0/de/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Bir%C3%A9li_Lagr%C3%A8ne.jpg>`__.
 
+.. index::
+   single: Rosenberg, Stochelo
+
 Il disco di Lagrène non è un caso isolato. Il festival dedicato a
 Django Reinhardt a Samois-sur-Seine riunisce ogni anno musicisti
 manouche e sinti. Nel 1989 il chitarrista olandese **Stochelo
@@ -524,6 +606,9 @@ Rosenberg** forma con i cugini Nous'che e Nonnie il Rosenberg Trio.
 Negli anni Novanta il trio accompagna Grappelli in tournée.
 [#rosenberg]_ La tradizione si trasmette in famiglia e nelle comunità,
 a orecchio, come una lingua viva.
+
+.. index::
+   single: Pastorius, Jaco
 
 Negli anni Ottanta Lagrène suona anche la chitarra elettrica e
 lavora con il bassista Jaco Pastorius. Nei primi anni Duemila
@@ -534,6 +619,11 @@ articolare una frase nel gruppo. [#lagrene]_
 
 Emily Remler e il jazz *mainstream*
 -----------------------------------
+
+.. index::
+   single: Christian, Charlie
+   single: Ellis, Herb
+   single: Remler, Emily
 
 **Emily Remler** nasce a Englewood Cliffs, nel New Jersey, il 18
 settembre 1957. Comincia a suonare la chitarra a dieci anni,
@@ -579,6 +669,10 @@ tournée in Australia, a trentadue anni. [#remler]_
 Bill Frisell: le musiche americane
 ----------------------------------
 
+.. index::
+   single: Frisell, Bill
+   single: Smith, Johnny
+
 **Bill Frisell** nasce a Baltimora il 18 marzo 1951 e cresce a
 Denver, in Colorado. Da ragazzo studia il clarinetto, poi passa alla
 chitarra. All'università del Colorado settentrionale frequenta un
@@ -588,6 +682,9 @@ Berklee College of Music studia con Michael Gibbs. Nel 1972
 prende lezioni con Jim Hall a New York, dove ascolta anche Hall
 in duo con Ron Carter.
 [#frisell]_
+
+.. index::
+   single: Motian, Paul
 
 Nel dicembre 1981 Frisell incide *Psalm* con il batterista
 Paul Motian per la ECM. Il disco esce nel 1982. Negli anni Ottanta Frisell diventa uno dei chitarristi
@@ -605,6 +702,9 @@ John Zorn e il gruppo Naked City. [#frisell]_
    Hoefner, `CC BY-SA 3.0
    <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Bill_frisell_05N2394.jpg>`__.
+
+.. index::
+   single: Hiatt, John
 
 Nel 1988 Frisell si trasferisce a Seattle. Nel marzo 1992 incide a
 New York, negli RPM Studios, *Have a Little Faith*. Prodotto da
@@ -628,6 +728,9 @@ e prosegue il dialogo con la musica di tradizione americana.
 
 Strumenti e suono
 -----------------
+
+.. index::
+   single: Van Eps, George
 
 - **La durata di una nota.** Il suono amplificato di Pass e
   Frisell e le corde accoppiate di Towner hanno risonanze diverse. In ascolto, segui la coda di una
@@ -654,6 +757,10 @@ Strumenti e suono
 Gli anni Novanta: continuità e nuove carriere
 ----------------------------------------------
 
+.. index::
+   single: Malone, Russell
+   single: Whitfield, Mark
+
 Alla fine degli anni Ottanta e negli anni Novanta il jazz
 chitarristico legato alla tradizione trova nuovi interpreti.
 **Russell Malone**, nato ad Albany, in Georgia, nel 1963, suona dal
@@ -664,6 +771,9 @@ Marksman* nel 1990. L'esperienza con gli organisti li collega ai
 piccoli gruppi in cui si era formato Martino. Con Krall, Malone
 deve lasciare spazio al pianoforte e al canto, che possono
 provenire dalla stessa musicista. [#malone]_
+
+.. index::
+   single: Bickert, Ed
 
 In Canada **Ed Bickert** lavora soprattutto a Toronto. Dalla metà
 degli anni Settanta la sua reputazione cresce anche fuori dal paese,
@@ -682,6 +792,9 @@ visibile della *fusion* e della ECM, ma costante: dischi in trio e in
 quartetto, duetti fra chitarre, molti concerti nei club e nei
 festival. [#concord]_
 
+.. index::
+   single: Alden, Howard
+
 **Howard Alden** nasce a Newport Beach, in California, il 17 ottobre
 1958. Fra i suoi modelli cita Charlie Christian, Django Reinhardt,
 Barney Kessel e George Van Eps, il chitarrista che aveva aggiunto
@@ -693,6 +806,9 @@ Woody Allen registra le parti di chitarra del protagonista, un
 immaginario rivale di Django, e insegna all'attore Sean Penn come
 muovere le mani sulla tastiera. [#alden]_ [#alden-wiki]_
 
+.. index::
+   single: Bruno, Jimmy
+
 **Jimmy Bruno**, nato a Filadelfia il 22 luglio 1953, entra a
 diciannove anni nell'orchestra del batterista Buddy Rich e per anni
 lavora nelle grandi orchestre e negli studi. Nel 1992 Carl Jefferson,
@@ -700,6 +816,10 @@ il fondatore della Concord, gli offre un contratto: il primo disco da
 leader, *Sleight of Hand*, esce quell'anno. Nel 2007 Bruno aprirà
 una scuola di chitarra in rete (vedi il :ref:`capitolo sulla scena
 attuale <capitolo-scena-attuale>`). [#bruno-wiki]_
+
+.. index::
+   single: Pizzarelli, Bucky
+   single: Vignola, Frank
 
 **Frank Vignola**, nato a West Islip, sull'isola di Long Island, nel
 1965, impara dal padre e dai dischi di Reinhardt, Bucky Pizzarelli,
@@ -709,6 +829,9 @@ Django, e nei primi anni Novanta incide per la Concord. Nel 1995
 Alden, Bruno e Vignola registrano insieme il *Concord Jazz Guitar
 Collective*: tre chitarre sugli standard e sul *bebop*, con brani
 come *Ornithology*. [#vignola-wiki]_ [#collective]_
+
+.. index::
+   single: Pizzarelli, John
 
 **John Pizzarelli**, nato a Paterson, nel New Jersey, il 6 aprile
 1960, è figlio di Bucky Pizzarelli, chitarrista ritmico e solista
@@ -720,6 +843,9 @@ Nell'estate del 1993 apre i concerti di Frank Sinatra. Nel suo caso
 voce e chitarra sono due parti dello stesso mestiere, come lo erano
 per molti chitarristi dello *swing*. [#pizzarelli-john]_
 
+.. index::
+   single: Eubanks, Kevin
+
 **Kevin Eubanks** nasce a Filadelfia il 15 novembre 1957, in una
 famiglia di musicisti: la madre insegna musica, lo zio è il pianista
 Ray Bryant, il fratello Robin suona il trombone. Studia a Berklee e
@@ -729,6 +855,9 @@ album per la GRP e quattro per la Blue Note. Nel 1992 Branford Marsalis lo chiam
 nell'orchestra del *Tonight Show* di Jay Leno; dal 1995 al 2010 ne è
 il direttore. Per quindici anni un chitarrista jazz suona ogni sera
 davanti al pubblico della televisione americana. [#eubanks]_
+
+.. index::
+   single: Stryker, Dave
 
 **Dave Stryker**, nato a Omaha, nel Nebraska, il 30 marzo 1957,
 segue un'altra strada del *mainstream*: quella dell'organo e del
@@ -747,6 +876,9 @@ Chitarra sola e accordi: Ted Greene e Martin Taylor
 Accanto a Joe Pass, altri chitarristi lavorano sulla chitarra sola,
 in cui lo stesso musicista suona melodia, accordi e linea del basso.
 
+.. index::
+   single: Greene, Ted
+
 **Ted Greene** nasce a Los Angeles il 26 settembre 1946 e vive quasi
 sempre nella zona di Encino. Più che come concertista è conosciuto
 come insegnante e come autore di libri. *Chord Chemistry* (1971) è
@@ -758,6 +890,9 @@ l'unico disco che pubblica come leader: standard e canzoni
 arrangiati per chitarra sola, con linee interne che si muovono
 dentro gli accordi. Greene muore a Encino alla fine di luglio 2005.
 [#greene]_ [#greene-solo]_
+
+.. index::
+   single: Taylor, Martin
 
 **Martin Taylor** nasce a Harlow, in Inghilterra, il 20 ottobre
 1956. Il padre, il contrabbassista William «Buck» Taylor, suona

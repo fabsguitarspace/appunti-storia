@@ -5,6 +5,10 @@ Bebop e piccoli gruppi del dopoguerra
 
 *Dai primi anni Quaranta alla metà degli anni Cinquanta*
 
+.. index::
+   single: Christian, Charlie
+   single: Green, Freddie
+
 Nel capitolo sullo swing, :ref:`Freddie Green e Charlie Christian <capitolo-swing>`
 occupano due posti diversi. Green tiene il tempo nell'orchestra di Basie.
 Christian usa l'elettrica per fraseggiare tra clarinetto e vibrafono.
@@ -32,6 +36,9 @@ batterista Kenny Clarke porta sul piatto una parte sempre più evidente
 della pulsazione e usa la grancassa anche per accenti improvvisi. Il
 pianoforte può intervenire con accordi brevi fra le frasi del solista.
 [#minton]_
+
+.. index::
+   single: Monk, Thelonious
 
 .. figure:: immagini/capitolo-04/minton-1947.jpg
    :width: 50%
@@ -90,6 +97,9 @@ due sedute dello stesso musicista. Dopo la guerra, Roost e Discovery
 documentano altri organici, fra cui il quintetto di Getz e il trio di
 Red Norvo.
 
+.. index::
+   single: Cole, Nat King
+
 Anche il concerto cambia. Il 2 luglio 1944 il giovane produttore Norman
 Granz organizza al Philharmonic Auditorium di Los Angeles una *jam
 session* davanti a un pubblico seduto, con Nat King Cole al pianoforte
@@ -107,6 +117,10 @@ resistenze alla distribuzione di un film con un gruppo integrato. [#kessel]_
 La chitarra nelle prime incisioni bebop
 ---------------------------------------
 
+.. index::
+   single: Palmieri, Remo
+   single: Parker, Charlie
+
 Nelle incisioni bebop della metà degli anni Quaranta la chitarra compare
 di rado, ma compare. Il 28 febbraio 1945 il sestetto di Dizzy Gillespie
 incide per Guild con Charlie Parker, il pianista Clyde Hart, il
@@ -114,6 +128,11 @@ contrabbassista Slam Stewart, il batterista Cozy Cole e il chitarrista
 **Remo Palmieri**. In quella seduta la chitarra sta nella sezione
 ritmica e, in qualche brano, riceve poche battute di assolo.
 [#palmieri]_
+
+.. index::
+   single: Garrison, Arvin
+   single: Garry, Vivien
+   single: Kessel, Barney
 
 L'anno dopo, in California, Parker incide per Dial con un settetto che
 comprende Miles Davis alla tromba e **Arvin Garrison** alla chitarra
@@ -177,6 +196,9 @@ fraseggio.
 
    La Gibson ES-175 del 1953 di Herb Ellis, il suo strumento principale per gran parte della carriera. Il *pickup* originale P-90 è stato poi sostituito. Foto di Thatrhythmman, `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Herb_Ellis_1953_Gibson_ES-175.jpg>`__.
 
+.. index::
+   single: Paul, Les
+
 Nello stesso periodo cambia il modo di registrare. Il nastro magnetico,
 sviluppato in Germania negli anni Trenta, arriva negli studi statunitensi
 alla fine degli anni Quaranta. Permette di registrare a lungo, di
@@ -203,6 +225,10 @@ Shearing la stessa chitarra può far parte della scrittura del tema.
 Nel trio di Norvo può passare dagli accordi all'assolo senza perdere
 il sostegno del basso.
 
+.. index::
+   single: Ellis, Herb
+   single: Peterson, Oscar
+
 Il trio di Nat King Cole, con Oscar Moore alla chitarra e Johnny Miller
 al contrabbasso, aveva già mostrato negli anni Quaranta un modello
 fortunato: pianoforte, chitarra e contrabbasso senza batteria. Il
@@ -212,6 +238,12 @@ loro nel 1952–1953; nell'estate del 1953 gli subentra **Herb Ellis**,
 che resta nel trio fino al 1958. [#peterson]_ Nel trio i tre strumenti
 si dividono il tempo: il contrabbasso cammina, la chitarra lo
 sostiene con accordi brevi e il pianoforte si muove libero sopra.
+
+.. index::
+   single: Best, Denzil
+   single: Hyams, Marjorie
+   single: Shearing, George
+   single: Wayne, Chuck
 
 Il pianista inglese **George Shearing**, che vive a New York dal 1947,
 forma all'inizio del 1949 un quintetto con il vibrafono di **Marjorie
@@ -224,6 +256,11 @@ inciso per MGM il 17 febbraio 1949, porta il quintetto al successo.
 Thielemans, che diventerà famoso anche come armonicista. In
 :ref:`September in the Rain <ascolto-september>` puoi sentire come la
 chitarra dà corpo al registro grave dell'insieme.
+
+.. index::
+   single: Farlow, Tal
+   single: Mingus, Charles
+   single: Norvo, Red
 
 Ancora più radicale è il trio del vibrafonista **Red Norvo**. Norvo ha
 suonato nelle orchestre degli anni Trenta e alla fine degli anni
@@ -252,11 +289,17 @@ solo negli anni Settanta.
 Musiciste a New York
 --------------------
 
+.. index::
+   single: Osborne, Mary
+
 La chitarrista **Mary Osborne**, che nel 1938 aveva ascoltato Charlie
 Christian a Bismarck (capitolo precedente), arriva a New York all'inizio
 degli anni Quaranta. Dal 1945 guida un proprio trio sulla Cinquantaduesima
 strada, con un lungo ingaggio al Kelly's Stable. Incide con il suo trio
 e con musicisti come Coleman Hawkins. [#osborne]_
+
+.. index::
+   single: Williams, Mary Lou
 
 Il 24 luglio 1946 la pianista **Mary Lou Williams**, che nel capitolo
 precedente arrangiava *Floyd's Guitar Blues* per Andy Kirk, entra negli
@@ -276,6 +319,10 @@ Con Williams i due strumenti possono rispondersi. Nell'arrangiamento
 di Shearing contribuiscono a una sola sonorità d'insieme. Osborne
 continua a suonare per decenni, spesso in trio e alla radio. [#osborne]_
 
+.. index::
+   single: Carroll, Barbara
+   single: Lombardi, Clyde
+
 Sulla Cinquantaduesima strada suonano anche altre musiciste alla guida
 di piccoli gruppi. Nel 1947 la pianista Barbara Carroll si esibisce al
 Downbeat in trio con il contrabbassista Clyde Lombardi e il chitarrista
@@ -289,6 +336,12 @@ Chuck Wayne. Anche qui i tre strumenti sono quelli del trio di Nat King Cole.
 
 Lennie Tristano e Billy Bauer
 -----------------------------
+
+.. index::
+   single: Bauer, Billy
+   single: Herman, Woody
+   single: Marsh, Warne
+   single: Tristano, Lennie
 
 Il pianista **Lennie Tristano**, cieco dall'infanzia, arriva a New York
 da Chicago nel 1946. Insegna a un gruppo di musicisti, fra cui i
@@ -323,6 +376,10 @@ una delle voci che costruiscono la forma attraverso gli scambi.
 Raney, Getz e Johnny Smith
 --------------------------
 
+.. index::
+   single: Getz, Stan
+   single: Raney, Jimmy
+
 All'inizio degli anni Cinquanta il sassofonista **Stan Getz**, che ha
 suonato con Woody Herman, guida un quintetto con il chitarrista
 **Jimmy Raney**. Raney, nato a Louisville nel 1927, è stato anche lui
@@ -342,6 +399,9 @@ Il titolo richiama Charlie Parker, che aveva usato la stessa griglia
 in *Ko Ko*. Sul disco dal vivo il tema passa in fretta e Raney e Getz
 hanno il tempo di sviluppare il proprio assolo su più giri.
 
+.. index::
+   single: Smith, Johnny
+
 Getz è anche il sassofonista di uno dei dischi più popolari del jazz di
 quegli anni. **Johnny Smith**, chitarrista dell'Alabama, lavora come
 musicista stipendiato negli studi della radio e della televisione NBC
@@ -356,6 +416,10 @@ gli accordi stessi della chitarra portano il tema.
 
 L'Europa e l'ultimo Django
 --------------------------
+
+.. index::
+   single: Fol, Hubert
+   single: Reinhardt, Django
 
 Nel 1946 Django Reinhardt va negli Stati Uniti per una tournée con
 l'orchestra di Duke Ellington. Suona una chitarra elettrica prestata e
@@ -375,6 +439,9 @@ la chitarra entra in primo piano nel corso del brano. [#django]_ Pochi
 mesi dopo, il 16 maggio 1953, Django muore a Fontainebleau a quarantatré anni. In
 :ref:`Anouman <ascolto-anouman>` puoi confrontare il suono amplificato
 con quello di *Nuages*, ascoltato nel capitolo precedente.
+
+.. index::
+   single: Thomas, René
 
 Nella Parigi del dopoguerra i club di Saint-Germain-des-Prés ospitano
 molti musicisti americani di passaggio o trasferiti stabilmente, e

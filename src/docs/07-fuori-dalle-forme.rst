@@ -12,6 +12,9 @@ intervenire con una linea, un suono tenuto o un accento senza
 sapere in anticipo come risponderanno gli altri musicisti. La
 forma può nascere da quelle risposte e cambiare a ogni esecuzione.
 
+.. index::
+   single: Coleman, Ornette
+
 Negli Stati Uniti Sonny Sharrock porta il suono della chitarra
 amplificata accanto alla voce e al sassofono. A Londra Keith Rowe,
 Derek Bailey e Fred Frith cercano modi diversi di produrre il
@@ -33,6 +36,9 @@ pratiche che prendono direzioni diverse: si può lasciare aperta
 l'armonia di un assolo, distribuire l'iniziativa fra più voci, oppure
 affidare il tempo agli incontri fra gli strumenti. [#freejazz]_
 
+.. index::
+   single: Sanders, Pharoah
+
 La chitarra compare di rado nelle formazioni più note del *free jazz*
 americano degli anni Sessanta. Nel gruppo di Pharoah Sanders,
 l'attacco di Sharrock, la saturazione e il sustain le danno un posto
@@ -42,6 +48,9 @@ aperti. In AMM il suono tende a fondersi, mentre nello Spontaneous
 Music Ensemble si sentono spesso singoli attacchi, separati dal
 silenzio.
 
+.. index::
+   single: Davis, Miles
+
 I confini sono porosi. Lo stesso Dave Holland suona con Bailey
 in *Karyōbin* e con Miles Davis in *In a Silent Way*. Per orientarti
 negli ascolti, cerca che cosa dà continuità al brano: un tema,
@@ -50,12 +59,18 @@ una pulsazione, una risonanza o la risposta di un altro musicista.
 Sonny Sharrock: una chitarra al posto del sassofono
 ---------------------------------------------------
 
+.. index::
+   single: Sharrock, Sonny
+
 **Sonny Sharrock** nasce a Ossining, nello stato di New York, il 27
 agosto 1940. Da ragazzo canta *doo-wop*. A diciannove anni ascolta
 John Coltrane in *Kind of Blue* di Miles Davis e vorrebbe suonare
 il sax tenore, ma l'asma glielo impedisce. Sceglie la chitarra,
 e con la chitarra cerca la stessa intensità del sassofono.
 [#sharrock]_
+
+.. index::
+   single: Burrell, Dave
 
 Una delle prime incisioni di Sharrock è *Tauhid* di Pharoah Sanders,
 registrato il 15 novembre 1966 nello studio di Rudy Van Gelder a
@@ -66,6 +81,10 @@ percussioni. Nel lungo brano d'apertura, :ref:`Upper Egypt and
 Lower Egypt <ascolto-upper-egypt>`, la chitarra non accompagna il
 sassofono per accordi: colora il suono d'insieme e a tratti lo
 attraversa con raffiche di note e accordi strappati. [#tauhid]_
+
+.. index::
+   single: Mann, Herbie
+   single: Sharrock, Linda
 
 Alla fine degli anni Sessanta Sharrock lavora anche in contesti
 molto diversi. Incide con il flautista Herbie Mann e partecipa
@@ -99,6 +118,9 @@ rumore e quello in cui il rumore torna melodia.
 Londra: la chitarra sul tavolo
 ------------------------------
 
+.. index::
+   single: AMM
+
 A Londra l'improvvisazione libera cresce attraverso club e gruppi
 che si incontrano con regolarità. **AMM** si forma nel 1965 attorno
 a Keith Rowe, Lou Gare ed Eddie Prévost. Nelle sedute del primo
@@ -106,6 +128,9 @@ disco compaiono anche Lawrence Sheaff e il compositore Cornelius
 Cardew. L'identità dei singoli strumenti può diventare incerta
 quando le risonanze si sovrappongono a lungo. Il gruppo decide
 come proseguire ascoltando quell'impasto. [#amm]_
+
+.. index::
+   single: Rowe, Keith
 
 **Keith Rowe**, nato a Plymouth nel 1940, viene dal jazz: ha
 ascoltato Wes Montgomery, Charlie Christian e Barney Kessel e ha
@@ -134,12 +159,18 @@ strumento. [#amm]_ [#rowe]_
    <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Rowe_Solo.jpg>`__.
 
+.. index::
+   single: Spontaneous Music Ensemble
+
 Nel gennaio 1966 lo **Spontaneous Music Ensemble** comincia una
 residenza al Little Theatre Club. John Stevens e Trevor Watts
 sono al centro di una formazione variabile. In *Karyōbin* i suoni
 brevi e il volume contenuto rendono udibile la distanza fra due
 interventi. La chitarra può suggerire una direzione con un solo
 attacco. [#sme]_
+
+.. index::
+   single: Feminist Improvising Group
 
 La scena londinese comprende anche il **Feminist Improvising Group**,
 che dalla fine degli anni Settanta riunisce musiciste come Maggie
@@ -151,6 +182,10 @@ Spontaneous Music Ensemble. [#fig]_
 
 Derek Bailey e l'improvvisazione non idiomatica
 -----------------------------------------------
+
+.. index::
+   single: Bailey, Derek
+   single: Oxley, Tony
 
 **Derek Bailey** nasce a Sheffield il 29 gennaio 1930. Per anni
 lavora come chitarrista professionista nei club, alla radio e
@@ -189,6 +224,9 @@ quanto un sassofonista di bebop. In :ref:`Lot 74 <ascolto-lot-74>`
 la distanza fra due note isolate, il loro timbro e il silenzio
 che le separa contano quanto l'intervallo. [#bailey]_ [#incus]_
 
+.. index::
+   single: Company
+
 Dal 1976, con **Company**, Bailey invita a suonare insieme
 improvvisatori di esperienze diverse, in organici che cambiano.
 Il libro *Improvisation: Its Nature and Practice in Music* (1980)
@@ -198,6 +236,9 @@ trasmessa da Channel 4 nel 1992. [#bailey]_
 
 Fred Frith: la chitarra preparata
 ---------------------------------
+
+.. index::
+   single: Frith, Fred
 
 **Fred Frith** nasce a Heathfield, nel Sussex, il 17 febbraio
 1949. Nel 1968 a Cambridge, in un club di blues, incontra Tim
@@ -225,6 +266,10 @@ ripetuta convive con risonanze e rumori. [#frith]_
    <https://creativecommons.org/licenses/by-sa/2.5/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:FredFrith_June1998.jpg>`__.
 
+.. index::
+   single: Laswell, Bill
+   single: Parkins, Zeena
+
 Il percorso di Frith attraversa generi che di solito si
 raccontano separati. Nel 1980 forma i Massacre con il bassista
 Bill Laswell e il batterista Fred Maher, un trio rock in cui
@@ -238,6 +283,9 @@ e parti ritmiche eseguite dagli stessi strumentisti. [#frith]_
 Tokyo: Masayuki Takayanagi
 --------------------------
 
+.. index::
+   single: Takayanagi, Masayuki
+
 L'improvvisazione libera non nasce solo a Londra e New York.
 **Masayuki Takayanagi**, nato a Tokyo il 22 dicembre 1932, è attivo
 nel jazz giapponese dalla fine degli anni Cinquanta. In quel
@@ -245,6 +293,9 @@ periodo suona *cool jazz* sul modello di Lennie Tristano, che hai
 incontrato nel :ref:`capitolo sul bebop <capitolo-bebop>`. Per
 gran parte della carriera usa una Gibson ES-175 del 1963.
 [#takayanagi]_ [#april]_
+
+.. index::
+   single: New Direction Unit
 
 Alla fine degli anni Sessanta cambia direzione. Nel 1969 comincia
 a suonare con il contrabbassista Motoharu Yoshizawa e il
@@ -281,6 +332,13 @@ elaborato la sua musica.
 Ornette Coleman e le due chitarre di Prime Time
 -----------------------------------------------
 
+.. index::
+   single: Ellerbee, Charlie
+   single: Jackson, Ronald Shannon
+   single: Nix, Bern
+   single: Prime Time
+   single: Tacuma, Jamaaladeen
+
 A metà degli anni Settanta Ornette Coleman porta l'improvvisazione
 collettiva in una formazione elettrica. Le due variazioni di
 :ref:`Theme from a Symphony <ascolto-theme-symphony>`, pubblicate
@@ -315,12 +373,19 @@ il tema rientra, cerca che cosa rimane della figura precedente.
 James Blood Ulmer: armolodia e blues
 ------------------------------------
 
+.. index::
+   single: Ulmer, James Blood
+
 **James Blood Ulmer** nasce a St. Matthews, nella Carolina del Sud,
 l'8 febbraio 1940. Si forma nei gruppi di *soul jazz*, prima a
 Pittsburgh, dal 1959 al 1964, poi nella zona di Columbus, in Ohio,
 fino al 1967. Nel 1964 incide con l'organista Hank Marr. Nel 1971
 si trasferisce a New York e nei primi anni Settanta entra nel
 gruppo di Ornette Coleman. [#ulmer]_
+
+.. index::
+   single: Benbow, Warren
+   single: Burnham, Charles
 
 Dal lavoro con Coleman Ulmer ricava un modo di suonare suo. Applica
 l'armolodia alla chitarra, ma tiene ben presenti il blues e i
@@ -386,12 +451,19 @@ tradizionale.
 Gli anni Ottanta: Last Exit
 ---------------------------
 
+.. index::
+   single: Brötzmann, Peter
+   single: Reichel, Hans
+
 A Wuppertal, nella scena tedesca di Peter Brötzmann, si forma
 anche **Hans Reichel**. Nel 1973 incide il disco di chitarra sola
 *Wichlinghauser Blues* per la Free Music Production. Come Incus
 a Londra, la FMP fa circolare incisioni per chitarra sola.
 La ristampa di *Wichlinghauser Blues* permette di affiancare
 l'ascolto di Reichel a quello di Bailey in *Lot 74*. [#fmp]_
+
+.. index::
+   single: Last Exit
 
 Negli anni Ottanta l'improvvisazione libera incontra di nuovo il
 rock e il *funk* elettrico. Nel 1986 nasce un quartetto di

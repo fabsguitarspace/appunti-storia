@@ -5,6 +5,9 @@ Tra banjo e chitarra: le premesse
 
 *Dagli ultimi anni dell'Ottocento al 1920*
 
+.. index::
+   single: Original Dixieland Jass Band
+
 Nel 1917, quando esce il disco comunemente considerato il primo del
 jazz, nessuno dei cinque musicisti della Original Dixieland Jass Band
 suona uno strumento a corde pizzicate. Eppure nei
@@ -56,6 +59,10 @@ mandolino, contrabbasso. In città li chiamano *string band*. Suonano
 alle feste private, nei parchi, nelle sale da ballo, con un repertorio
 di valzer, mazurke, quadriglie e canzoni popolari.
 
+.. index::
+   single: Bolden, Buddy
+   single: Galloway, Charlie
+
 Fra la fine degli anni Ottanta e la metà degli anni Novanta dell'Ottocento,
 secondo ricostruzioni diverse, il chitarrista **Charlie Galloway**, che è anche
 barbiere, guida una di queste *string band* afroamericane. Le fonti
@@ -94,6 +101,10 @@ di ciò che il jazz è diventato nel frattempo.
 Dalla chitarra al banjo
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. index::
+   single: Piron, A. J.
+   single: St. Cyr, Johnny
+
 Una di queste testimonianze aiuta a capire perché nei primi dischi
 degli anni Venti troveremo spesso un banjo dove ci aspetteremmo una
 chitarra. In un'intervista del 27 agosto 1958, conservata alla Tulane
@@ -122,6 +133,10 @@ al banjo.
 New York: il Clef Club e le orchestre da ballo
 ----------------------------------------------
 
+.. index::
+   single: Clef Club Orchestra
+   single: Europe, James Reese
+
 A New York, nel 1910, il direttore e compositore **James Reese Europe**
 fonda il **Clef Club**, un'associazione di musicisti afroamericani che
 funziona anche come agenzia di collocamento: chi vuole un'orchestra per
@@ -146,6 +161,9 @@ un peso che non si ritroverà nelle successive big band jazz.
    :alt: L'orchestra del Clef Club schierata su un palco, con molti strumenti a pizzico
 
    James Reese Europe e l'orchestra del Clef Club al Manhattan Casino di New York, nel maggio 1911. Autore sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Clef-Club-Orchestra.jpg>`__.
+
+.. index::
+   single: Europe's Society Orchestra
 
 Dal 1913 Europe dirige l'orchestra che accompagna i ballerini Vernon e
 Irene Castle, molto popolari fra il pubblico bianco benestante. Con il
@@ -180,6 +198,10 @@ attacco netto. Le case discografiche pubblicano assoli di banjo,
 spesso con l'accompagnamento del pianoforte o di una piccola orchestra,
 su un repertorio di marce, *two-step* e soprattutto ragtime.
 
+.. index::
+   single: Ossman, Vess
+   single: Ossman-Dudley Trio
+
 **Vess Ossman**, nato nel 1868 nello stato di New York, comincia a
 registrare nel 1893 e per oltre vent'anni è uno dei banjoisti più
 incisi del paese. Suona nello stile classico del banjo a cinque corde:
@@ -197,6 +219,9 @@ sente una chitarra in un ruolo di accompagnamento.
    :alt: Ritratto di Vess Ossman con il banjo
 
    Vess Ossman con il banjo a cinque corde, intorno al 1900. Autore sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Vess_Ossman.jpg>`__.
+
+.. index::
+   single: Van Eps, Fred
 
 **Fred Van Eps**, nato nel 1878, impara ascoltando i cilindri di Ossman
 e ne diventa il rivale più giovane. Dagli anni Dieci incide con il
@@ -243,6 +268,10 @@ propria tradizione fuori dalle isole.
    :alt: Cinque musicisti hawaiani con chitarre e ukulele all'Esposizione di San Francisco
 
    Il Kailimai Hawaiian Quintet all'Esposizione Panama-Pacifico di San Francisco, nel 1915. Henry Kailimai è il compositore del brano che dà il titolo al medley inciso dai Ferera, arrangiato da Sonny Cunha. Autore sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Kailimai_Hawaiian_Quintet_at_the_Panama%E2%80%93Pacific_International_Exposition.png>`__.
+
+.. index::
+   single: Ferera, Frank
+   single: Ferera, Helen Louise
 
 Fra i musicisti più registrati c'è un duo: **Helen Louise e Frank
 Ferera**. Frank è hawaiano; Helen Louise Greenus, sua moglie, è
@@ -332,6 +361,9 @@ anni Venti.
 
    Mandolino costruito da Orville Gibson nel 1898, con la tavola scolpita del suo brevetto. Metropolitan Museum of Art, `CC0 <https://creativecommons.org/publicdomain/zero/1.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Mandolin_MET_DP703885.jpg>`__.
 
+.. index::
+   single: Olcott-Bickford, Vahdah
+
 Questi strumenti si vendono anche grazie al movimento dei club di banjo,
 mandolino e chitarra, che fra la fine dell'Ottocento e i primi del
 Novecento organizza orchestre di dilettanti, concorsi e riviste
@@ -369,6 +401,10 @@ Nei due anni successivi altri gruppi di New Orleans e di New York
 registrano jazz, e in alcuni compare il banjo: già nel 1917 il
 Frisco Jazz Band ne documenta l'uso in questa musica. [#originibanjo]_
 
+.. index::
+   single: Berger, Karl
+   single: Louisiana Five
+
 La **Louisiana Five**, guidata dal batterista Anton Lada, incide dal
 1918 per diverse etichette
 con il clarinettista Alcide Nunez, il trombonista Charlie Panelli, il
@@ -380,6 +416,9 @@ chitarra.
 
 Attraverso l'Atlantico
 ----------------------------
+
+.. index::
+   single: Southern Syncopated Orchestra
 
 Nell'estate del 1919 arriva a Londra la **Southern Syncopated
 Orchestra** di Will Marion Cook, con Sidney Bechet fra i musicisti.

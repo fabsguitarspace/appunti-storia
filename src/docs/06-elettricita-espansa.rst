@@ -13,6 +13,9 @@ distorsione e il volume di un gruppo rock. Altrove il basso elettrico
 tiene un riff mentre la chitarra lo raddoppia, risponde con pochi
 accordi o prende il posto di un fiato.
 
+.. index::
+   single: Davis, Miles
+
 Fra la metà degli anni Sessanta e la metà degli anni Ottanta queste scelte
 prendono forme diverse. Intorno a Miles Davis, l'elettricità cambia
 anche il modo di costruire un disco. Nel *jazz-funk* viene in primo
@@ -28,6 +31,11 @@ note.
 Volume e nuovi ascoltatori
 --------------------------
 
+.. index::
+   single: Coryell, Larry
+   single: Hamilton, Chico
+   single: Szabó, Gábor
+
 Il quintetto di Chico Hamilton torna ancora una volta all'inizio di
 una storia. Nel capitolo precedente vi hai incontrato Jim Hall e poi
 **Gábor Szabó**. Quando Szabó lascia il gruppo per incidere come
@@ -41,6 +49,9 @@ con Ron Carter, Chico Hamilton, Willie Bobo e Victor Pantoja. In
 fanno da base alla chitarra. Nel 1970 il gruppo di Carlos Santana unisce il brano a
 *Black Magic Woman* in *Abraxas*. Una figura nata in un piccolo
 gruppo jazz arriva così al pubblico del rock. [#spellbinder]_
+
+.. index::
+   single: Burton, Gary
 
 Coryell arriva a New York nel 1965. Con i Free Spirits sperimenta
 come inserire l'improvvisazione nelle canzoni rock. Il gruppo pubblica
@@ -126,6 +137,9 @@ plettro e le dita decidono quanto se ne sente l'attacco. [#fender]_
 Miles Davis e la chitarra elettrica
 -----------------------------------
 
+.. index::
+   single: Benson, George
+
 Miles Davis ha già provato la chitarra in studio prima di
 incontrare McLaughlin. Il 4 dicembre 1967 Joe Beck suona in *Circle
 in the Round*. Nelle sedute del gennaio e del febbraio 1968 passano
@@ -134,12 +148,20 @@ anche Bucky Pizzarelli e **George Benson**, che il 16 gennaio incide
 successivi Davis dà più spazio alle tastiere elettriche e, secondo
 la seduta, affianca il basso elettrico al contrabbasso. [#silentway]_
 
+.. index::
+   single: McLaughlin, John
+
 **John McLaughlin** arriva a New York all'inizio del 1969 per
 suonare con Tony Williams. A Londra aveva già lavorato nel jazz,
 nel *rhythm and blues* e nelle sedute pop. Nel giro di pochi mesi
 suona sia nel gruppo di Williams sia in studio con Davis, in due
 contesti che gli chiedono attacchi e dinamiche molto diverse.
 [#mclaughlin]_
+
+.. index::
+   single: Corea, Chick
+   single: Holland, Dave
+   single: Zawinul, Joe
 
 Il 18 febbraio 1969 McLaughlin partecipa alla seduta di *In a
 Silent Way*, con Davis, Wayne Shorter al sax soprano, Herbie
@@ -150,6 +172,9 @@ la chitarra cambiano il colore e la densità della musica sopra
 quella pulsazione. Il produttore **Teo Macero** rimonta i nastri
 per costruire le due facciate. Il ritorno di una sezione già
 ascoltata fa parte della forma del disco. [#silentway]_
+
+.. index::
+   single: Cobham, Billy
 
 Nell'agosto dello stesso anno Davis registra *Bitches Brew*,
 pubblicato nel 1970. L'organico cambia da una seduta all'altra:
@@ -178,11 +203,19 @@ coesistere nella stessa formazione. [#silentway]_
 Tony Williams Lifetime
 ----------------------
 
+.. index::
+   single: Tony Williams Lifetime
+   single: Williams, Tony
+   single: Young, Larry
+
 La **Tony Williams Lifetime** nasce con tre strumenti
 già familiari al lettore del capitolo precedente: batteria, organo
 e chitarra. All'Hammond c'è **Larry Young**, che aveva inciso per
 Blue Note con Grant Green. Nel maggio 1969 il trio registra
 *Emergency!* agli Olmsted Sound Studios di New York. [#lifetime]_
+
+.. index::
+   single: Bruce, Jack
 
 Il rapporto con il trio *soul jazz* si sente nelle parti gravi che
 Young può sostenere mentre chitarra e organo si spartiscono gli
@@ -195,6 +228,10 @@ lasciare ancora più spazio al registro medio. [#lifetime]_
 
 La Mahavishnu Orchestra
 -----------------------
+
+.. index::
+   single: Hammer, Jan
+   single: Mahavishnu Orchestra
 
 Nel 1971 McLaughlin forma la **Mahavishnu Orchestra** con Jan
 Hammer alle tastiere, Jerry Goodman al violino, Rick Laird al
@@ -222,6 +259,9 @@ come nella foto di Monaco del 1973. Il manico a dodici corde dà agli
 arpeggi più risonanze; quello a sei serve alle linee soliste. Così
 il chitarrista può cambiare timbro senza cambiare strumento.
 
+.. index::
+   single: Return to Forever
+
 Negli stessi anni **Return to Forever**, guidato da Chick Corea,
 mette la chitarra in un diverso equilibrio con le tastiere. In
 *Hymn of the Seventh Galaxy* (1973) suona Bill Connors. In
@@ -236,6 +276,9 @@ là dove la prima Mahavishnu dispone anche del violino. [#rtf]_
    :alt: Copertina dell'LP Birds of Fire della Mahavishnu Orchestra
 
    Copertina dell'LP *Birds of Fire* (Columbia, 1973), mostrata nel video del canale Mahavishnu Orchestra (Topic).
+
+.. index::
+   single: Shakti
 
 Dopo lo scioglimento della prima Mahavishnu alla fine del 1973,
 McLaughlin riprende il nome con altri musicisti. A metà decennio
@@ -256,12 +299,18 @@ tabla e ghatam. [#shakti]_
 Funk e soul jazz
 ----------------
 
+.. index::
+   single: Brown, James
+
 Nel *funk* di James Brown, basso, batteria, chitarra e fiati
 possono ripetere figure diverse all'interno dello stesso ciclo.
 L'accento sul primo movimento, il cosiddetto *one*, aiuta a
 sentire il ritorno della battuta anche quando le singole figure
 spostano gli accenti. Una chitarra può avere un compito quasi
 percussivo, fatto di colpi brevi e corde smorzate. [#funk]_
+
+.. index::
+   single: Green, Grant
 
 **Grant Green** torna a incidere per Blue Note nel 1969. Nel
 trio del capitolo precedente il grave veniva dall'Hammond di
@@ -273,6 +322,10 @@ In :ref:`Ain't It Funky Now <ascolto-funky-now>`, di James Brown,
 Green può ripetere una breve frase blues e farla risaltare
 cambiando una nota o spostando un accento. Blue Note pubblica
 il brano anche su 45 giri in due parti. [#green]_
+
+.. index::
+   single: Sounds of Liberation
+   single: Sudler, Monnette
 
 A Filadelfia, nei primi Settanta, **Monnette Sudler** suona con i
 **Sounds of Liberation**, un gruppo che unisce *free jazz*, *funk* e
@@ -324,6 +377,9 @@ diverso di dare alla chitarra jazz accesso alla radio pop. [#benson]_
 Allan Holdsworth e il legato
 ----------------------------
 
+.. index::
+   single: Holdsworth, Allan
+
 Dopo aver suonato in Gran Bretagna con i Soft Machine,
 **Allan Holdsworth** entra nella **New Tony Williams Lifetime**.
 Con lui ci sono Alan Pasqua alle tastiere e Tony Newton al basso
@@ -350,6 +406,9 @@ controller a forma di chitarra per sintetizzatori. [#holdsworth]_
 ECM e le scene europee
 ----------------------
 
+.. index::
+   single: Rypdal, Terje
+
 Nel 1969 **Manfred Eicher** fonda la **ECM** a Monaco di Baviera.
 Il catalogo riunisce musicisti europei e statunitensi e documenta
 diversi modi di mettere la chitarra elettrica in un piccolo
@@ -358,11 +417,17 @@ di Jan Garbarek, incide il suo primo album per ECM nel 1971.
 Sfrutta il suono lungo della chitarra anche in passaggi radi,
 dove ogni ingresso acquista peso. [#ecm]_
 
+.. index::
+   single: Abercrombie, John
+
 In *Timeless*, inciso nel 1974, **John Abercrombie** ritrova una
 formazione di chitarra, tastiere e batteria con Jan Hammer e Jack
 DeJohnette. Il brano che dà il titolo al disco dà spazio alle
 note tenute e agli ingressi graduali della chitarra, un altro uso
 dell'elettricità rispetto alla densità di *Emergency!*. [#abercrombie]_
+
+.. index::
+   single: Metheny, Pat
 
 **Pat Metheny** incide per ECM nel gruppo di Gary Burton e nel
 dicembre 1975 registra a Ludwigsburg il suo primo album di
@@ -382,6 +447,10 @@ si muove anche come voce melodica. [#metheny]_
 Da Tokyo a New York
 -------------------
 
+.. index::
+   single: Mainieri, Mike
+   single: Watanabe, Kazumi
+
 In Giappone la *fusion* cresce attraverso circuiti propri. Nel
 1979 il chitarrista **Kazumi Watanabe** forma i Kylyn con Ryuichi
 Sakamoto, Akiko Yano e Shuichi «Ponta» Murakami. In autunno
@@ -399,6 +468,10 @@ turnisti della *fusion* newyorkese. [#watanabe]_
 Gli anni Ottanta: chitarra sintetizzatore e Miles Davis
 -------------------------------------------------------
 
+.. index::
+   single: Mays, Lyle
+   single: Pat Metheny Group
+
 Nel 1977 **Pat Metheny** e il tastierista **Lyle Mays** formano
 il Pat Metheny Group. Nell'ottobre 1981 il gruppo incide
 *Offramp* al Power Station di New York con Steve Rodby, Danny
@@ -412,6 +485,9 @@ La chitarra può così sostenere una melodia sopra il gruppo con
 un timbro che ricorda un fiato. *Offramp*, pubblicato nel 1982,
 vince il Grammy per la migliore esecuzione di *jazz fusion*.
 [#offramp]_
+
+.. index::
+   single: Scofield, John
 
 **John Scofield** passa per i gruppi di Billy Cobham e George
 Duke e per quello di Gary Burton. Dal 1982 lavora con Miles
@@ -444,6 +520,10 @@ qualche istante dal centro armonico del riff. L'album esce nel
 Studio, radio e *smooth jazz*
 -----------------------------
 
+.. index::
+   single: Carlton, Larry
+   single: Steely Dan
+
 Negli anni Settanta Los Angeles ha una delle più grandi comunità di
 musicisti di studio. **Larry Carlton**, nato a Torrance, in
 California, il 2 marzo 1948, suona in centinaia di sedute, per Joni
@@ -468,6 +548,10 @@ strumenti principali del genere: suona la melodia sopra basi di
 tastiere e batteria, spesso con un suono pulito, poco distorto e
 molto riverberato. [#ktwv]_
 
+.. index::
+   single: Fourplay
+   single: Loeb, Chuck
+
 Nel 1991 il tastierista Bob James fonda i Fourplay con il
 chitarrista Lee Ritenour, un altro musicista di studio di Los
 Angeles; nel 1997 Larry Carlton prende il suo posto. Carlton aveva
@@ -488,6 +572,11 @@ chitarristi passano dal Guitar Institute of Technology (GIT) di
 Hollywood, una scuola dedicata alla chitarra moderna.
 [#gambale]_
 
+.. index::
+   single: Chick Corea Elektric Band
+   single: Henderson, Scott
+   single: Tribal Tech
+
 **Scott Henderson**, nato a West Palm Beach, in Florida, il 26
 agosto 1954, suona con il violinista Jean-Luc Ponty e nel 1984 fonda
 i **Tribal Tech** con il bassista Gary Willis. Nel 1986 entra nella
@@ -495,6 +584,9 @@ Elektric Band di Chick Corea, che lascia dopo pochi mesi; dal 1989
 al 1992 suona con lo Zawinul Syndicate del tastierista Joe Zawinul.
 Nei suoi assoli il blues convive con un suono distorto da chitarra
 rock. [#henderson]_ [#tribaltech]_
+
+.. index::
+   single: Gambale, Frank
 
 **Frank Gambale**, nato in Australia il 22 dicembre 1958 e cresciuto
 a Canberra, si diploma al GIT e ci insegna dal 1984 al 1986. Nel 1987

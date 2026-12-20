@@ -28,6 +28,10 @@ Alla fine trovi nove ascolti guidati e un piccolo glossario.
 Dal banjo alla chitarra
 -----------------------
 
+.. index::
+   single: Armstrong, Louis
+   single: Oliver, King
+
 Nelle orchestre di New Orleans che incidono a Chicago nei primi anni
 Venti il banjo fa parte della sezione ritmica insieme al pianoforte, alla
 batteria e spesso al basso tuba. Suona gli accordi su ogni movimento o
@@ -38,6 +42,10 @@ Richmond, nell'Indiana. Al banjo c'è Bill Johnson, che nel gruppo suona
 anche il contrabbasso. [#oliver]_ In :ref:`Dipper Mouth Blues
 <ascolto-dipper>` il banjo non prende assoli. Il suo compito è tenere
 il passo sotto le tre voci che si intrecciano davanti.
+
+.. index::
+   single: Scott, Bud
+   single: St. Cyr, Johnny
 
 Molti banjoisti di quegli anni suonano anche la chitarra e passano da
 uno strumento all'altro secondo l'ingaggio. **Johnny St. Cyr**, di New
@@ -56,6 +64,10 @@ Gives to Me*. [#scott]_
    :alt: Ritratto di Johnny St. Cyr in giacca e papillon
 
    Johnny St. Cyr nel 1919, negli anni dei battelli sul Mississippi con l'orchestra di Fate Marable. Autore sconosciuto, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Johnny_St_Cyr_(1919).jpg>`__.
+
+.. index::
+   single: Ellington, Duke
+   single: Guy, Fred
 
 La sostituzione avviene nel corso di una decina d'anni e non segue un
 calendario unico. Alcune orchestre tengono il banjo fino ai primi anni
@@ -139,6 +151,9 @@ alla radio e sui dischi. [#lucas]_
 Nick Lucas: la chitarra sola su disco
 -------------------------------------
 
+.. index::
+   single: Lucas, Nick
+
 **Nick Lucas** nasce nel 1897 nel New Jersey, da una famiglia
 di origine italiana, e impara giovanissimo chitarra, mandolino e banjo.
 Nel 1922 incide per la Pathé due brani per chitarra con
@@ -167,6 +182,10 @@ di registrazione con un cantante. [#lucas]_
 Eddie Lang
 ----------
 
+.. index::
+   single: Lang, Eddie
+   single: Venuti, Joe
+
 **Eddie Lang** è il nome d'arte di Salvatore Massaro, nato a
 Filadelfia nel 1902 da una famiglia di origine italiana. Il padre
 costruisce banjo e chitarre. Lang studia violino da bambino, poi passa
@@ -182,6 +201,9 @@ dell'epoca e quelle successive gli attribuiscono un ruolo importante nel
 passaggio dal banjo alla chitarra: molti banjoisti, sentendolo, decidono
 di cambiare strumento. [#lang]_
 
+.. index::
+   single: Quintette du Hot Club de France
+
 Con Venuti incide dal 1926 una serie di duetti per violino e chitarra.
 In :ref:`Stringing the Blues <ascolto-stringing>` i due strumenti si
 scambiano i ruoli: mentre uno suona la melodia, l'altro accompagna, poi
@@ -190,6 +212,9 @@ stanno di solito sullo sfondo, reggono da soli un intero disco. Otto anni
 prima del Quintette du Hot Club de France, il duo mostra che un gruppo di
 soli strumenti a corda può suonare jazz. Venuti e Lang allargano poi il gruppo con
 altri musicisti, come Blue Four e come All Star Orchestra.
+
+.. index::
+   single: Trumbauer, Frankie
 
 Lang suona anche come accompagnatore in moltissime incisioni di altri.
 Il 4 febbraio 1927 è in studio con l'orchestra del sassofonista Frankie
@@ -210,6 +235,9 @@ Il pianoforte accompagna e lascia a Lang il primo piano. Rispetto ai
 brani di Lucas di cinque anni prima, si sente un linguaggio più vicino al
 jazz, con accenti spostati e frasi che ricordano il blues.
 
+.. index::
+   single: Whiteman, Paul
+
 Dal 1929 Lang suona nell'orchestra di Paul Whiteman, la più famosa
 orchestra da ballo degli Stati Uniti. Compare nel film *King of Jazz*
 del 1930, in duo con Venuti. Negli ultimi anni accompagna regolarmente
@@ -219,6 +247,9 @@ le fonti non concordano sulla causa precisa della morte. [#lang]_
 
 Lonnie Johnson
 --------------
+
+.. index::
+   single: Johnson, Lonnie
 
 **Lonnie Johnson** nasce a New Orleans, in una famiglia di musicisti.
 Suona violino e chitarra; all'inizio degli anni Venti si trasferisce a
@@ -266,6 +297,9 @@ tenere il tempo. [#mooche]_
 Due chitarre, un nome falso
 ---------------------------
 
+.. index::
+   see: Dunn, Blind Willie; Lang, Eddie
+
 Fra il novembre 1928 e il 1929 Johnson e Lang incidono per la OKeh una
 serie di duetti per due chitarre. Sulle etichette dei dischi Lang
 compare con lo pseudonimo **Blind Willie Dunn**. [#duetti]_ Molte
@@ -292,6 +326,11 @@ registrazione e alla radio, dove servono musicisti capaci di leggere la
 musica e di adattarsi a stili diversi nella stessa giornata. A New York
 questo mercato offre lavoro a molti ex banjoisti che passano alla
 chitarra.
+
+.. index::
+   single: Kress, Carl
+   single: McDonough, Dick
+   single: Victor, Frank
 
 **Dick McDonough**, nato nel 1904, comincia con banjo e mandolino e alla
 metà degli anni Venti, nell'orchestra di Ross Gorman, passa
@@ -329,6 +368,9 @@ lavorare in studio e alla radio per altri trent'anni.
 
    Carl Kress a New York nel giugno 1947. Foto di William P. Gottlieb, pubblico dominio, Library of Congress, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Carl_Kress,_June_1947_(Gottlieb_13331).jpg>`__.
 
+.. index::
+   single: Quinn, Snoozer
+
 Il caso di **Snoozer Quinn** mostra il limite di questa situazione.
 Chitarrista di Bogalusa, in Louisiana, Quinn viene assunto da Paul
 Whiteman a New Orleans alla fine del 1928 e lo segue per alcuni mesi.
@@ -342,6 +384,9 @@ colleghi resta così una documentazione molto parziale. [#quinn]_
    :alt: Un violino e una chitarra acustica appoggiati su supporti
 
    Il violino e la chitarra di Snoozer Quinn, ancora della famiglia, esposti nel 2010 durante una presentazione al Old U.S. Mint di New Orleans. Foto di Infrogmation of New Orleans, `CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Snoozer_Quinn_Violin_and_Guitar.JPG>`__.
+
+.. index::
+   single: Smeck, Roy
 
 Anche il cinema sonoro porta la chitarra davanti al pubblico. Il 6
 agosto 1926 il programma della prima del film *Don Juan*, il primo con
@@ -358,6 +403,9 @@ fare con uno strumento a corde. [#smeck]_
 
    Roy Smeck in un fotogramma di *His Pastimes* (Vitaphone, 1926). Warner Bros./Vitaphone, pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:HisPastimes.jpg>`__.
 
+.. index::
+   single: Van Eps, George
+
 Negli stessi anni comincia a lavorare **George Van Eps**, figlio del
 banjoista Fred Van Eps. Passa dal banjo alla chitarra e nel 1934 entra
 nell'orchestra di Benny Goodman. Il suo modo di suonare accordi e linee
@@ -366,6 +414,9 @@ di cui si parla nel capitolo 8. [#vaneps]_
 
 Fuori dagli Stati Uniti
 -----------------------
+
+.. index::
+   single: Reinhardt, Django
 
 La strada dal banjo alla chitarra si percorre anche in Europa e in
 America Latina. A Parigi il giovane **Django Reinhardt** incide per la
@@ -376,6 +427,9 @@ all'inizio di novembre del 1928 un incendio nella sua roulotte gli
 lesiona gravemente la mano sinistra. Quando torna a suonare, lo fa con
 la chitarra. Il capitolo 3 racconta come da qui nasca il Quintette du Hot
 Club de France. [#django]_
+
+.. index::
+   single: Alemán, Oscar
 
 L'argentino **Oscar Alemán** comincia in Brasile, a metà degli anni
 Venti, in duo con il chitarrista brasiliano Gastón Bueno Lobo: si

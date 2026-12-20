@@ -52,6 +52,9 @@ La scena attuale non comincia da zero. Molti chitarristi incontrati
 nei capitoli precedenti continuano a incidere, e alcuni cambiano
 strada proprio in questi anni.
 
+.. index::
+   single: Frisell, Bill
+
 **Bill Frisell**, che nel :ref:`capitolo sul post-bop
 <capitolo-post-bop>` portava canzoni americane e *country* nel
 trio, incide nel 2014 *Guitar in the Space Age!* per la Okeh, un
@@ -61,6 +64,9 @@ Petra Haden e Luke Bergman e il violoncello di Hank Roberts. Seguono
 il trio di *Valentine* (2020), con Thomas Morgan e Rudy Royston,
 *Four* (2022) e *Orchestras* (2024), dove il trio suona con
 un'orchestra e con un ensemble da camera. [#frisell]_
+
+.. index::
+   single: Scofield, John
 
 **John Scofield**, protagonista del :ref:`capitolo sull'elettricità
 espansa <capitolo-elettricita>`, vince nel 2017 il Grammy
@@ -91,6 +97,9 @@ nel percorso d'autore di Pratica. [#scofield]_ [#scofield-solo]_
    `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:John_Scofield_Kongsberg_Jazzfestival_2017_%28190550%29.jpg>`__.
 
+.. index::
+   single: Stern, Mike
+
 La storia di **Mike Stern**, che nel :ref:`capitolo precedente
 <capitolo-nuove-generazioni>` suonava ogni settimana al 55 Bar,
 mostra quanto il mestiere dipenda anche dal corpo. Il 3 luglio 2016,
@@ -118,6 +127,11 @@ della mano destra, su cui si basava il suo fraseggio, sono ancora
 lì. Nel 2024 Stern torna agli standard e alle canzoni con *Echoes
 (and Other Songs)*, uscito per la Mack Avenue. [#stern]_
 
+.. index::
+   single: Metheny, Pat
+   single: Pizzarelli, Bucky
+   single: Pizzarelli, John
+
 Anche la linea che continua lo *swing* e il *bop* della chitarra
 acustica e semiacustica resta viva. **John Pizzarelli**, figlio del
 chitarrista Bucky Pizzarelli e come lui interprete della chitarra a
@@ -139,6 +153,10 @@ Solo Guitar Takes on Pat Metheny* (Ghostlight, 2021). [#pizzarelli]_
    `CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:John_Pizzarelli-2.jpg>`__.
 
+.. index::
+   single: Reinhardt, Django
+   single: Vignola, Frank
+
 **Frank Vignola**, nato nel 1965, viene dalla stessa tradizione e dal
 jazz manouche di Django Reinhardt. Negli anni Dieci incide in duo
 con il chitarrista Vinny Raniolo (*Melody Magic*, 2013, e *Swing
@@ -154,6 +172,9 @@ brano. [#vignola]_
    `CC BY 2.0 <https://creativecommons.org/licenses/by/2.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Frank_Vignola.jpg>`__.
 
+.. index::
+   single: Bruno, Jimmy
+
 Il caso di **Jimmy Bruno**, chitarrista di Filadelfia, mostra un
 altro cambiamento: l'insegnamento passa in rete. Nel maggio del
 2007 nasce il Jimmy Bruno Guitar Institute, una scuola su Internet
@@ -163,6 +184,9 @@ sito e in seguito pubblica anche video gratuiti su YouTube.
 La rete serve sia a mostrare una tecnica sia a dare un riscontro
 individuale a chi si registra mentre suona. [#bruno]_
 
+.. index::
+   single: Lage, Julian
+
 In *View with a Room* (Blue Note, 2022) Julian Lage invita
 Bill Frisell a suonare con il suo trio. La seconda chitarra amplia
 le possibilità dell'arrangiamento: può tenere una voce interna
@@ -171,6 +195,9 @@ mentre l'altra espone la melodia, oppure muoversi in risposta.
 
 Gilad Hekselman: da Kfar Saba a New York
 ----------------------------------------
+
+.. index::
+   single: Hekselman, Gilad
 
 **Gilad Hekselman** nasce a Kfar Saba, in Israele, il 3 febbraio
 1983. Nel 2004 si trasferisce a New York con una borsa di studio
@@ -201,6 +228,10 @@ melodia. [#heartswide]_
 Nir Felder: fra jazz, Broadway e televisione
 --------------------------------------------
 
+.. index::
+   single: Felder, Nir
+   single: Hendrix, Jimi
+
 **Nir Felder** appartiene alla stessa generazione di Hekselman, ma il
 suo percorso mostra un'altra faccia del mestiere a New York. Nasce
 il 30 dicembre 1982 nel quartiere di Washington Heights, a
@@ -209,6 +240,9 @@ Hartsdale e poi a Katonah. Dal 2001 al 2005 studia a Berklee, dove
 riceve fra l'altro il premio intitolato a Jimi Hendrix. Suona quasi
 sempre una Fender Stratocaster costruita in Messico nel 1995, che ha
 comprato a tredici anni. [#felder]_
+
+.. index::
+   single: Smith, Nate
 
 Nel settembre 2010 la radio pubblica statunitense NPR lo presenta
 come «il prossimo grande chitarrista jazz». A quel punto Felder ha
@@ -235,6 +269,9 @@ studio, palco e insegnamento. [#felder]_
 Jonathan Kreisberg e l'organo di Lonnie Smith
 ---------------------------------------------
 
+.. index::
+   single: Kreisberg, Jonathan
+
 Nel :ref:`capitolo precedente <capitolo-nuove-generazioni>`
 **Jonathan Kreisberg** incideva per la Criss Cross. Negli anni Dieci
 torna alla sua etichetta, New for Now Music, con *Shadowless* (2011),
@@ -242,6 +279,11 @@ torna alla sua etichetta, New for Now Music, con *Shadowless* (2011),
 Spirits: JKQ Live!* (2019). In :ref:`Nice Work If You Can Get It
 <ascolto-nice-work>`, da *Shadowless*, prende uno standard di
 Gershwin e ne cambia di continuo il metro. [#kreisberg]_ [#nicework]_
+
+.. index::
+   single: Bernstein, Peter
+   single: Green, Grant
+   single: Smith, Lonnie
 
 Nello stesso periodo Kreisberg diventa il chitarrista
 dell'organista **Lonnie Smith**. Dopo *Spiral* (Palmetto, 2010) e *The
@@ -260,6 +302,10 @@ etichetta. [#kreisberg]_
 Il 55 Bar: gli ultimi anni
 --------------------------
 
+.. index::
+   single: DICE
+   single: Rogers, Adam
+
 Il 55 Bar, dove nel capitolo precedente Mike Stern e Wayne Krantz
 tenevano le loro serate, resta negli anni Dieci un punto di
 riferimento per il jazz elettrico. **Adam Rogers** vi suona con
@@ -271,6 +317,9 @@ la chitarra distorta e il basso elettrico prendono il posto del
 quartetto acustico dei dischi Criss Cross. Il primo disco del trio,
 *Dice*, esce nel 2017 per l'etichetta di Rogers, Adraj. Nel 2022
 Rogers è in tournée con gli Steely Dan. [#rogers]_ [#power-soul]_
+
+.. index::
+   single: Noy, Oz
 
 **Oz Noy**, che nel capitolo precedente teneva una serata fissa alla
 Bitter End, continua a incidere per la Abstract Logix dischi che
@@ -293,11 +342,18 @@ aveva provato i suoi brani ogni settimana davanti a un pubblico.
 La tradizione come lingua viva
 ------------------------------
 
+.. index::
+   single: DeFrancesco, Joey
+   single: Harris, Barry
+
 Accanto alle sperimentazioni, una generazione di chitarristi nati fra
 gli anni Ottanta e Novanta riprende il *bebop*, il blues e il trio
 con organo. Il legame passa anche per rapporti diretti: dal
 seminario di Barry Harris frequentato da Pasquale Grasso al lavoro
 di Dan Wilson nel gruppo di Joey DeFrancesco.
+
+.. index::
+   single: Grasso, Pasquale
 
 **Pasquale Grasso** nasce ad Ariano Irpino, in Campania, il 19
 ottobre 1988. Studia chitarra classica al conservatorio di Bologna
@@ -312,6 +368,10 @@ incide dischi in solo e in trio, fra cui *Pasquale Plays Duke*
 della cantante Samara Joy, che vince il Grammy come miglior album
 jazz vocale. [#grasso]_ [#grasso-duke]_
 
+.. index::
+   single: McBride, Christian
+   single: Wilson, Dan
+
 **Dan Wilson** viene da Akron, nell'Ohio. Entra nel gruppo
 dell'organista Joey DeFrancesco e va in tournée con il contrabbassista Christian McBride.
 McBride coproduce i suoi dischi per Brother Mister, la sua etichetta
@@ -321,6 +381,9 @@ religioso, *Hold to God's Unchanging Hand*. Il disco nasce in un
 periodo di lutti, fra cui la morte di DeFrancesco nel 2022, e si apre
 con un suo messaggio in segreteria telefonica. [#wilson]_
 
+.. index::
+   single: Alexander, Cecil
+
 **Cecil Alexander** viene da Muskegon, nel Michigan. Si diploma in
 composizione jazz a Berklee nel 2016 e prende un master alla William
 Paterson University nel 2019. Vince nel 2017 il concorso per
@@ -329,6 +392,9 @@ Theory di Lee Ritenour. Dal 2021 insegna a Berklee. Il suo primo
 disco, *Introducing Cecil Alexander* (23 settembre 2022), esce per
 Heartcore, l'etichetta berlinese di Kurt Rosenwinkel: un trio con
 organo e batteria, con un arrangiamento di Ellington. [#alexander]_
+
+.. index::
+   single: Gould, Jocelyn
 
 Lo stesso concorso del Wilson Center, l'anno dopo, premia la canadese
 **Jocelyn Gould**. Cresciuta a Winnipeg, Gould suona da ragazza la
@@ -350,12 +416,18 @@ Seguono, in proprio, *Golden Hour* (2022), *Sonic Bouquet* (2023),
 chitarra prende l'assolo dopo la tromba e il trombone, come in un
 quintetto *hard bop*. [#gould]_ [#gould-bio]_ [#elegant]_
 
+.. index::
+   single: Stryker, Dave
+
 Anche **Dave Stryker**, incontrato nel :ref:`capitolo sul post-bop
 <capitolo-post-bop>`, pubblica *Eight Track* (2014) per la propria
 etichetta, Strikezone. Riprende canzoni pop e soul degli anni
 Settanta, quelle delle cartucce a otto piste, con il suo trio con
 organo e il vibrafono di Stefon Harris. Seguono
 altri due volumi con lo stesso titolo. [#stryker-eight]_
+
+.. index::
+   single: Broom, Bobby
 
 Anche **Bobby Broom**, che nel :ref:`capitolo precedente
 <capitolo-nuove-generazioni>` aveva portato la tradizione a Chicago,
@@ -367,6 +439,10 @@ della classifica jazz delle radio universitarie statunitensi. Nel
 con cui pubblica nel 2024 il disco dal vivo *Jamalot*; nel 2022 era
 uscito *Keyed Up*, il suo quattordicesimo disco da leader.
 [#broom]_
+
+.. index::
+   single: Cow Bop
+   single: Forman, Bruce
 
 **Bruce Forman** prosegue invece con **Cow Bop** l'incontro fra
 *bebop* e *western swing*: *Route 66* (2008), *Too Hick for the Room*
@@ -387,6 +463,9 @@ all'altro in aula oltre che sul palco.
 Jeff Parker: Chicago, Los Angeles e il campionatore
 ---------------------------------------------------
 
+.. index::
+   single: Parker, Jeff
+
 **Jeff Parker** nasce in Connecticut e cresce a Hampton, in
 Virginia. A Chicago diventa negli anni Novanta il chitarrista dei
 Tortoise, un gruppo strumentale che mescola rock, jazz ed
@@ -401,6 +480,10 @@ il suo primo disco solista dal trasloco. [#parker]_
    Jeff Parker nel luglio 2018. Foto di TonyTheTiger,
    `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:20180719_Jeff_Parker.jpg>`__.
+
+.. index::
+   single: Bellerose, Jay
+   single: Johnson, Josh
 
 *The New Breed* esce il 24 giugno 2016 per International Anthem,
 un'etichetta di Chicago nata intorno al 2014 dalle serate di jazz
@@ -427,6 +510,11 @@ lavoro dei gruppi al 55 Bar e a Smalls nel
 
 Miles Okazaki: il ritmo come forma
 ----------------------------------
+
+.. index::
+   single: Coleman, Steve
+   single: Five Elements
+   single: Okazaki, Miles
 
 **Miles Okazaki** nasce nel 1974 a Port Townsend, nello stato di
 Washington, e comincia a sei anni con la chitarra classica. Dopo la
@@ -465,6 +553,10 @@ anche alle spiegazioni di Okazaki sugli arrangiamenti. [#work]_
 Camila Meza: canzone, chitarra e archi
 --------------------------------------
 
+.. index::
+   single: Keberle, Ryan
+   single: Meza, Camila
+
 **Camila Meza** nasce a Santiago del Cile il 22 luglio 1985. Lavora
 nella scena jazz della sua città e nel 2009 si trasferisce a New
 York per studiare alla New School con Peter Bernstein, Vic Juris e
@@ -481,6 +573,10 @@ Fabian Almazan. [#meza]_
    il gruppo di Ryan Keberle. Foto di Zirconium91,
    `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Camila_Meza_in_Aoyama_2017.jpg>`__.
+
+.. index::
+   single: Nectar Orchestra
+   single: Weisenberg, Noam
 
 Con la Nectar Orchestra Meza mette insieme un quartetto jazz
 (chitarra, pianoforte, contrabbasso, batteria) e un quartetto
@@ -511,12 +607,20 @@ donne e persone che incontrano ostacoli economici.
 Tomorrow's Warriors organizza *jam session*, corsi e gruppi
 stabili. [#warriors]_
 
+.. index::
+   single: Kinoshi, Cassie
+   single: Tetteh, Shirley
+
 **Shirley Tetteh** arriva alle *jam session* di Tomorrow's Warriors
 verso i diciotto anni, alla fine degli anni Duemila. Non frequenta
 un conservatorio: per lei l'organizzazione fa da scuola e da
 palestra. Suona nei Maisha, nel SEED Ensemble della sassofonista
 Cassie Kinoshi e con la cantante Zara McFarlane, e guida un proprio
 progetto, Nardeydey. [#tetteh]_
+
+.. index::
+   single: Garcia, Nubya
+   single: Nérija
 
 **Nérija** nasce da un'iniziativa di Tomorrow's Warriors per
 incoraggiare le giovani donne a suonare jazz. Il gruppo ha sette
@@ -540,6 +644,9 @@ nessuno le sta facendo spazio per un assolo. [#blume]_
 
 Hedvig Mollestad: il jazz e il rock pesante
 -------------------------------------------
+
+.. index::
+   single: Mollestad, Hedvig
 
 **Hedvig Mollestad** nasce ad Ålesund, in Norvegia, il 4 febbraio
 1982, e si diploma all'Accademia norvegese di musica di Oslo. Nel
@@ -572,6 +679,9 @@ greca: Echidna è la madre dei mostri. [#ekhidna]_
 Jakob Bro: il suono come spazio
 -------------------------------
 
+.. index::
+   single: Bro, Jakob
+
 **Jakob Bro** nasce in Danimarca l'11 aprile 1978. A New York suona
 nell'Electric Bebop Band del batterista Paul Motian e nel quintetto
 del trombettista polacco Tomasz Stańko, con cui incide *Dark Eyes*
@@ -590,6 +700,10 @@ volumi bassi: la melodia emerge lentamente da un fondo sospeso.
    `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Jakob-Bro-solo_photo-Soren-Lynggaard-dec-24.jpg>`__.
 
+.. index::
+   single: Henriksen, Arve
+   single: Rossy, Jorge
+
 *Uma Elmo* (ECM, 12 febbraio 2021) riunisce un trio senza basso:
 Bro, il trombettista norvegese Arve Henriksen e il batterista
 spagnolo Jorge Rossy, a lungo nel trio di Brad Mehldau. I tre non
@@ -602,6 +716,9 @@ Pigeons*). [#umaelmo]_
 
 Julian Lage alla Blue Note
 --------------------------
+
+.. index::
+   single: Wollesen, Kenny
 
 Nel :ref:`capitolo precedente <capitolo-nuove-generazioni>` Julian
 Lage esordiva con *Sounding Point* (2009). Negli anni Dieci incide
@@ -632,6 +749,9 @@ dall'organo lasci spazio agli attacchi brevi della chitarra.
 Mary Halvorson: la compositrice
 -------------------------------
 
+.. index::
+   single: Halvorson, Mary
+
 Dopo il trio di *Dragon's Head* (vedi il :ref:`capitolo precedente
 <capitolo-nuove-generazioni>`), **Mary Halvorson** scrive per
 formazioni sempre più ampie: un quintetto, un settetto, un ottetto,
@@ -639,6 +759,9 @@ e poi Code Girl (2018), un gruppo con la voce. Il 25 settembre
 2019 la Fondazione MacArthur le assegna una delle sue borse, che
 premiano persone dalla creatività eccezionale con un contributo
 senza vincoli. In quel momento insegna alla New School. [#macarthur]_
+
+.. index::
+   single: Mivos Quartet
 
 Nel 2020, con i concerti sospesi, Halvorson si mette a scrivere con
 la chitarra, una matita, la carta da musica e il computer. Studia
@@ -672,6 +795,9 @@ scrittura. [#about-ghosts]_
 Matteo Mancuso: da Palermo a YouTube
 ------------------------------------
 
+.. index::
+   single: Mancuso, Matteo
+
 **Matteo Mancuso** nasce a Palermo il 22 novembre 1996. Comincia a
 dieci anni con il padre, Vincenzo, chitarrista e produttore. Studia
 chitarra classica e flauto al liceo musicale e nel 2022 si diploma in
@@ -702,6 +828,10 @@ manouche francese. Il loro modo di suonare viene da Django, ma
 comprende anche le armonie del jazz moderno, il rock e la chitarra
 classica.
 
+.. index::
+   single: Gresset, Rocky
+   single: Moignard, Adrien
+
 **Adrien Moignard** comincia a dodici anni da autodidatta, con il
 rock e il blues; a sedici scopre la musica di Django Reinhardt.
 Nel 2012 pubblica con **Rocky Gresset**, compagno del progetto
@@ -711,6 +841,10 @@ Moignard incide con un proprio trio e, nel 2023, *Django's Songs*
 con il contrabbassista Diego Imbert. Nel 2017 il collettivo torna con
 *Anniversary Songs, Vol. 3*, a cui partecipa anche Antoine Boyer.
 [#moignard]_ [#entre-actes]_ [#selmer-vol3]_
+
+.. index::
+   single: Boyer, Antoine
+   single: Samuelito
 
 **Antoine Boyer** studia con due maestri della tradizione manouche,
 Mandino Reinhardt e Francis Alfred Moerman, e poi chitarra classica
@@ -723,6 +857,9 @@ chitarra manouche e quella flamenca si scambiano melodia e
 accompagnamento. Boyer è anche ospite di Matteo Mancuso in
 :ref:`Isla Feliz <ascolto-isla-feliz>`. [#boyer]_
 
+.. index::
+   single: Stephan, Joscho
+
 I due chitarristi venuti al jazz manouche da fuori, incontrati nel
 :ref:`capitolo precedente <capitolo-nuove-generazioni>`, prendono
 strade diverse. **Joscho Stephan** resta dentro lo stile e lo mette a
@@ -731,6 +868,9 @@ Heroes* (2015) suona con l'australiano Tommy Emmanuel, con Stochelo
 Rosenberg e con Biréli Lagrène; seguono *Paris-Berlin* (2018) e
 *Transatlantic Guitar Trio* (2020), con i chitarristi Richard Smith e
 Rory Hoffman. [#joscho]_
+
+.. index::
+   single: Öberg, Andreas
 
 **Andreas Öberg** sposta invece il centro del suo lavoro. Dopo aver
 scritto la musica per uno spot della televisione svedese, comincia a

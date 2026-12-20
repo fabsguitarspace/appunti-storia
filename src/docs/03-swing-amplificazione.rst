@@ -5,6 +5,11 @@ Swing, amplificazione e scene parallele
 
 *Dai primi anni Trenta ai primi anni Quaranta*
 
+.. index::
+   single: Basie, Count
+   single: Goodman, Benny
+   single: Grappelli, Stéphane
+
 Negli anni dello swing il ruolo della chitarra dipende da chi le suona
 accanto. Nell'orchestra di Count Basie, Freddie Green tiene insieme la
 pulsazione con contrabbasso, batteria e pianoforte. Nel sestetto di Benny
@@ -43,6 +48,9 @@ liberi. Per chi balla, la continuità del passo conta quanto la melodia.
 Il contributo della chitarra si sente nell'andamento della sezione
 ritmica, anche quando il chitarrista non prende un assolo.
 
+.. index::
+   single: Green, Freddie
+
 **Freddie Green** entra nell'orchestra di Count Basie nel 1937. Suona
 quattro colpi brevi per battuta su una chitarra acustica *archtop*, cioè
 con la tavola armonica bombata. Lascia risuonare poche note e accorcia
@@ -53,6 +61,9 @@ può intervenire con poche frasi perché il tempo è già ben sostenuto.
 In :ref:`Jumpin' at the Woodside <ascolto-woodside>` puoi seguire
 quella pulsazione dall'introduzione del pianoforte fino all'ingresso
 dei fiati.
+
+.. index::
+   single: Kansas City Six
 
 Green suona con Basie per quasi cinquant'anni. Sperimenta brevemente
 con pickup e amplificatore alla fine degli anni Quaranta e conserva
@@ -114,6 +125,10 @@ scegliere attacchi e durate diversi a seconda di ciò che suona il gruppo.
 I primi chitarristi amplificati
 -------------------------------
 
+.. index::
+   single: Durham, Eddie
+   single: Lunceford, Jimmie
+
 **Eddie Durham**, trombonista, chitarrista e arrangiatore, suona con
 l'orchestra di Jimmie Lunceford e poi con Count Basie. In *Hittin' the
 Bottle*, inciso con Lunceford nel 1935, la sua chitarra affiora
@@ -125,6 +140,9 @@ attribuire un pickup e un amplificatore a quella specifica
 incisione. [#durham]_ In :ref:`Hittin' the Bottle <ascolto-hittin>`
 puoi sentire il breve spazio che l'arrangiamento riserva alla
 chitarra.
+
+.. index::
+   single: Young, Lester
 
 Nel 1938 Durham incide a New York per la Commodore, l'etichetta del
 produttore Milt Gabler, con due piccoli gruppi di musicisti di Basie:
@@ -139,6 +157,11 @@ emergere la chitarra di Durham anche negli scambi più brevi. Il
 confronto con *Hittin' the Bottle* fa sentire quanto spazio possa
 guadagnare lo strumento in un organico più piccolo.
 
+.. index::
+   single: Kirk, Andy
+   single: Smith, Floyd
+   single: Williams, Mary Lou
+
 Con l'orchestra di Andy Kirk, **Floyd Smith** registra *Floyd's Guitar
 Blues* nel 1939, su una chitarra hawaiana elettrica (*lap steel*).
 Tiene lo strumento in orizzontale e fa scorrere una barra metallica
@@ -146,6 +169,9 @@ sulle corde. Il suono può così scivolare da una nota all'altra, come
 una voce blues. Il pianoforte e l'arrangiamento sono di **Mary Lou
 Williams**. In :ref:`Floyd's Guitar Blues <ascolto-floyd>` senti
 come Smith può cambiare l'intonazione mentre la nota sta già suonando.
+
+.. index::
+   single: Wilson, Dick
 
 .. figure:: immagini/capitolo-03/floyd-smith-dick-wilson.jpg
    :width: 50%
@@ -156,11 +182,18 @@ come Smith può cambiare l'intonazione mentre la nota sta già suonando.
 Charlie Christian
 -----------------
 
+.. index::
+   single: Christian, Charlie
+   single: Trent, Alphonso
+
 **Charlie Christian** cresce a Oklahoma City, nei locali del quartiere
 afroamericano di Deep Deuce. Suona nelle orchestre regionali e comincia
 a usare la chitarra amplificata prima che il produttore John Hammond
 lo presenti a Benny Goodman nel 1939. Nell'estate del 1938 è a
 Bismarck, nel North Dakota, con il sestetto di Alphonso Trent.
+
+.. index::
+   single: Hampton, Lionel
 
 Hammond lo ascolta a Oklahoma City e lo fa arrivare in California
 nell'agosto del 1939. L'incontro con Goodman è raccontato in molte
@@ -192,6 +225,9 @@ e Lester Young. Quella sera il pubblico può sentire l'elettrica in due
 gruppi diversi, sullo stesso palco che ospita gospel, blues e jazz.
 [#spirituals]_
 
+.. index::
+   single: Osborne, Mary
+
 La chitarrista **Mary Osborne**, che già suona nei locali di Bismarck,
 lo ascolta lì nel 1938, con il gruppo di Trent. Racconta di aver
 scambiato il suono amplificato di Christian per quello di un sax tenore. Nella stessa esibizione
@@ -222,6 +258,11 @@ a venticinque anni.
 La chitarra nei piccoli gruppi
 ------------------------------
 
+.. index::
+   single: Bunn, Teddy
+   single: Cole, Nat King
+   single: Moore, Oscar
+
 Dal 1932 **Teddy Bunn** è il chitarrista degli Spirits of Rhythm, un
 gruppo vocale e strumentale che incide per Decca dal 1934. Suona frasi
 blues alla chitarra acustica, negli spazi fra le parti cantate. Dalla
@@ -230,6 +271,10 @@ Cole, dove chitarra, pianoforte e contrabbasso condividono la
 pulsazione senza batteria.
 Moore può accompagnare la voce di Cole e prendere il primo piano quando
 il pianoforte gli lascia spazio. [#piccoli]_
+
+.. index::
+   single: Casey, Al
+   single: Waller, Fats
 
 Dal 1934 **Al Casey**, appena diciottenne, suona in Fats Waller and
 His Rhythm, il gruppo con cui il pianista incide per Victor, e ci resta
@@ -246,6 +291,9 @@ affida a due chitarre ritmiche il sostegno della chitarra solista.
 
 Parigi: il Quintette du Hot Club de France
 ------------------------------------------
+
+.. index::
+   single: Quintette du Hot Club de France
 
 Nel 1934 a Parigi l'associazione Hot Club de France, che promuove il
 jazz, sostiene la nascita del **Quintette du Hot Club
@@ -269,6 +317,9 @@ Attraverso il club, la rivista *Jazz Hot* e l'etichetta, gli appassionati
 parigini possono ascoltare il Quintette in concerto, leggerne sulla
 stampa e ritrovarlo su disco. Questi canali aiutano il gruppo a farsi
 conoscere anche oltre i locali in cui suona.
+
+.. index::
+   single: Reinhardt, Django
 
 **Django Reinhardt** viene da una famiglia manouche, una comunità romaní,
 ed è cresciuto suonando banjo e chitarra nei locali da ballo di Parigi. Nel
@@ -295,6 +346,9 @@ incide due versioni di *Nuages* nel 1940. Quella di dicembre, con un
 secondo clarinetto, esce su 78 giri per l'etichetta Swing. In
 :ref:`Nuages <ascolto-nuages>` puoi sentire come cambia la
 sezione ritmica rispetto a *Dinah*.
+
+.. index::
+   single: Alemán, Oscar
 
 A Parigi lavora anche il chitarrista argentino **Oscar Alemán**.
 Suona nell'orchestra che accompagna Josephine Baker e incide come

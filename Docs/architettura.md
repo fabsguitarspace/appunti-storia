@@ -14,10 +14,10 @@ tests/
 src/docs/
   conf.py                 lingua it, Shibuya, nav_links verso i quattro volumi (anche gli altri tre rimandano a Storia), LuaLaTeX
   versione_git.py         versione e data dalla storia git, copia identica degli altri volumi
-  index.rst
+  index.rst               homepage e toctree; la voce genindex è l'indice dei nomi (ADR 0002)
   1-introduzione.rst
   come-leggere.rst        Apertura (ADR 0001)
-  NN-titolo.rst           capitoli 1–10 dell'ADR 0001, numero a due cifre, da 01-banjo-chitarra.rst a 10-scena-attuale.rst
+  NN-titolo.rst           capitoli 1–10 dell'ADR 0001, numero a due cifre, da 01-banjo-chitarra.rst a 10-scena-attuale.rst; contengono le direttive .. index:: dell'indice dei nomi
   linea-del-tempo.rst     apparato dell'ADR 0002: elenco per decennio, voci «anno — evento (capitolo)» ricavate solo dai capitoli
   guida-ascolto.rst       apparato dell'ADR 0002: 30 ascolti in ordine di registrazione, con :ref: agli ascolti dei capitoli
   glossario.rst           apparato dell'ADR 0002: lista di definizioni in ordine alfabetico fissato a mano (non la direttiva glossary)

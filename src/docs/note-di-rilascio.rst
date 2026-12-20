@@ -13,6 +13,7 @@ Il volume è in costruzione.
 20 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Nuova pagina: :ref:`genindex`. L'indice dei musicisti e degli ensemble dei dieci capitoli, circa trecento nomi in ordine alfabetico, ciascuno con il rimando al punto del capitolo in cui è presentato. Nel PDF l'indice è stampato in fondo al volume, con i numeri di pagina.
 - Nuova pagina: :doc:`guida-ascolto`. Trenta ascolti scelti fra quelli dei dieci capitoli, in ordine di registrazione dal 1906 al 2023, con almeno due ascolti per capitolo. Per ogni brano, che cosa ascoltare e a quali altri brani del percorso confrontarlo; ogni titolo porta all'ascolto nel capitolo, con i dati del disco e il collegamento.
 - Nuova pagina: :doc:`linea-del-tempo`. Le date dei dieci capitoli in un unico elenco, decennio per decennio, dalle prime incisioni di banjo di Vess Ossman nel 1893 alla scena del 2026: incisioni, strumenti, etichette, locali, scuole e rete, ciascuno con il rimando al capitolo che lo racconta. Dove le fonti non concordano su una data, la voce lo dice.
 - Nuova pagina: :doc:`glossario`, il primo apparato della chiusura del volume. Riunisce in ordine alfabetico le parole spiegate alla fine dei dieci capitoli, 91 termini dal banjo tenore allo *streaming*, ciascuno con una definizione generale e il rimando al capitolo che lo usa. I capitoli restano invariati.

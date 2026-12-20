@@ -5,6 +5,10 @@ Nuove generazioni e nuove reti
 
 *Dalla metà degli anni Novanta alla fine degli anni Duemila*
 
+.. index::
+   single: Davis, Miles
+   single: Turner, Mark
+
 Una sera qualsiasi della fine degli anni Novanta, nel seminterrato
 del 55 Bar, in Christopher Street, può suonare Mike Stern, che
 quindici anni prima era il chitarrista di Miles Davis. La sera dopo
@@ -54,6 +58,12 @@ vi tiene una serata fissa. Il locale chiude nel maggio 2022.
    Danny-w, `CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:55_Bar,_Greenwich_Village_in_2012.jpeg>`__.
 
+.. index::
+   single: Cobham, Billy
+   single: Hendrix, Jimi
+   single: Scofield, John
+   single: Stern, Mike
+
 **Mike Stern** arriva al 55 Bar con una lunga carriera alle spalle.
 Nasce a Boston il 10 gennaio 1953 e cresce a Washington. Comincia a
 suonare la chitarra a dodici anni imitando B.B. King, Eric Clapton e
@@ -64,6 +74,10 @@ nel 1979 passa al gruppo *fusion* del batterista Billy Cobham. Nel
 con sé: il primo concerto di Stern con Davis è registrato in *We
 Want Miles*. Resta nel gruppo fino al 1983, quando lo sostituisce
 John Scofield, e vi torna per una tournée nel 1985. [#stern]_
+
+.. index::
+   single: Brecker, Michael
+   single: Pastorius, Jaco
 
 Sono anche anni di alcol e di eroina. Stern ha raccontato che fu
 Davis stesso a spingerlo verso la disintossicazione. Dopo una
@@ -82,6 +96,9 @@ dice già dove la musica è nata. Il suo linguaggio unisce le linee
 del *bebop* al blues e al rock, con un suono reso più largo dal
 *chorus* e da due ritardi, uno dei quali regolato su una ripetizione
 lunga. [#stern]_
+
+.. index::
+   single: Krantz, Wayne
 
 Nello stesso seminterrato prende forma il trio elettrico di
 **Wayne Krantz**, con il basso del funk e l'attacco della chitarra
@@ -109,6 +126,11 @@ il pianista Spike Wilner entra nella gestione. [#smalls]_
    <https://creativecommons.org/licenses/by-sa/3.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:NonDisclosure.JPG>`__.
 
+.. index::
+   single: Ballard, Jeff
+   single: Mehldau, Brad
+   single: Street, Ben
+
 I locali di questo tipo offrono una continuità rara per gruppi
 giovani: il tempo di tornare sullo stesso brano davanti a un
 pubblico. A Smalls, nel 1996, Rosenwinkel suona *Zhivago* con Mark
@@ -120,6 +142,11 @@ distribuzione degli accordi quando c'è anche il pianoforte.
 
 La Bitter End e Oz Noy
 ----------------------
+
+.. index::
+   single: Fig, Anton
+   single: Lee, Will
+   single: Noy, Oz
 
 Il circuito delle serate fisse non riguarda solo il jazz acustico.
 **Oz Noy** nasce nel 1972 a Rishon LeZion, in Israele, e già da
@@ -149,6 +176,12 @@ seguire. Ascolta :ref:`Haa! <ascolto-haa>` e confrontalo con
 Scuole, concorsi e borse di studio
 ----------------------------------
 
+.. index::
+   single: Barron, Kenny
+   single: Biolcati, Massimo
+   single: Dunbar, Ted
+   single: Hall, Jim
+
 Berklee a Boston e la New School a New York ricorrono nelle
 biografie di questi chitarristi. I corsi danno accesso a docenti e
 repertori e moltiplicano le occasioni di formare un gruppo. Lionel
@@ -167,6 +200,12 @@ chitarra classica, dopo aver preso lezioni da John Scofield e dal
 chitarrista di studio Barry Galbraith. Bobby Broom frequenta Berklee
 per un anno, fra il 1978 e il 1979, prima di tornare a New York.
 [#kreisberg]_ [#rogers]_ [#broom]_
+
+.. index::
+   single: Bailey, Sheryl
+   single: Lund, Lage
+   single: Remler, Emily
+   single: Ruller, Jesse van
 
 I concorsi offrono una possibilità di farsi ascoltare fuori dal
 proprio circuito. Il Thelonious Monk Institute of Jazz, oggi Herbie
@@ -200,6 +239,11 @@ Anche in Europa i premi fanno da trampolino. Lo svedese Andreas
 Öberg, di cui si parla più avanti, vince nel 2004 il premio Hagström
 per la chitarra e nel 2006 il concorso internazionale di chitarra
 del Festival di Montreux. [#oberg]_
+
+.. index::
+   single: Blanchard, Terence
+   single: Hancock, Herbie
+   single: Shorter, Wayne
 
 Lo stesso istituto Monk gestisce anche un corso biennale per pochi
 allievi, scelti con un'audizione aperta a musicisti di tutto il
@@ -241,6 +285,9 @@ prendono forma sia questo trio, alle prese anche con Monk e
 Coltrane, sia il gruppo di *The Next Step*, centrato sui brani
 originali. [#freshsound]_ [#smalls-live]_
 
+.. index::
+   single: Larsen, Jon
+
 Altre etichette sono legate a una città o a una scena. La tedesca
 **Enja** pubblica i primi trii di Krantz. Un'altra etichetta
 tedesca, la **ACT**, pubblica Nguyên Lê, il cui progetto fra Parigi
@@ -261,6 +308,9 @@ direttamente nelle mani del musicista. [#kreisberg]_
 Peter Bernstein: la continuità
 ------------------------------
 
+.. index::
+   single: Bernstein, Peter
+
 **Peter Bernstein** nasce a New York il 3 settembre 1967. Comincia
 dal pianoforte e passa alla chitarra a tredici anni, imparando
 soprattutto a orecchio. Studia alla Rutgers con il chitarrista Ted
@@ -277,6 +327,10 @@ Festival. [#bernstein]_
    <https://creativecommons.org/licenses/by-sa/4.0/>`__, via
    `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Peter-bernstein.jpg>`__.
 
+.. index::
+   single: Martino, Pat
+   single: McBride, Christian
+
 Negli anni Novanta Bernstein incide con l'organista Larry Goldings
 e con il sassofonista Lou Donaldson, spesso nello stesso tipo
 di formazione con organo in cui si erano formati Grant Green e Pat
@@ -286,6 +340,9 @@ Life* con Brad Mehldau al pianoforte, Christian McBride al
 contrabbasso e Gregory Hutchinson alla batteria. Sono quattro
 musicisti di meno di trent'anni, che negli anni successivi
 diventeranno fra i più richiesti a New York. [#signs]_
+
+.. index::
+   single: Montgomery, Wes
 
 In questo quartetto la chitarra è la voce principale e al tempo
 stesso può lasciare al pianoforte buona parte dell'accompagnamento
@@ -297,10 +354,17 @@ Montgomery e Tommy Flanagan in :ref:`West Coast Blues
 La tradizione fuori da New York: Bobby Broom e Bruce Forman
 -----------------------------------------------------------
 
+.. index::
+   single: Benson, George
+
 La linea di Wes Montgomery, George Benson e Pat Martino non vive
 solo a Manhattan. Due chitarristi della generazione di Bernstein, o
 poco più anziani, la portano a Chicago e in California, dove il
 lavoro nei club si intreccia con l'insegnamento.
+
+.. index::
+   single: Broom, Bobby
+   single: Parker, Charlie
 
 **Bobby Broom** nasce a Harlem il 18 gennaio 1961 e cresce
 nell'Upper West Side. Comincia la chitarra a dodici anni e un anno
@@ -333,6 +397,10 @@ gruppo con cui Broom suona abitualmente: in :ref:`Evidence
 spigolosità di Monk con un fraseggio più disteso. [#broom]_
 [#broom-monk]_
 
+.. index::
+   single: Forman, Bruce
+   single: Henderson, Joe
+
 **Bruce Forman** nasce nel 1956 e prende lezioni di pianoforte prima
 di passare alla chitarra a tredici anni. Nel 1971 la famiglia si
 trasferisce a **San Francisco**, dove guida i suoi gruppi e suona
@@ -343,6 +411,9 @@ suona con il sassofonista Richie Cole, poi incide da leader per la
 Muse e per la Concord, l'etichetta del *mainstream* californiano
 incontrata nel :ref:`capitolo sul post-bop <capitolo-post-bop>`.
 [#forman]_
+
+.. index::
+   single: Cow Bop
 
 Negli anni Novanta e Duemila Forman allarga il suo lavoro in due
 direzioni. Suona nelle colonne sonore dei film di Clint Eastwood,
@@ -385,6 +456,9 @@ Zach Danziger alla batteria incide per la Enja *Long to Be Loose*
 un registratore DAT, ed esce nel settembre dello stesso anno. Il
 titolo ricorda la regola del locale. [#twodrink]_ [#bar55]_
 
+.. index::
+   single: Stern, Leni
+
 Nei suoi trii la chitarra non si alterna con un altro solista
 melodico. La forma è spesso aperta: una breve figura ritmica può
 diventare la base su cui il gruppo improvvisa, spostandola e
@@ -398,12 +472,19 @@ sostegno del basso e della batteria del trio. [#krantz]_ [#duo-stern]_
 Adam Rogers: da Hendrix alla Criss Cross
 ----------------------------------------
 
+.. index::
+   single: Coltrane, John
+   single: Rogers, Adam
+
 **Adam Rogers** è figlio di due interpreti di Broadway e comincia
 da bambino con il pianoforte e la batteria. Prende la chitarra a
 undici anni, ossessionato da Jimi Hendrix, di cui colleziona i
 dischi; a quattordici sa suonare nel suo stile. In quel periodo
 scopre Charlie Parker, John Coltrane, Miles Davis e Wes Montgomery,
 e comincia a studiare jazz. [#rogers]_
+
+.. index::
+   single: Lost Tribe
 
 Per più di dieci anni, dagli anni Novanta, Rogers fa parte dei
 **Lost Tribe**, un gruppo *fusion* con il sassofonista David Binney,
@@ -425,6 +506,10 @@ successivo <capitolo-scena-attuale>`, sul palco del 55 Bar.
 Kurt Rosenwinkel: la chitarra che canta
 ---------------------------------------
 
+.. index::
+   single: Burton, Gary
+   single: Rosenwinkel, Kurt
+
 **Kurt Rosenwinkel** nasce a Filadelfia il 28 ottobre 1970. Comincia
 dal pianoforte a nove anni e passa alla chitarra jazz a dodici. Al
 liceo per le arti di Filadelfia ha fra i compagni il contrabbassista
@@ -432,6 +517,9 @@ Christian McBride, l'organista Joey DeFrancesco e il batterista
 Ahmir «Questlove» Thompson, poi fondatore dei Roots. Studia a Berklee
 per due anni e mezzo e lascia la scuola per andare in tournée con
 Gary Burton, che in quel momento ne è il preside. [#rosenwinkel]_
+
+.. index::
+   single: Motian, Paul
 
 Trasferitosi a Brooklyn, suona con Paul Motian nella Electric Bebop
 Band, con Joe Henderson e con la Brian Blade Fellowship. A Smalls
@@ -468,6 +556,11 @@ su *Heartcore* la registrazione stessa entra nella composizione.
 Ben Monder: accordi e voce
 --------------------------
 
+.. index::
+   single: Konitz, Lee
+   single: Monder, Ben
+   single: Schneider, Maria
+
 **Ben Monder** nasce nel 1962 e studia al Westchester Conservatory,
 all'Università di Miami e al Queens College. Uno dei suoi primi
 lavori, nel 1986, è con l'organista Jack McDuff. Negli anni Novanta
@@ -483,6 +576,10 @@ piccole. [#monder]_
    Ben Monder al Moulin à Jazz, in Francia, nel 2011. Foto di
    Topfive, `CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Ben_Monder_2011.jpg>`__.
+
+.. index::
+   single: Bleckmann, Theo
+   single: Sverrisson, Skúli
 
 Da leader Monder pubblica *Flux* nel 1995 e *Dust* nel 1997, due
 dischi con il trio al centro. *Excavation*, registrato nel 1999 e
@@ -502,6 +599,9 @@ mentre porta avanti la melodia.
 
 Jonathan Kreisberg: metri e accordi
 -----------------------------------
+
+.. index::
+   single: Kreisberg, Jonathan
 
 **Jonathan Kreisberg** nasce a New York e si forma all'Università di
 Miami, dove studia dal 1990 al 1994. Tornato nella sua città, guida
@@ -525,6 +625,9 @@ con *Nice Work If You Can Get It* di Gershwin, che si ascolta nel
 Nels Cline: dal punk al jazz
 ----------------------------
 
+.. index::
+   single: Cline, Nels
+
 **Nels Cline** nasce a Los Angeles il 4 gennaio 1956. Comincia a
 suonare la chitarra a dodici anni, quando il fratello gemello Alex
 comincia con la batteria. Racconta di aver deciso di diventare
@@ -541,6 +644,10 @@ e il gruppo Geraldine Fibbers. Dal 2004 è il chitarrista dei Wilco.
    Nels Cline al festival All Tomorrow's Parties di Londra nel 2004.
    Foto di neonwar, `CC BY 2.0 <https://creativecommons.org/licenses/by/2.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Nels_cline.jpg>`__.
+
+.. index::
+   single: Amendola, Scott
+   single: Nels Cline Singers
 
 I **Nels Cline Singers** sono un trio senza cantanti, nonostante il
 nome. *Instrumentals*, il primo disco, è registrato a Hollywood il
@@ -566,6 +673,9 @@ in cui quelle due provenienze si incontrano.
 
 Nguyên Lê: Parigi e il Vietnam
 ------------------------------
+
+.. index::
+   single: Lê, Nguyên
 
 **Nguyên Lê** nasce a Parigi il 14 gennaio 1959, in una famiglia
 di origine vietnamita. Comincia dalla batteria a quindici anni, poi
@@ -613,6 +723,9 @@ e cambia il posto della chitarra nell'arrangiamento. [#africa-stern]_
 
 Lionel Loueke: dal Benin a Blue Note
 ------------------------------------
+
+.. index::
+   single: Loueke, Lionel
 
 **Lionel Loueke** nasce a Cotonou, in Benin, il 27 aprile 1973.
 Comincia dalle percussioni verso i nove anni e passa alla chitarra a
@@ -691,6 +804,10 @@ tenore con organici diversi.
 Mary Halvorson e il trio di New Haven
 -------------------------------------
 
+.. index::
+   single: Braxton, Anthony
+   single: Halvorson, Mary
+
 **Mary Halvorson** nasce a Brookline, nel Massachusetts, il 16
 ottobre 1980. Comincia dal violino e passa alla chitarra elettrica a
 undici anni, dopo aver scoperto Jimi Hendrix. Si iscrive alla
@@ -726,6 +843,9 @@ passa da figure riconoscibili a passaggi più aperti. [#halvorson]_
 Julian Lage: dal quintetto al trio di corde
 --------------------------------------------
 
+.. index::
+   single: Lage, Julian
+
 **Julian Lage** nasce a Santa Rosa, in California, il 25 dicembre
 1987. A otto anni è il protagonista di un breve documentario, *Jules
 at Eight*, uscito nel 1996. A dodici suona alla cerimonia dei
@@ -744,6 +864,9 @@ indiana all'Ali Akbar College of Music e si diploma a Berklee nel
    Becker, `CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/>`__,
    via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Julian_Lage.jpg>`__.
 
+.. index::
+   single: Mantilla, Tupac
+
 *Sounding Point* (EmArcy, 2009) è il suo primo disco da leader.
 Registrato a New York fra maggio e giugno 2008, alterna tre
 formazioni. Il quintetto comprende il sassofonista Ben Roseth,
@@ -761,6 +884,9 @@ note al servizio di una canzone indie rock. [#sounding]_
 La tradizione manouche dopo il 2000
 -----------------------------------
 
+.. index::
+   single: Reinhardt, Django
+
 Nel :ref:`capitolo sul post-bop <capitolo-post-bop>` la tradizione
 di Django Reinhardt passava per Biréli Lagrène, il Rosenberg Trio e
 il festival di Samois-sur-Seine. Intorno al 2000 questo repertorio
@@ -770,6 +896,9 @@ settimana dedicata a Django. Negli Stati Uniti nascono festival come
 il DjangoFest Northwest, sull'isola di Whidbey, nello stato di
 Washington: il fondatore, Nicolas Lehr, lo organizza dopo aver
 visitato Samois. [#birdland]_ [#djangofest]_
+
+.. index::
+   single: Schmitt, Tchavolo
 
 **Tchavolo Schmitt**, nato a Parigi nel 1954, suona in diversi gruppi
 negli anni Settanta. Poi si stabilisce a Strasburgo e per un periodo
@@ -781,6 +910,10 @@ sceglie per *Swing*, un film in cui Schmitt interpreta Miraldo, un
 maestro di chitarra; la colonna sonora lo affianca a Mandino
 Reinhardt. [#tchavolo]_ [#miri-familia]_
 
+.. index::
+   single: Debarre, Angelo
+   single: Schmitt, Dorado
+
 Il cugino **Dorado Schmitt**, chitarrista e violinista, compare anche
 lui in *Latcho Drom*. Nel 2001 riceve il premio Django Reinhardt al
 festival di Liberchies, in Belgio, e da quell'anno suona ogni anno
@@ -789,6 +922,9 @@ Amati sono a loro volta chitarristi. **Angelo Debarre**, nato a
 Saint-Denis, vicino a Parigi, il 19 agosto 1962, comincia a suonare a
 otto anni e nel 1984 forma il suo primo quintetto. Al Birdland suona
 spesso accanto a Dorado Schmitt. [#dorado]_ [#debarre]_
+
+.. index::
+   single: Stephan, Joscho
 
 La tradizione si diffonde anche fuori dalle famiglie sinti, fra
 chitarristi che arrivano al jazz manouche dopo una formazione
@@ -801,6 +937,9 @@ anni successivi incide per la Acoustic Music Records *Swing News*
 (2001), *Django Forever* (2003) e *Django Nuevo* (2009), in cui
 standard del jazz, brani classici e canzoni pop passano attraverso
 lo stile di Django. [#joscho]_
+
+.. index::
+   single: Öberg, Andreas
 
 Lo svedese **Andreas Öberg** nasce a Stoccolma il 6 agosto 1978.
 Comincia a sette anni con la chitarra classica a scuola e passa alla
@@ -1224,6 +1363,9 @@ puoi cominciare da questi quattro confronti.
   del gennaio 2009 ai Victorian Studios di Barrington, nell'Illinois,
   con Dennis Carroll al contrabbasso e Kobie Watkins alla batteria.
   [#broom-monk]_
+
+  .. index::
+     single: Monk, Thelonious
 
   .. _ascolto-evidence:
 

@@ -5,6 +5,11 @@ Modernità plurali: cool, hard bop, soul jazz e incontri brasiliani
 
 *Dai primi anni Cinquanta alla metà degli anni Sessanta*
 
+.. index::
+   single: Bauer, Billy
+   single: Farlow, Tal
+   single: Raney, Jimmy
+
 Nel :ref:`capitolo sul bebop <capitolo-bebop>` la chitarra elettrica
 ha già più di un ruolo. Tal Farlow e Jimmy Raney suonano linee lunghe
 come quelle dei fiati, Johnny Smith armonizza il tema, Billy Bauer
@@ -36,6 +41,10 @@ York con Tristano e Bauer. [#correnti]_ In California, il quintetto di Chico
 Hamilton esplora queste possibilità con strumenti come il flauto e il
 violoncello.
 
+.. index::
+   single: Hall, Jim
+   single: Hamilton, Chico
+
 **Jim Hall** nasce a Buffalo nel 1930 e cresce a Cleveland. Studia
 teoria al Cleveland Institute of Music, dove si diploma nel 1955. Poco
 dopo si trasferisce a Los Angeles ed entra nel quintetto del batterista
@@ -45,6 +54,9 @@ Pacific Jazz nel 1955. [#hamilton]_ La chitarra condivide il registro
 medio con il violoncello e accompagna fiati di timbro diverso a seconda
 del brano. Con la batteria spesso alle spazzole, Hall può sostenere
 una frase con poche note e far sentire dove comincia e dove finisce.
+
+.. index::
+   single: Giuffre, Jimmy
 
 Nel 1956 il clarinettista e sassofonista **Jimmy Giuffre** forma un
 trio con Hall e il contrabbassista Ralph Peña: tre strumenti per dividere fra loro basso,
@@ -60,6 +72,9 @@ contrabbasso è sostituito dal trombone a pistoni di Bob Brookmeyer,
 il brano apre il film *Jazz on a Summer's Day* di Bert Stern.
 [#newport]_
 
+.. index::
+   single: Norvo, Red
+
 Il trio di Giuffre riprende un'idea che hai già incontrato nel trio di
 Red Norvo: togliere la batteria per rendere udibili le linee. La
 differenza si sente nei due ascolti. Nel trio di Norvo, vibrafono e
@@ -74,6 +89,11 @@ cambio di timbro del fiato.
    `Jim Hall <https://appunti-pratica-per-chitarra-jazz.readthedocs.io/it/latest/autori/hall.html>`__
    negli Appunti di Pratica. Negli Appunti di Teoria trovi
    un'`analisi delle sue scelte armoniche <https://appunti-di-teoria-e-armonia-per-chitarra-jazz.readthedocs.io/it/latest/13-percorsi-autore.html#autore-hall>`__.
+
+.. index::
+   single: Almeida, Laurindo
+   single: Ellis, Herb
+   single: Peterson, Oscar
 
 Nello stesso ambiente lavorano chitarristi con percorsi diversi. Barney
 Kessel e Herb Ellis, che hai incontrato nel trio di Oscar Peterson,
@@ -115,6 +135,10 @@ come leader e accompagnatori. Per un chitarrista come Kenny Burrell
 vuol dire poter passare da un gruppo con pianoforte a uno con organo,
 oppure guidare un proprio quintetto.
 
+.. index::
+   single: Burrell, Kenny
+   single: Flanagan, Tommy
+
 **Kenny Burrell** nasce a Detroit nel 1931 e cresce in una scena locale
 ricca di musicisti, fra cui il pianista Tommy Flanagan. Dopo alcune
 sostituzioni importanti, fra cui quella di Herb Ellis nel trio di
@@ -131,6 +155,9 @@ l'organista Jimmy Smith. Il suo suono è pulito, con un attacco morbido
 e note piegate come nel canto blues. Nei suoi assoli, le linee del bebop si intrecciano con le inflessioni
 del blues.
 
+.. index::
+   single: Osborne, Mary
+
 Nella stessa New York continua a incidere anche **Mary Osborne**,
 la chitarrista che hai già ascoltato in
 :ref:`Harmony Grits <ascolto-harmony-grits>`. Nel 1959 registra
@@ -141,6 +168,9 @@ segui la chitarra mentre dà forma alla melodia di una ballad: è
 un'altra strada percorsa dall'elettrica negli stessi anni del
 *hard bop*. [#osborne]_
 
+.. index::
+   single: Gillespie, Dizzy
+
 .. figure:: immagini/capitolo-05/gillespie-burrell-1966.jpg
    :width: 40%
    :alt: Dizzy Gillespie alla tromba e Kenny Burrell seduto con la chitarra su un palco all'aperto
@@ -149,6 +179,9 @@ un'altra strada percorsa dall'elettrica negli stessi anni del
 
 L'organo Hammond e i bar di quartiere
 -------------------------------------
+
+.. index::
+   single: Leslie, Don
 
 A metà degli anni Cinquanta arriva l'**Hammond B-3**, un organo
 elettromeccanico a due tastiere e pedaliera. Ruote dentate in
@@ -162,6 +195,11 @@ suono. Don Leslie lo sviluppa come accessorio separato. [#hammond]_
    :alt: Un organo Hammond B-3 in legno con due tastiere e la pedaliera
 
    Un organo Hammond B-3 del 1958 al Musical Instrument Museum di Phoenix. Si vedono le due tastiere, i registri a scorrimento sopra di esse e la pedaliera. Foto di bobistraveling, 2017, `CC BY 2.0 <https://creativecommons.org/licenses/by/2.0/>`__, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Hammond_B-3_(1958)_tone-wheel_organ_-_MIM_Phoenix_AZ_(2017-12-04_14.14.22_by_bobistraveling_141422).jpg>`__.
+
+.. index::
+   single: Bailey, Donald
+   single: Schwartz, Thornel
+   single: Smith, Jimmy
 
 Prima del B-3, l'organo si sentiva già nelle chiese e in alcuni
 gruppi jazz. **Jimmy Smith**, cresciuto a Norristown, vicino a
@@ -191,6 +229,9 @@ tacere per qualche battuta. Durante il suo assolo, ascolta come
 l'organista distribuisce basso e accordi e quanto spazio lascia
 all'attacco delle note della chitarra.
 
+.. index::
+   single: Scott, Shirley
+
 **Shirley Scott**, di Filadelfia, incide per Prestige con il
 sassofonista Eddie «Lockjaw» Davis alla fine degli anni Cinquanta.
 In *The Eddie «Lockjaw» Davis Cookbook*, il contrabbasso di George
@@ -205,6 +246,9 @@ soluzioni per il trio di Green. [#greendisco]_
 
 Grant Green e Blue Note
 -----------------------
+
+.. index::
+   single: Green, Grant
 
 **Grant Green** cresce a St. Louis, dove da ragazzo suona gospel,
 *rhythm and blues* e jazz. Il sassofonista Lou Donaldson lo ascolta
@@ -234,6 +278,9 @@ accordi. [#green]_
 Wes Montgomery
 --------------
 
+.. index::
+   single: Montgomery, Wes
+
 **Wes Montgomery** nasce a Indianapolis nel 1923. Comincia a suonare
 la chitarra tardi, intorno ai vent'anni, ascoltando i dischi di Charlie
 Christian. Fra il 1948 e il 1950 è in tournée con l'orchestra di
@@ -246,6 +293,9 @@ Monk e Buddy, al contrabbasso e al pianoforte. [#wes]_
    :alt: Wes Montgomery seduto con una chitarra Gibson L-5 CES
 
    Wes Montgomery con la sua Gibson L-5 CES, in una foto promozionale per l'etichetta Verve della metà degli anni Sessanta. Foto di Bruno of Hollywood; pubblico dominio, via `Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Wes_Montgomery_(1960s_Verve_publicity_photo_with_Gibson_L-5_CES).jpg>`__.
+
+.. index::
+   single: Rhyne, Melvin
 
 Nel settembre 1959 il sassofonista Cannonball Adderley ascolta
 Montgomery a Indianapolis e lo segnala a Riverside, secondo il
@@ -323,6 +373,9 @@ diventa il chitarrista solista dell'orchestra di Stan Kenton, dove
 resta fino ai primi anni Cinquanta. Lavora poi a Los Angeles, anche
 come musicista di studio per il cinema. [#almeida]_
 
+.. index::
+   single: Shank, Bud
+
 Fra il 1953 e il 1954 Almeida incide per Pacific Jazz con il
 sassofonista **Bud Shank**, il contrabbassista Harry Babasin e il
 batterista Roy Harte. Il repertorio accosta canzoni brasiliane e
@@ -331,6 +384,9 @@ la chitarra di Almeida e il contralto di Shank si rispondono sopra
 un ritmo che viene dal Nord-Est brasiliano, reso popolare da Luiz
 Gonzaga. Il brano esce su un dieci pollici Pacific Jazz e confluisce
 poi in *Brazilliance*. [#brazilliance]_
+
+.. index::
+   single: Gilberto, João
 
 A Rio de Janeiro, un altro uso della chitarra prende forma attorno
 al canto. Nel 1958 Elizeth Cardoso incide l'LP *Canção do Amor Demais*,
@@ -355,6 +411,10 @@ anche quando voce e accordi seguono accenti diversi.
 
    Il 78 giri Odeon di *Chega de Saudade* sul giradischi, nell'anteprima del video dell'archivio Confraria do Chiado di Bebedouro.
 
+.. index::
+   single: Byrd, Charlie
+   single: Getz, Stan
+
 Nel 1961 **Charlie Byrd**, un chitarrista della Virginia che suona con
 le dita su una chitarra classica, partecipa a una tournée in America
 Latina organizzata dal Dipartimento di Stato statunitense. Byrd ha
@@ -368,6 +428,9 @@ a Washington. Il disco esce in aprile e il singolo :ref:`Desafinado <ascolto-des
 Newton Mendonça, entra nella classifica Billboard dei singoli più
 venduti. Per qualche anno la bossa nova diventa una moda negli Stati
 Uniti, con dischi, concerti e adattamenti di ogni genere. [#jazzsamba]_
+
+.. index::
+   single: Mendes, Sérgio
 
 Il 21 novembre 1962, alla Carnegie Hall di New York, un concerto
 presenta al pubblico statunitense molti musicisti brasiliani, fra cui
@@ -392,6 +455,9 @@ successo di Getz e del produttore Creed Taylor amplia la circolazione
 statunitense della bossa nova, che ha già un proprio repertorio e un
 proprio modo di intendere il samba a Rio.
 
+.. index::
+   single: Valença, Rosinha de
+
 Fra i musicisti brasiliani che suonano negli Stati Uniti c'è anche
 **Rosinha de Valença**. Nel 1963 incide a suo nome
 *Apresentando Rosinha de Valença* per Elenco. A metà del decennio
@@ -401,6 +467,9 @@ quanto nel concerto registrato all'El Matador. [#valenca]_
 
 Sonny Rollins e il ponte
 ------------------------
+
+.. index::
+   single: Rollins, Sonny
 
 Nell'estate del 1959 il sassofonista **Sonny Rollins**, già uno dei
 solisti più ammirati del jazz, smette di esibirsi in pubblico. Per più
@@ -421,6 +490,9 @@ accompagnamento. [#rollins]_
 Le strade che si incrociano
 ---------------------------
 
+.. index::
+   single: Turrentine, Stanley
+
 Il 25 aprile 1960 Jimmy Smith incide per Blue Note con Kenny
 Burrell, Stanley Turrentine al sax tenore e Donald Bailey alla
 batteria. Dalla stessa seduta escono *Midnight Special* nel 1961 e
@@ -430,6 +502,9 @@ ascolta come la chitarra entra nel groove già stabilito da organo
 e batteria. In *Midnight Blue*, con lo stesso Turrentine e una
 ritmica diversa, è Burrell a dare il riferimento armonico.
 
+.. index::
+   single: Barretto, Ray
+
 L'8 gennaio 1963, a Englewood Cliffs, Burrell incide *Midnight Blue*
 con Turrentine, il contrabbassista Major Holley, il batterista Bill
 English e **Ray Barretto** alle conga. Barretto è nato a New York
@@ -438,6 +513,10 @@ un blues minore, le conga intrecciano i loro accenti con quelli
 della batteria, mentre la chitarra passa dal riff all'accompagnamento
 del sax. Blue Note pubblica il brano anche su 45 giri, diviso in due
 parti. [#midnight]_
+
+.. index::
+   single: Benson, George
+   single: McDuff, Jack
 
 Nei primi anni Sessanta l'organista **Jack McDuff** ingaggia
 **George Benson**, cresciuto a Pittsburgh e già attivo nel *rhythm
@@ -461,6 +540,9 @@ lo porta alla Columbia, dove nel 1966 esce *It's Uptown*. [#benson]_
 
 Fuori dagli Stati Uniti
 -----------------------
+
+.. index::
+   single: Szabó, Gábor
 
 Il quintetto di Chico Hamilton, da cui siamo partiti, cambia
 chitarrista e cambia suono. All'inizio degli anni Sessanta ci suona
