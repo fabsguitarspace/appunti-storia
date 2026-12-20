@@ -1567,9 +1567,12 @@ Parker il tempo di sviluppare improvvisazioni più lunghe.
 Una volta incise, queste musiche possono tornare al pubblico
 attraverso il disco, il video e l'ascolto in rete.
 
-Il volume si chiuderà con una sintesi per temi, una linea del tempo
-e una guida d'ascolto, che rileggono l'intero arco dai primi del
-Novecento a oggi.
+L'intero arco, dai primi del Novecento a oggi, si può rileggere negli
+apparati che chiudono il volume: la :doc:`sintesi per temi <chiusura>`,
+la :doc:`linea del tempo <linea-del-tempo>`, la :doc:`guida d'ascolto
+<guida-ascolto>`, il :doc:`glossario <glossario>`, la
+:doc:`bibliografia <bibliografia>` e l':ref:`indice dei nomi
+<genindex>`.
 
 Parole del capitolo
 -------------------

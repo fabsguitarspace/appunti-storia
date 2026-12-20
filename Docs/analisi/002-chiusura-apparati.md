@@ -1,7 +1,7 @@
 # Analisi — Chiusura e apparati del volume
 
 - Data: 2026-12-20
-- Stato: decisione accettata ([ADR 0002](../adr/0002-chiusura-apparati.md)) il 2026-12-20, con tutte le raccomandazioni. Lo stesso giorno D2 è stata precisata: lista di definizioni semplice invece della direttiva `glossary`, che aggiunge i termini all'indice generale. Glossario, linea del tempo, guida d'ascolto, indice dei nomi e bibliografia scritti il 2026-12-20; la sintesi non ancora.
+- Stato: decisione accettata ([ADR 0002](../adr/0002-chiusura-apparati.md)) il 2026-12-20, con tutte le raccomandazioni. Lo stesso giorno D2 è stata precisata: lista di definizioni semplice invece della direttiva `glossary`, che aggiunge i termini all'indice generale. Glossario, linea del tempo, guida d'ascolto, indice dei nomi, bibliografia e sintesi per temi scritti il 2026-12-20: la chiusura è completa.
 - Ambito e richiesta: progettare la chiusura prevista dall'[ADR 0001](../adr/0001-struttura-volume.md) («sintesi per temi, linea del tempo, guida d'ascolto, glossario, bibliografia, indice di musicisti ed ensemble») ora che i dieci capitoli sono scritti. L'analisi propone forma, fonti e ordine di lavoro; non scrive gli apparati e risponde, in forma di proposta, alla questione aperta della bibliografia di base.
 
 ## Problema e risultato atteso

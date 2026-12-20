@@ -1,6 +1,6 @@
 # ADR 0002 — Chiusura e apparati
 
-- Stato: Accettato il 2026-12-20
+- Stato: Accettato il 2026-12-20; attuato per intero il 2026-12-20 (ultimo passo, la sintesi per temi)
 - Data: 2026-12-20
 - Decisore: utente responsabile dei progetti
 - Ambito: questo progetto

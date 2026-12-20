@@ -13,6 +13,7 @@ Il volume è in costruzione.
 20 dicembre 2026
 ~~~~~~~~~~~~~~~~
 
+- Nuova pagina: :doc:`chiusura`, che completa la chiusura del volume. Rilegge i dieci capitoli per sei temi: il ruolo della chitarra nel gruppo, strumenti e suono, supporti e industria, geografie e circuiti, scuole, club e rete, le musiciste. Non aggiunge fatti nuovi: ogni paragrafo rimanda al capitolo che lo documenta. Nel :doc:`10-scena-attuale`, «Verso la chiusura» rimanda ora a tutti gli apparati.
 - :doc:`04-bebop-dopoguerra`: nella sezione sull'Europa del dopoguerra entra Franco Cerri, dagli esordi al contrabbasso nelle orchestre milanesi alla scelta della chitarra: le serate con Django Reinhardt e Stéphane Grappelli all'Astoria di Milano, Billie Holiday accompagnata al Teatro Gerolamo nel 1958 e le sedute con Chet Baker a Milano e a Roma. Aggiornati anche :doc:`linea-del-tempo` e l'indice dei nomi.
 - Nuova pagina: :doc:`bibliografia`. La bibliografia di base del volume: opere generali e di riferimento, discografie, archivi e cataloghi, e le fonti principali di ciascun capitolo. Tutte le voci sono già citate nei capitoli; per ogni opera a stampa è indicato come è stata consultata.
 - Nuova pagina: :ref:`genindex`. L'indice dei musicisti e degli ensemble dei dieci capitoli, circa trecento nomi in ordine alfabetico, ciascuno con il rimando al punto del capitolo in cui è presentato. Nel PDF l'indice è stampato in fondo al volume, con i numeri di pagina.
